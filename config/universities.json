@@ -1,0 +1,4265 @@
+{
+ "ranking_source": "QS Physics & Astronomy 2026",
+ "checked": "2026-12-27",
+ "universities": [
+  {
+   "id": "itu",
+   "name": "İstanbul Teknik Üniversitesi",
+   "short": "İTÜ",
+   "country": "TR",
+   "query": "Istanbul Technical University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "ITU",
+    "Istanbul Technical University"
+   ],
+   "head": {
+    "name": "Emre Onur Kahya",
+    "role": "Bölüm Başkanı",
+    "source": "https://fizik.itu.edu.tr/hakkimizda/yonetim"
+   },
+   "head_page": "https://fizik.itu.edu.tr/hakkimizda/yonetim",
+   "staff": [
+    {
+     "name": "Emre Onur Kahya",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Mehmet Özkan",
+     "title": "Prof. Dr. (Bölüm Başkan Yrd.)"
+    },
+    {
+     "name": "Berna Morova",
+     "title": "Dr. Öğr. Üyesi (Bölüm Başkan Yrd.)"
+    },
+    {
+     "name": "Özgür Akarsu"
+    },
+    {
+     "name": "Seda Aksoy Esinoğlu"
+    },
+    {
+     "name": "Baki Altuncevahir"
+    },
+    {
+     "name": "Esra Alveroğlu Durucu"
+    },
+    {
+     "name": "Tolga Birkandan"
+    },
+    {
+     "name": "Kerem Cankoçak"
+    },
+    {
+     "name": "Altan Çakır"
+    },
+    {
+     "name": "Zuhal Er"
+    },
+    {
+     "name": "Gülay Fırat Acar"
+    },
+    {
+     "name": "Ali Gelir"
+    },
+    {
+     "name": "Oğuzhan Gürlü"
+    },
+    {
+     "name": "Yakup Hundur"
+    },
+    {
+     "name": "Sevim İşçi"
+    },
+    {
+     "name": "Hakan Karaağaç"
+    },
+    {
+     "name": "Hakkı Tunçay Özer"
+    },
+    {
+     "name": "Mehmet Ramazanoğlu"
+    },
+    {
+     "name": "Cem Servantie"
+    },
+    {
+     "name": "Levent Subaşı"
+    },
+    {
+     "name": "Şaziye Uğur"
+    },
+    {
+     "name": "Yaşar Yılmaz"
+    }
+   ],
+   "staff_source": "https://www3.fizik.itu.edu.tr/eng/members.php?gid=2",
+   "staff_note": "Kadro listesi bölümün eski sitesinden; tarihi belirtilmemiş, güncel olmayabilir."
+  },
+  {
+   "id": "odtu",
+   "name": "Orta Doğu Teknik Üniversitesi",
+   "short": "ODTÜ",
+   "country": "TR",
+   "query": "Middle East Technical University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "ODTU",
+    "METU",
+    "Middle East Technical University"
+   ],
+   "head": {
+    "name": "Seçkin Kürkçüoğlu",
+    "role": "Bölüm Başkanı",
+    "source": "https://phys.metu.edu.tr/index.php/tr/bolum-baskaninin-mesaji"
+   },
+   "head_page": "https://phys.metu.edu.tr/index.php/tr/bolum-baskaninin-mesaji",
+   "staff": [
+    {
+     "name": "Seçkin Kürkçüoğlu",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/kseckin"
+    },
+    {
+     "name": "Soner Albayrak",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.metu.edu.tr/soneralb"
+    },
+    {
+     "name": "Tahmasib Aliyev",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/taliev"
+    },
+    {
+     "name": "Hakan Altan",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/haltan"
+    },
+    {
+     "name": "Ufuk Aydemir",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.metu.edu.tr/uaydemir"
+    },
+    {
+     "name": "Altan Baykal",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/altan"
+    },
+    {
+     "name": "Alpan Bek",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/bek"
+    },
+    {
+     "name": "Enver Bulur",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/ebulur"
+    },
+    {
+     "name": "Melahat Bilge Demirköz",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/demirkoz"
+    },
+    {
+     "name": "Ali Murat Güler",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/amg"
+    },
+    {
+     "name": "Mehmet Atakan Gürkan",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.metu.edu.tr/agurkan"
+    },
+    {
+     "name": "Nizami Hasanlı",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/nizami"
+    },
+    {
+     "name": "Yusuf İpekoğlu",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.metu.edu.tr/ipekoglu"
+    },
+    {
+     "name": "Talip Serkan Kasırga",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.metu.edu.tr/tkasirga"
+    },
+    {
+     "name": "Ahmet Keleş",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.metu.edu.tr/akeles"
+    },
+    {
+     "name": "Osman Barış Malcıoğlu",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.metu.edu.tr/mbaris"
+    },
+    {
+     "name": "Babak Olyaeefar",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.metu.edu.tr/babak"
+    },
+    {
+     "name": "Altuğ Özpineci",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/ozpineci"
+    },
+    {
+     "name": "Mehmet Parlak",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/parlak"
+    },
+    {
+     "name": "İsmail Rafatov",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/rafatov"
+    },
+    {
+     "name": "Bahtiyar Özgür Sarıoğlu",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/sarioglu"
+    },
+    {
+     "name": "Muhammed Miraç Serim",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.metu.edu.tr/mserim"
+    },
+    {
+     "name": "Hande Toffoli",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.metu.edu.tr/ustunel"
+    },
+    {
+     "name": "Gürsevil Turan",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/gsevgur"
+    },
+    {
+     "name": "İsmail Turan",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/ituran"
+    },
+    {
+     "name": "Raşit Turan",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/turanr"
+    },
+    {
+     "name": "Sadi Turgut",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/sturgut"
+    },
+    {
+     "name": "Doğa Veske",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.metu.edu.tr/veske"
+    },
+    {
+     "name": "Burak Yedierler",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.metu.edu.tr/buraky"
+    },
+    {
+     "name": "Sinan Kaan Yerli",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.metu.edu.tr/yerli"
+    },
+    {
+     "name": "Osman Yılmaz",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.metu.edu.tr/oyilmaz"
+    }
+   ],
+   "staff_source": "https://phys.metu.edu.tr/index.php/tr/ogretim-uyeleri",
+   "staff_note": null
+  },
+  {
+   "id": "ytu",
+   "name": "Yıldız Teknik Üniversitesi",
+   "short": "YTÜ",
+   "country": "TR",
+   "query": "Yıldız Technical University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "YTU",
+    "Yildiz Technical University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "iu",
+   "name": "İstanbul Üniversitesi",
+   "short": "İÜ",
+   "country": "TR",
+   "query": "Istanbul University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "IU",
+    "Istanbul University"
+   ],
+   "head": {
+    "name": "Suat Özkorucuklu",
+    "role": "Bölüm Başkanı",
+    "source": "https://fizik-fen.istanbul.edu.tr/en/haber/prof-dr-suat-ozkorucuklu-head-of-department-43004E004E00530078003900750043002D0032006E0039007900700046006200610041004F003200370077003200"
+   },
+   "head_page": "https://fizik-fen.istanbul.edu.tr/en/haber/prof-dr-suat-ozkorucuklu-head-of-department-43004E004E00530078003900750043002D0032006E0039007900700046006200610041004F003200370077003200",
+   "staff": [
+    {
+     "name": "Suat Özkorucuklu",
+     "title": "Prof. Dr."
+    }
+   ],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "marmara",
+   "name": "Marmara Üniversitesi",
+   "short": "Marmara",
+   "country": "TR",
+   "query": "Marmara University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "Marmara University"
+   ],
+   "head": {
+    "name": "Kadir Esmer",
+    "role": "Bölüm Başkanı",
+    "source": "https://fzk-fen.marmara.edu.tr/en/people/faculty"
+   },
+   "head_page": "https://fzk-fen.marmara.edu.tr/en/people/faculty",
+   "staff": [
+    {
+     "name": "Bülent Oktay Akkoyunlu",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/bulentoktay"
+    },
+    {
+     "name": "Şahin Aktaş",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/saktas"
+    },
+    {
+     "name": "Mustafa Alevli",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/mustafaalevli"
+    },
+    {
+     "name": "Ahmet Ataç",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/15791"
+    },
+    {
+     "name": "Erdi Ata Bleda",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/ata.bleda"
+    },
+    {
+     "name": "Nilay Bostan",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.marmara.edu.tr/nilay.bostan"
+    },
+    {
+     "name": "Saba Arife Bozpolat",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.marmara.edu.tr/saba.bozpolat"
+    },
+    {
+     "name": "Tuba Çonka Yıldız",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/15985"
+    },
+    {
+     "name": "Caner Değer",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/caner.deger"
+    },
+    {
+     "name": "Özgür Delice",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/ozgur.delice"
+    },
+    {
+     "name": "Fatih Dumludağ",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/fatihdumludag"
+    },
+    {
+     "name": "Kadir Esmer",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/kadir.esmer"
+    },
+    {
+     "name": "Gülşen Görk",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.marmara.edu.tr/gulsen.kosoglu"
+    },
+    {
+     "name": "Mithat Kaya",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/mithat.kaya"
+    },
+    {
+     "name": "Cengiz Okay",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.marmara.edu.tr/cokay"
+    },
+    {
+     "name": "Makbule Tamkaş",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.marmara.edu.tr/15964"
+    },
+    {
+     "name": "Cumali Tav",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/ctav"
+    },
+    {
+     "name": "Derya Vural",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.marmara.edu.tr/15015"
+    },
+    {
+     "name": "Uğur Yahşi",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/uyahsi"
+    },
+    {
+     "name": "Ayşe Yumak Yahşi",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/ayumak"
+    },
+    {
+     "name": "Doğan Yaşar",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/15974"
+    },
+    {
+     "name": "İlhan Yavuz",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/ilhan.yavuz"
+    },
+    {
+     "name": "Ali Zerentürk",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.marmara.edu.tr/ali.zerenturk"
+    }
+   ],
+   "staff_source": "https://fzk-fen.marmara.edu.tr/en/people/faculty",
+   "staff_note": null
+  },
+  {
+   "id": "gtu",
+   "name": "Gebze Teknik Üniversitesi",
+   "short": "GTÜ",
+   "country": "TR",
+   "query": "Gebze Technical University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "GTU",
+    "Gebze Technical University"
+   ],
+   "head": {
+    "name": "Faik Mikailzade",
+    "role": "Bölüm Başkanı",
+    "source": "https://www.gtu.edu.tr/en/kategori/611/12/display.aspx"
+   },
+   "head_page": "https://www.gtu.edu.tr/en/kategori/611/12/display.aspx",
+   "staff": [
+    {
+     "name": "Faik Mikailzade",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=188&languageID=1"
+    },
+    {
+     "name": "Bulat Rami",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=88&languageID=1"
+    },
+    {
+     "name": "Çetin Kılıç",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=120&languageID=1"
+    },
+    {
+     "name": "Fevzi Necati Ecevit",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=211&languageID=1"
+    },
+    {
+     "name": "Leyla Çolakerol Arslan",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=322&languageID=1"
+    },
+    {
+     "name": "Mevlüt Karabulut",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=373&languageID=1"
+    },
+    {
+     "name": "Mirhasan Seyitsoy",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=376&languageID=1"
+    },
+    {
+     "name": "Murat Taş",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=390&languageID=1"
+    },
+    {
+     "name": "Numan Akdoğan",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=415&languageID=1"
+    },
+    {
+     "name": "Osman Öztürk",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=440&languageID=1"
+    },
+    {
+     "name": "Savaş Berber",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=485&languageID=1"
+    },
+    {
+     "name": "Sergiy Tarapov",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=22830&languageID=1"
+    },
+    {
+     "name": "Eda Goldenberg",
+     "title": "Doç. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=997&languageID=1"
+    },
+    {
+     "name": "Georgy Mozzhukhin",
+     "title": "Doç. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=225&languageID=1"
+    },
+    {
+     "name": "Hatice Gülay Algül",
+     "title": "Doç. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=269&languageID=1"
+    },
+    {
+     "name": "Serkan Büyükköse",
+     "title": "Doç. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=513&languageID=1"
+    },
+    {
+     "name": "Sibel Tokdemir Öztürk",
+     "title": "Doç. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=524&languageID=1"
+    },
+    {
+     "name": "Sinan Kazan",
+     "title": "Doç. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=526&languageID=1"
+    },
+    {
+     "name": "Ali Şems Ahsen",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=34&languageID=1"
+    },
+    {
+     "name": "Bektaş Çolak",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=992&languageID=1"
+    },
+    {
+     "name": "Kamil Çınar",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=988&languageID=1"
+    },
+    {
+     "name": "Kateryna Sova",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=22826&languageID=1"
+    },
+    {
+     "name": "Mahmut Akşit",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=324&languageID=1"
+    },
+    {
+     "name": "Pavel Kupriianov",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=22829&languageID=1"
+    },
+    {
+     "name": "Saime Çiğdem Yorulmaz",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=928&languageID=1"
+    },
+    {
+     "name": "Ayhan Öztürk",
+     "title": "Öğr. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=49&languageID=1"
+    },
+    {
+     "name": "Erdem Demirci",
+     "title": "Öğr. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=174&languageID=1"
+    },
+    {
+     "name": "Fatih Kandaz",
+     "title": "Öğr. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=191&languageID=1"
+    },
+    {
+     "name": "Melek Türksoy Öcal",
+     "title": "Öğr. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=351&languageID=1"
+    },
+    {
+     "name": "Selma Durak Yanar",
+     "title": "Öğr. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=54936&languageID=1"
+    },
+    {
+     "name": "Alp Kılıç",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=24028&languageID=1"
+    },
+    {
+     "name": "Ayşe Sönmez",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=55&languageID=1"
+    },
+    {
+     "name": "Duygu Önal Tayyar",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=136&languageID=1"
+    },
+    {
+     "name": "Mehmet Erdem",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=329&languageID=1"
+    },
+    {
+     "name": "Yasin Şale",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=585&languageID=1"
+    },
+    {
+     "name": "Atacan Tunay Köksal",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=22983&languageID=1"
+    },
+    {
+     "name": "Bilal Bulduk",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=1051&languageID=1"
+    },
+    {
+     "name": "Cem Katma",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=959&languageID=1"
+    },
+    {
+     "name": "Emel Tuğba Ertuğrul",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=23997&languageID=1"
+    },
+    {
+     "name": "Gökhan İlhan",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=1003&languageID=1"
+    },
+    {
+     "name": "Halil Gürsoy",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=251&languageID=1"
+    },
+    {
+     "name": "Hasan Şafak Erdağ",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=24004&languageID=1"
+    },
+    {
+     "name": "İlker Öztoprak",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=1009&languageID=1"
+    },
+    {
+     "name": "Mesadet Asuman Sınmaz Durmuş",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=369&languageID=1"
+    },
+    {
+     "name": "Ozan Pamir Akkoca",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=64503&languageID=1"
+    },
+    {
+     "name": "Recep Furkan Koç",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=24038&languageID=1"
+    },
+    {
+     "name": "Serdar Gören",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=508&languageID=1"
+    },
+    {
+     "name": "Sümeyra Güler Kılıç",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=534&languageID=1"
+    },
+    {
+     "name": "Yusuf Samed İlerisoy",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=64676&languageID=1"
+    },
+    {
+     "name": "Burcu Binici",
+     "title": "Araştırmacı",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=75032&languageID=1"
+    },
+    {
+     "name": "Cihan Kuzu",
+     "title": "Araştırmacı",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=75031&languageID=1"
+    },
+    {
+     "name": "Murat Salim Karabinaoğlu",
+     "title": "Araştırmacı",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=46631&languageID=1"
+    },
+    {
+     "name": "Murtaza Vefadar",
+     "title": "Araştırmacı",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=54461&languageID=1"
+    },
+    {
+     "name": "Turgay Özkan",
+     "title": "Araştırmacı",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=75030&languageID=1"
+    }
+   ],
+   "staff_source": "https://www.gtu.edu.tr/en/kategori/611/12/display.aspx",
+   "staff_note": null
+  },
+  {
+   "id": "koc",
+   "name": "Koç Üniversitesi",
+   "short": "Koç",
+   "country": "TR",
+   "query": "Koç University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "Koc University",
+    "KU"
+   ],
+   "head": null,
+   "head_page": "https://science.ku.edu.tr/en/departments/physics/faculty/",
+   "staff": [
+    {
+     "name": "Ali Serpengüzel"
+    },
+    {
+     "name": "Alphan Sennaroğlu"
+    },
+    {
+     "name": "Alper Kiraz"
+    },
+    {
+     "name": "Tekin Dereli"
+    },
+    {
+     "name": "Kaan Güven"
+    },
+    {
+     "name": "Menderes Işkın"
+    },
+    {
+     "name": "Alkan Kabakçıoğlu"
+    },
+    {
+     "name": "Ali Mostafazadeh"
+    },
+    {
+     "name": "Özgür Müstecaplıoğlu"
+    },
+    {
+     "name": "Fethi Mübin Ramazanoğlu"
+    },
+    {
+     "name": "Umran İnan"
+    }
+   ],
+   "staff_source": "https://science.ku.edu.tr/en/departments/physics/research/",
+   "staff_note": "Liste bölümün araştırma sayfasından; tam kadro olmayabilir."
+  },
+  {
+   "id": "sabanci",
+   "name": "Sabancı Üniversitesi",
+   "short": "Sabancı",
+   "country": "TR",
+   "query": "Sabancı University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "SU",
+    "Sabanci University"
+   ],
+   "head": null,
+   "head_page": "https://phys.sabanciuniv.edu/en/people/faculty",
+   "staff": [
+    {
+     "name": "Alhun Aydın"
+    },
+    {
+     "name": "Emrah Kalemci"
+    },
+    {
+     "name": "Ersin Göğüş"
+    },
+    {
+     "name": "Göktuğ Karpat"
+    },
+    {
+     "name": "İnanç Adagideli"
+    },
+    {
+     "name": "İsmet İnönü Kaya"
+    },
+    {
+     "name": "Ünal Ertan"
+    },
+    {
+     "name": "Zafer Gedik"
+    },
+    {
+     "name": "Burç Mısırlıoğlu",
+     "title": "Bağlı öğretim üyesi"
+    },
+    {
+     "name": "Emre Erdem",
+     "title": "Bağlı öğretim üyesi"
+    },
+    {
+     "name": "Gözde İnce",
+     "title": "Bağlı öğretim üyesi"
+    },
+    {
+     "name": "Mehmet Ali Alpar",
+     "title": "Emekli öğretim üyesi"
+    }
+   ],
+   "staff_source": "https://phys.sabanciuniv.edu/en/people/faculty",
+   "staff_note": null
+  },
+  {
+   "id": "sau",
+   "name": "Sakarya Üniversitesi",
+   "short": "SAÜ",
+   "country": "TR",
+   "query": "Sakarya University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "SAU",
+    "Sakarya University"
+   ],
+   "head": {
+    "name": "Recep Akkaya",
+    "role": "Bölüm Başkanı",
+    "source": "https://fizik.sakarya.edu.tr/en/personel-liste/17175/89828/administration"
+   },
+   "head_page": "https://fizik.sakarya.edu.tr/en/personel-liste/17175/89828/administration",
+   "staff": [
+    {
+     "name": "Recep Akkaya",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Adil Başoğlu",
+     "title": "Prof. Dr.",
+     "url": "https://abasoglu.sakarya.edu.tr"
+    },
+    {
+     "name": "Ali Çoruh",
+     "title": "Prof. Dr.",
+     "url": "https://coruh.sakarya.edu.tr"
+    },
+    {
+     "name": "Aligholi Niaei",
+     "title": "Prof. Dr.",
+     "url": "https://aliniaei.sakarya.edu.tr"
+    },
+    {
+     "name": "Davut Avcı",
+     "title": "Prof. Dr.",
+     "url": "https://davci.sakarya.edu.tr"
+    },
+    {
+     "name": "Emre Tabar",
+     "title": "Prof. Dr.",
+     "url": "https://etabar.sakarya.edu.tr"
+    },
+    {
+     "name": "Filiz Ertuğral Yamaç",
+     "title": "Prof. Dr.",
+     "url": "https://ertugral.sakarya.edu.tr"
+    },
+    {
+     "name": "Hakan Yakut",
+     "title": "Prof. Dr.",
+     "url": "https://hyakut.sakarya.edu.tr"
+    },
+    {
+     "name": "Hüseyin Murat Tütüncü",
+     "title": "Prof. Dr.",
+     "url": "https://tutuncu.sakarya.edu.tr"
+    },
+    {
+     "name": "Leyla Özdemir",
+     "title": "Prof. Dr.",
+     "url": "https://lozdemir.sakarya.edu.tr"
+    },
+    {
+     "name": "Mehmet Bektaşoğlu",
+     "title": "Prof. Dr.",
+     "url": "https://mehmetb.sakarya.edu.tr"
+    },
+    {
+     "name": "Ömer Tamer",
+     "title": "Prof. Dr.",
+     "url": "https://omertamer.sakarya.edu.tr"
+    },
+    {
+     "name": "Sadık Bağcı",
+     "title": "Prof. Dr.",
+     "url": "https://sbagci.sakarya.edu.tr"
+    },
+    {
+     "name": "Yusuf Atalay",
+     "title": "Prof. Dr.",
+     "url": "https://yatalay.sakarya.edu.tr"
+    },
+    {
+     "name": "Ali Serdar Arıkan",
+     "title": "Doç. Dr.",
+     "url": "https://sarikan.sakarya.edu.tr"
+    },
+    {
+     "name": "Ertuğrul Karaca",
+     "title": "Doç. Dr.",
+     "url": "https://ertugrulkaraca.sakarya.edu.tr"
+    },
+    {
+     "name": "Hüseyin Yasin Uzunok",
+     "title": "Doç. Dr.",
+     "url": "https://hyuzunok.sakarya.edu.tr"
+    },
+    {
+     "name": "Gülay Günday Konan",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://ggunday.sakarya.edu.tr"
+    },
+    {
+     "name": "Hacı Ahmet Yıldırım",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://ahmety.sakarya.edu.tr"
+    },
+    {
+     "name": "Mohammed Alburiahi",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://alburiahi.sakarya.edu.tr"
+    },
+    {
+     "name": "Nagihan Delibaş",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://caylak.sakarya.edu.tr"
+    },
+    {
+     "name": "Nilüfer Demirci Saygı",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://demirci.sakarya.edu.tr"
+    },
+    {
+     "name": "Selda Eser",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://skabakci.sakarya.edu.tr"
+    },
+    {
+     "name": "Yusuf Karakuş",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://ykarakus.sakarya.edu.tr"
+    },
+    {
+     "name": "Büşra Ata",
+     "title": "Arş. Gör.",
+     "url": "https://busraata.sakarya.edu.tr"
+    },
+    {
+     "name": "Halime Yarar",
+     "title": "Arş. Gör.",
+     "url": "https://halimeyarar.sakarya.edu.tr"
+    },
+    {
+     "name": "Tuana Gel",
+     "title": "Arş. Gör.",
+     "url": "https://tuanagel.sakarya.edu.tr"
+    },
+    {
+     "name": "Tuğçe Ayşegül Çelebi",
+     "title": "Arş. Gör.",
+     "url": "https://tugcecelebi.sakarya.edu.tr"
+    },
+    {
+     "name": "Elif Kemah",
+     "title": "Dr.",
+     "url": "https://elifkemah.sakarya.edu.tr"
+    },
+    {
+     "name": "Gamze Hoşgör",
+     "title": "Dr.",
+     "url": "https://gamzeh.sakarya.edu.tr"
+    },
+    {
+     "name": "Merve Şimşek",
+     "title": "Dr.",
+     "url": "https://mervesimsek.sakarya.edu.tr"
+    }
+   ],
+   "staff_source": "https://fizik.sakarya.edu.tr/en/9238/akademik_kadro_anabilimli",
+   "staff_note": null
+  },
+  {
+   "id": "kou",
+   "name": "Kocaeli Üniversitesi",
+   "short": "KOÜ",
+   "country": "TR",
+   "query": "Kocaeli University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "KOU",
+    "Kocaeli University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "ktu",
+   "name": "Karadeniz Teknik Üniversitesi",
+   "short": "KTÜ",
+   "country": "TR",
+   "query": "Karadeniz Technical University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "KTU",
+    "Karadeniz Technical University"
+   ],
+   "head": {
+    "name": "Tuncay Bayram",
+    "role": "Bölüm Başkanı",
+    "source": "https://www.ktu.edu.tr/physics/administration"
+   },
+   "head_page": "https://www.ktu.edu.tr/physics/administration",
+   "staff": [
+    {
+     "name": "Gökhan Apaydın",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/gapaydin"
+    },
+    {
+     "name": "Alev Aydıner",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/aates"
+    },
+    {
+     "name": "Emin Bacaksız",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/eminb"
+    },
+    {
+     "name": "Tuncay Bayram",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/t.bayram"
+    },
+    {
+     "name": "Süleyman Bolat",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/sbolat"
+    },
+    {
+     "name": "Mehmet Demirci",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/mehmetdemirci"
+    },
+    {
+     "name": "Belgin Küçükömeroğlu",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/bel"
+    },
+    {
+     "name": "Tayfur Küçükömeroğlu",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/tayfun"
+    },
+    {
+     "name": "Engin Tıraşoğlu",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/engint"
+    },
+    {
+     "name": "Ahmet Hakan Yılmaz",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/hakany"
+    },
+    {
+     "name": "Uğur Çevik",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/ugurc"
+    },
+    {
+     "name": "Ali Öztürk",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/ozturk"
+    },
+    {
+     "name": "Ufuk Kemal Öztürk",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/kozturk"
+    },
+    {
+     "name": "Selcen Uzun Duran",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.ktu.edu.tr/selcenduran"
+    },
+    {
+     "name": "Kübra Karaoğlu Uzun",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.ktu.edu.tr/kubrauzun"
+    },
+    {
+     "name": "Muhammad Fauzi Mustamin",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.ktu.edu.tr/mfmustamin"
+    },
+    {
+     "name": "Emine Yıldırım",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.ktu.edu.tr/emineyildirim"
+    },
+    {
+     "name": "Ayhan Anıl Akdağ",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/anilakdag"
+    },
+    {
+     "name": "Taylan Başkan",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/taylanbaskan"
+    },
+    {
+     "name": "Sedanur Eren",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/sedanureren"
+    },
+    {
+     "name": "Mehmet Sinan Ergun",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/msergun"
+    },
+    {
+     "name": "İrem Esin Gümrükçüoğlu",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/iegumrukcuoglu"
+    },
+    {
+     "name": "Gürsel Kazıl",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/gurselkazil"
+    },
+    {
+     "name": "Alper Köseoğlu",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/alperkoseoglu"
+    },
+    {
+     "name": "Sadettin Berkay Şarlı",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/sbsarli"
+    }
+   ],
+   "staff_source": "https://www.ktu.edu.tr/physics/academicstaff",
+   "staff_note": null
+  },
+  {
+   "id": "iyte",
+   "name": "İzmir Yüksek Teknoloji Enstitüsü",
+   "short": "İYTE",
+   "country": "TR",
+   "query": "Izmir Institute of Technology",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "IYTE",
+    "IYT",
+    "İYT",
+    "IZTECH"
+   ],
+   "head": {
+    "name": "Alev Devrim Güçlü",
+    "role": "Bölüm Başkanı",
+    "source": "https://physics.iyte.edu.tr/ogretim-uyeleri/"
+   },
+   "head_page": "https://physics.iyte.edu.tr/ogretim-uyeleri/",
+   "staff": [
+    {
+     "name": "Alev Devrim Güçlü",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Özgür Çakır",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Günnur Güler",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Gürcan Aral",
+     "title": "Dr. Öğr. Üyesi"
+    },
+    {
+     "name": "Evren Ataman",
+     "title": "Dr. Öğr. Üyesi"
+    },
+    {
+     "name": "Gülnur Aygün",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Nejat Bulut",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Cem Çelebi",
+     "title": "Prof. Dr.",
+     "url": "https://qdl.iyte.edu.tr"
+    },
+    {
+     "name": "Recai Erdem",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Shahram Jalalzadeh",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Orhan Öztürk",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Lütfi Özyüzer",
+     "title": "Prof. Dr.",
+     "url": "http://web.iyte.edu.tr/~lutfiozyuzer/"
+    },
+    {
+     "name": "Enver Tarhan",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Heeseung Zoe",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://www.gulctp.com/"
+    }
+   ],
+   "staff_source": "https://physics.iyte.edu.tr/ogretim-uyeleri/",
+   "staff_note": null
+  },
+  {
+   "id": "bilkent",
+   "name": "Bilkent Üniversitesi",
+   "short": "Bilkent",
+   "country": "TR",
+   "query": "Bilkent University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "Bilkent University"
+   ],
+   "head": {
+    "name": "Ceyhun Bulutay",
+    "role": "Bölüm Başkanı",
+    "source": "https://physics.bilkent.edu.tr/faculty-members"
+   },
+   "head_page": "https://physics.bilkent.edu.tr/faculty-members",
+   "staff": [
+    {
+     "name": "Ceyhun Bulutay",
+     "url": "https://ceyhunbulutay.bilkent.edu.tr"
+    },
+    {
+     "name": "Deniz Aybaş",
+     "url": "https://quantumsensing.bilkent.edu.tr/"
+    },
+    {
+     "name": "Şahin Büyükdağlı",
+     "url": "https://sites.google.com/site/buyukresearch"
+    },
+    {
+     "name": "Hilmi Volkan Demir",
+     "url": "http://volkan.bilkent.edu.tr/"
+    },
+    {
+     "name": "Oğuz Gülseren",
+     "url": "http://www.fen.bilkent.edu.tr/~gulseren/"
+    },
+    {
+     "name": "Aydın Cem Keser"
+    },
+    {
+     "name": "Mehmet Özgür Oktel",
+     "url": "https://oktel.bilkent.edu.tr"
+    },
+    {
+     "name": "Ekmel Özbay",
+     "url": "http://www.fen.bilkent.edu.tr/~ozbay/"
+    },
+    {
+     "name": "Emre Ozan Polat",
+     "url": "http://nanolab.bilkent.edu.tr"
+    },
+    {
+     "name": "Hâldun Sevinçli",
+     "url": "http://fen.bilkent.edu.tr/~sevincli"
+    },
+    {
+     "name": "Sevilay Sevinçli"
+    },
+    {
+     "name": "Manouchehr Takrimi"
+    },
+    {
+     "name": "Bilal Tanatar",
+     "url": "http://www.fen.bilkent.edu.tr/~tanatar/"
+    },
+    {
+     "name": "Bayram Tekin"
+    },
+    {
+     "name": "Onur Tokel",
+     "url": "https://staff.bilkent.edu.tr/onurtokel/"
+    },
+    {
+     "name": "Cemal Yalabık",
+     "url": "http://www.fen.bilkent.edu.tr/~yalabik/"
+    },
+    {
+     "name": "Ali Ulvi Yılmazer"
+    }
+   ],
+   "staff_source": "https://physics.bilkent.edu.tr/faculty-members",
+   "staff_note": null
+  },
+  {
+   "id": "boun",
+   "name": "Boğaziçi Üniversitesi",
+   "short": "Boğaziçi",
+   "country": "TR",
+   "query": "Boğaziçi University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "BOUN",
+    "Bogazici University"
+   ],
+   "head": {
+    "name": "Osman Teoman Turgut",
+    "role": "Bölüm Başkan Vekili",
+    "source": "https://bogazici.edu.tr/tr/pages/bolum-baskanliklari/676"
+   },
+   "head_page": "https://bogazici.edu.tr/tr/pages/bolum-baskanliklari/676",
+   "staff": [
+    {
+     "name": "Osman Teoman Turgut",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "İbrahim Semiz",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Hakan Erkol",
+     "title": "Doç. Dr."
+    }
+   ],
+   "staff_source": "https://mediastore.cc.bogazici.edu.tr/web/upload/sayfalar/1507-fen-fakultesi-20260326-153313.pdf",
+   "staff_note": "Yalnızca fakülte raporunda adı geçenler; tam kadro değil."
+  },
+  {
+   "id": "hacettepe",
+   "name": "Hacettepe Üniversitesi",
+   "short": "Hacettepe",
+   "country": "TR",
+   "query": "Hacettepe University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "Hacettepe University"
+   ],
+   "head": {
+    "name": "Mustafa Polat",
+    "role": "Bölüm Başkanı",
+    "source": "https://phys.hacettepe.edu.tr/by_en.php"
+   },
+   "head_page": "https://phys.hacettepe.edu.tr/by_en.php",
+   "staff": [
+    {
+     "name": "Mustafa Polat",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Mehmet Dilaver",
+     "title": "Doç. Dr. (Bölüm Başkan Yrd.)",
+     "url": "https://avesis.hacettepe.edu.tr/dilaver"
+    },
+    {
+     "name": "Gamze Atak",
+     "title": "Dr. Öğr. Üyesi (Bölüm Başkan Yrd.)"
+    }
+   ],
+   "staff_source": "https://phys.hacettepe.edu.tr/by_en.php",
+   "staff_note": "Yalnızca bölüm yönetimi; tam kadro değil."
+  },
+  {
+   "id": "ankara",
+   "name": "Ankara Üniversitesi",
+   "short": "Ankara",
+   "country": "TR",
+   "query": "Ankara University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "Ankara University",
+    "AÜ"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "ege",
+   "name": "Ege Üniversitesi",
+   "short": "Ege",
+   "country": "TR",
+   "query": "Ege University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "Ege University"
+   ],
+   "head": null,
+   "head_page": "https://fizik.ege.edu.tr/eng-8918/head_of_department_massage.html",
+   "staff": [
+    {
+     "name": "Mustafa Tepe",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=mustafa.tepe"
+    },
+    {
+     "name": "Füsun Çam",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=fusun.cam"
+    },
+    {
+     "name": "Cüneyt Çeliktaş",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=cuneyt.celiktas"
+    },
+    {
+     "name": "Rena Çiftçi",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=rena.ciftci"
+    },
+    {
+     "name": "Murat Gerçeklioğlu",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=murat.gerceklioglu"
+    },
+    {
+     "name": "Ozan Ünsalan",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=ozan.unsalan"
+    },
+    {
+     "name": "Cemal Parlak",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=cemal.parlak"
+    },
+    {
+     "name": "Abdullah Engin Çalık",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=engin.calik"
+    },
+    {
+     "name": "Metin Bilge",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=metin.bilge"
+    },
+    {
+     "name": "Özgür Afşar",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=ozgur.afsar"
+    },
+    {
+     "name": "İlbeyi Avcı",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=ilbeyi.avci"
+    },
+    {
+     "name": "Melek Duygu Bilge",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=duygu.bilge"
+    },
+    {
+     "name": "Mine Çapar",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=mine.capar"
+    },
+    {
+     "name": "Alper Çetinel",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=alper.cetinel"
+    },
+    {
+     "name": "Gökhan Utlu",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=gokhan.utlu"
+    },
+    {
+     "name": "Emir Haliki",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=emir.haliki"
+    },
+    {
+     "name": "Özgür Masalcı",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=ozgur.masalci"
+    },
+    {
+     "name": "Hümeyra Örücü",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=humeyra.orucu"
+    },
+    {
+     "name": "Buket Canbaz Öztürk",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=buket.canbaz.ozturk"
+    },
+    {
+     "name": "İpek Şahin",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=ipek.sahin"
+    },
+    {
+     "name": "Hüseyin Şirin",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=huseyin.sirin"
+    },
+    {
+     "name": "Aykut Evren Yavuz",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=aykut.evren.yavuz"
+    },
+    {
+     "name": "Ahmet Çelikoğlu",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=ahmet.celikoglu"
+    },
+    {
+     "name": "Mehmet Göz",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://unisis.ege.edu.tr/researcher=mehmet.goz"
+    },
+    {
+     "name": "Oğuz Gürbulak",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://unisis.ege.edu.tr/researcher=oguz.gurbulak"
+    },
+    {
+     "name": "İbrahim Özken",
+     "title": "Arş. Gör.",
+     "url": "https://unisis.ege.edu.tr/researcher=ibrahim.ozken"
+    },
+    {
+     "name": "Ertuğrul Özkan",
+     "title": "Arş. Gör.",
+     "url": "https://unisis.ege.edu.tr/researcher=ertugrul.ozkan"
+    },
+    {
+     "name": "Sefer Haşim Burgaz",
+     "title": "Arş. Gör.",
+     "url": "https://unisis.ege.edu.tr/researcher=sefer.hasim.burgaz"
+    }
+   ],
+   "staff_source": "https://fizik.ege.edu.tr/eng-8926/academic_staff.html",
+   "staff_note": null
+  },
+  {
+   "id": "gazi",
+   "name": "Gazi Üniversitesi",
+   "short": "Gazi",
+   "country": "TR",
+   "query": "Gazi University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "Gazi University"
+   ],
+   "head": {
+    "name": "Tarık Asar",
+    "role": "Bölüm Başkanı",
+    "source": "https://fizik.gazi.edu.tr/akademik-personel"
+   },
+   "head_page": "https://fizik.gazi.edu.tr/akademik-personel",
+   "staff": [
+    {
+     "name": "Tarık Asar",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/trkasar"
+    },
+    {
+     "name": "Evren Görkem Özdemir",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.gazi.edu.tr/gorkemozdemir"
+    },
+    {
+     "name": "İrem Alp",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.gazi.edu.tr/iremoner"
+    },
+    {
+     "name": "Elif Orhan",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/eliforhan"
+    },
+    {
+     "name": "Ergün Kasap",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/ergun"
+    },
+    {
+     "name": "Semran Sağlam",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/semran"
+    },
+    {
+     "name": "Mustafa Kemal Öztürk",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/ozturkm"
+    },
+    {
+     "name": "Perihan Durmuş",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/pdurmus"
+    },
+    {
+     "name": "Yusuf Erdoğdu",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/yerdogdu"
+    },
+    {
+     "name": "Akif Özbay",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.gazi.edu.tr/aozbay"
+    },
+    {
+     "name": "Yunus Özen",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/yunus.ozen"
+    },
+    {
+     "name": "Hilal Küçük",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.gazi.edu.tr/hilalkucuk"
+    },
+    {
+     "name": "Merve Nurhan Güney",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.gazi.edu.tr/12296"
+    },
+    {
+     "name": "Aslıhan Anter Altan",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.gazi.edu.tr/10230"
+    },
+    {
+     "name": "Yıldırım Aydoğdu",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/y.aydogdu"
+    },
+    {
+     "name": "Ayşe Aydoğdu",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/a.aydogdu"
+    },
+    {
+     "name": "Ziya Merdan",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/ziyamerdan"
+    },
+    {
+     "name": "Haluk Koralay",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/hkoralay"
+    },
+    {
+     "name": "Şükrü Çavdar",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/cavdar"
+    },
+    {
+     "name": "Beyza Lişesivdin",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/beyzas"
+    },
+    {
+     "name": "Neslihan Turan",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.gazi.edu.tr/neslihanturan"
+    },
+    {
+     "name": "Esra Erbilen Tanrıkulu",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.gazi.edu.tr/eerbilen"
+    },
+    {
+     "name": "Makbule Terlemezoğlu Bilmiş",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.gazi.edu.tr/tmakbule"
+    },
+    {
+     "name": "Pınar Oruç",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.gazi.edu.tr/12936"
+    },
+    {
+     "name": "Didem Gökbel Keklikoğlu",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.gazi.edu.tr/10841"
+    },
+    {
+     "name": "Leyla Oğurol",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.gazi.edu.tr/12034"
+    },
+    {
+     "name": "Sezgin Aydın",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/sezginaydin"
+    },
+    {
+     "name": "Hakan Çiftçi",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/hciftci"
+    },
+    {
+     "name": "Özlem Yeşiltaş",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/yesiltas"
+    },
+    {
+     "name": "Kıvanç Uyanık",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.gazi.edu.tr/kivancuyanik"
+    },
+    {
+     "name": "Mustafa Hicabi Bölükdemir",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/hicabi"
+    },
+    {
+     "name": "Berin Belma Şirvanlı",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/bbelma"
+    },
+    {
+     "name": "Aynur Özcan",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/aynur"
+    },
+    {
+     "name": "Esra Uyar",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.gazi.edu.tr/esrauyar"
+    },
+    {
+     "name": "Şule Uğur",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/suleugur"
+    },
+    {
+     "name": "Bülent Kutlu",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/bkutlu"
+    },
+    {
+     "name": "Gökay Uğur",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/gokay"
+    },
+    {
+     "name": "Mehmet Bahat",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.gazi.edu.tr/bahat"
+    },
+    {
+     "name": "Aycan Özkan",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.gazi.edu.tr/aycan"
+    },
+    {
+     "name": "Ali Emre Genç",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.gazi.edu.tr/aegenc"
+    },
+    {
+     "name": "Alptuğ Özdemir",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.gazi.edu.tr/10181"
+    },
+    {
+     "name": "Yasemin Şafak Asar",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/yaseminsafak"
+    },
+    {
+     "name": "Mehmet Kasap",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/mkasap"
+    },
+    {
+     "name": "Yasemin Öztekin Çiftçi",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/yasemin"
+    },
+    {
+     "name": "Selim Acar",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/sacar"
+    },
+    {
+     "name": "Hilal Hatice Yücel",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/hkurt"
+    },
+    {
+     "name": "Adem Tataroğlu",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/ademt"
+    },
+    {
+     "name": "Sefer Bora Lişesivdin",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/bora"
+    },
+    {
+     "name": "İlknur Kars Durukan",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/ilknurkars"
+    },
+    {
+     "name": "Ceren Tayran",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.gazi.edu.tr/c.tayran"
+    },
+    {
+     "name": "Mahmut Bucurgat",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.gazi.edu.tr/mahmut.bucurgat"
+    },
+    {
+     "name": "Ali Orkun Çağırtekin",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.gazi.edu.tr/aliorkun"
+    },
+    {
+     "name": "Murat Ulusoy",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.gazi.edu.tr/12412"
+    },
+    {
+     "name": "Yavuz Toygar Aktepe",
+     "title": "Arş. Gör."
+    },
+    {
+     "name": "Hüseyin Cem Bayraktar",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.gazi.edu.tr/bayraktar.huseyincem"
+    }
+   ],
+   "staff_source": "https://fizik.gazi.edu.tr/akademik-personel",
+   "staff_note": null
+  },
+  {
+   "id": "mit",
+   "name": "Massachusetts Institute of Technology",
+   "short": "MIT",
+   "country": "US",
+   "query": "Massachusetts Institute of Technology",
+   "kind": "w",
+   "rank": 1,
+   "aliases": [],
+   "head": {
+    "name": "Deepto Chakrabarty",
+    "role": "Department Head",
+    "source": "https://physics.mit.edu/faculty"
+   },
+   "head_page": "https://physics.mit.edu/faculty",
+   "staff": [
+    {
+     "name": "Raymond Ashoori"
+    },
+    {
+     "name": "John Belcher"
+    },
+    {
+     "name": "A. Nihat Berker"
+    },
+    {
+     "name": "William Bertozzi"
+    },
+    {
+     "name": "Edmund Bertschinger"
+    },
+    {
+     "name": "Robert Birgeneau"
+    },
+    {
+     "name": "Kevin Burdge"
+    },
+    {
+     "name": "Wit Busza"
+    },
+    {
+     "name": "Claude Canizares"
+    },
+    {
+     "name": "Paola Cappellaro"
+    },
+    {
+     "name": "Deepto Chakrabarty"
+    },
+    {
+     "name": "Arup Chakraborty"
+    },
+    {
+     "name": "Joseph Checkelsky"
+    },
+    {
+     "name": "Min Chen"
+    },
+    {
+     "name": "Soonwon Choi"
+    },
+    {
+     "name": "Isaac Chuang"
+    },
+    {
+     "name": "Riccardo Comin"
+    },
+    {
+     "name": "Janet Conrad"
+    },
+    {
+     "name": "Bruno Coppi"
+    },
+    {
+     "name": "William Detmold"
+    },
+    {
+     "name": "Anna-Christina Eilers"
+    },
+    {
+     "name": "Netta Engelhardt"
+    },
+    {
+     "name": "Matthew Evans"
+    },
+    {
+     "name": "Nikta Fakhri"
+    },
+    {
+     "name": "Edward Farhi"
+    },
+    {
+     "name": "Peter Fisher"
+    },
+    {
+     "name": "Richard Fletcher"
+    },
+    {
+     "name": "Joseph Formaggio"
+    },
+    {
+     "name": "Anna Frebel"
+    },
+    {
+     "name": "Daniel Freedman"
+    },
+    {
+     "name": "Jerome Friedman"
+    },
+    {
+     "name": "Liang Fu"
+    },
+    {
+     "name": "Ronald Fernando Garcia Ruiz"
+    },
+    {
+     "name": "Nuh Gedik"
+    },
+    {
+     "name": "Jeff Gore"
+    },
+    {
+     "name": "Ore Gottlieb"
+    },
+    {
+     "name": "Thomas Greytak"
+    },
+    {
+     "name": "Alan Guth"
+    },
+    {
+     "name": "Daniel Harlow"
+    },
+    {
+     "name": "Philip Harris"
+    },
+    {
+     "name": "Aram Harrow"
+    },
+    {
+     "name": "Or Hen"
+    },
+    {
+     "name": "Jacqueline Hewitt"
+    },
+    {
+     "name": "Scott Hughes"
+    },
+    {
+     "name": "Gian Michele Innocenti"
+    },
+    {
+     "name": "Erich Ippen"
+    },
+    {
+     "name": "Mikhail Ivanov"
+    },
+    {
+     "name": "Robert Jaffe"
+    },
+    {
+     "name": "Pablo Jarillo-Herrero"
+    },
+    {
+     "name": "Zhurun Ji"
+    },
+    {
+     "name": "Paul Joss"
+    },
+    {
+     "name": "Long Ju"
+    },
+    {
+     "name": "David Kaiser"
+    },
+    {
+     "name": "Erin Kara"
+    },
+    {
+     "name": "Mehran Kardar"
+    },
+    {
+     "name": "Marc Kastner"
+    },
+    {
+     "name": "Wolfgang Ketterle"
+    },
+    {
+     "name": "Stanley Kowalski"
+    },
+    {
+     "name": "Yen-Jie Lee"
+    },
+    {
+     "name": "Patrick Lee"
+    },
+    {
+     "name": "Leonid Levitov"
+    },
+    {
+     "name": "J. David Litster"
+    },
+    {
+     "name": "Hong Liu"
+    },
+    {
+     "name": "Kiyoshi Masui"
+    },
+    {
+     "name": "June Matthews"
+    },
+    {
+     "name": "Nergis Mavalvala"
+    },
+    {
+     "name": "Michael McDonald"
+    },
+    {
+     "name": "Max Metlitski"
+    },
+    {
+     "name": "Sarah Millholland"
+    },
+    {
+     "name": "Richard Milner"
+    },
+    {
+     "name": "Leonid Mirny"
+    },
+    {
+     "name": "Ernest Moniz"
+    },
+    {
+     "name": "Michael Murrell"
+    },
+    {
+     "name": "Lina Necib"
+    },
+    {
+     "name": "John Negele"
+    },
+    {
+     "name": "William Oliver"
+    },
+    {
+     "name": "Christoph Paus"
+    },
+    {
+     "name": "Irwin A. Pless"
+    },
+    {
+     "name": "Miklos Porkolab"
+    },
+    {
+     "name": "David Pritchard"
+    },
+    {
+     "name": "Krishna Rajagopal"
+    },
+    {
+     "name": "Saul Rappaport"
+    },
+    {
+     "name": "Robert Redwine"
+    },
+    {
+     "name": "Gunther Roland"
+    },
+    {
+     "name": "Lawrence Rosenson"
+    },
+    {
+     "name": "Brooke Russell"
+    },
+    {
+     "name": "Paul Schechter"
+    },
+    {
+     "name": "Sara Seager"
+    },
+    {
+     "name": "Phiala Shanahan"
+    },
+    {
+     "name": "Shu-Heng Shao"
+    },
+    {
+     "name": "Robert Simcoe"
+    },
+    {
+     "name": "Tracy Slatyer"
+    },
+    {
+     "name": "Eluned Smith"
+    },
+    {
+     "name": "Marin Soljačić"
+    },
+    {
+     "name": "Iain Stewart"
+    },
+    {
+     "name": "Julien Tailleur"
+    },
+    {
+     "name": "Washington Taylor"
+    },
+    {
+     "name": "Max Tegmark"
+    },
+    {
+     "name": "Jesse Thaler"
+    },
+    {
+     "name": "Samuel C.C. Ting"
+    },
+    {
+     "name": "Senthil Todadri"
+    },
+    {
+     "name": "Salvatore Vitale"
+    },
+    {
+     "name": "Mark Vogelsberger"
+    },
+    {
+     "name": "Vladan Vuletić"
+    },
+    {
+     "name": "Xiao-Gang Wen"
+    },
+    {
+     "name": "Frank Wilczek"
+    },
+    {
+     "name": "Michael Williams"
+    },
+    {
+     "name": "Lindley Winslow"
+    },
+    {
+     "name": "Boleslaw Wyslouch"
+    },
+    {
+     "name": "James Edward Young"
+    },
+    {
+     "name": "Barton Zwiebach"
+    },
+    {
+     "name": "Martin Zwierlein"
+    }
+   ],
+   "staff_source": "https://physics.mit.edu/faculty",
+   "staff_note": null
+  },
+  {
+   "id": "harvard",
+   "name": "Harvard University",
+   "short": "Harvard",
+   "country": "US",
+   "query": "Harvard University",
+   "kind": "w",
+   "rank": 2,
+   "aliases": [],
+   "head": {
+    "name": "Aravinthan Samuel",
+    "role": "Chair",
+    "source": "https://www.physics.harvard.edu/people/faculty"
+   },
+   "head_page": "https://www.physics.harvard.edu/people/faculty",
+   "staff": [
+    {
+     "name": "Aravinthan Samuel"
+    },
+    {
+     "name": "Stephen J. Adams"
+    },
+    {
+     "name": "Carlos Argüelles-Delgado"
+    },
+    {
+     "name": "Jacob A. Barandes"
+    },
+    {
+     "name": "Isaac Barnhill"
+    },
+    {
+     "name": "Michael P. Brenner"
+    },
+    {
+     "name": "SueYeon Chung"
+    },
+    {
+     "name": "Adam E. Cohen"
+    },
+    {
+     "name": "Jordan Cotler"
+    },
+    {
+     "name": "Michael M. Desai"
+    },
+    {
+     "name": "Louis Deslauriers"
+    },
+    {
+     "name": "John M. Doyle"
+    },
+    {
+     "name": "Cora Dvorkin"
+    },
+    {
+     "name": "Xing Fan"
+    },
+    {
+     "name": "Gary J. Feldman"
+    },
+    {
+     "name": "Douglas Finkbeiner"
+    },
+    {
+     "name": "Melissa Franklin"
+    },
+    {
+     "name": "Gerald Gabrielse"
+    },
+    {
+     "name": "Peter L. Galison"
+    },
+    {
+     "name": "Howard Georgi"
+    },
+    {
+     "name": "Sheldon L. Glashow"
+    },
+    {
+     "name": "Markus Greiner"
+    },
+    {
+     "name": "Girma Hailu"
+    },
+    {
+     "name": "Bertrand I. Halperin"
+    },
+    {
+     "name": "Lene V. Hau"
+    },
+    {
+     "name": "Eric Heller"
+    },
+    {
+     "name": "Jenny Hoffman"
+    },
+    {
+     "name": "Gerald Holton"
+    },
+    {
+     "name": "Paul Horowitz"
+    },
+    {
+     "name": "John Huth"
+    },
+    {
+     "name": "Arthur M. Jaffe"
+    },
+    {
+     "name": "Daniel L. Jafferis"
+    },
+    {
+     "name": "Efthimios Kaxiras"
+    },
+    {
+     "name": "Gregory Kestin"
+    },
+    {
+     "name": "Eslam Khalaf"
+    },
+    {
+     "name": "Philip Kim"
+    },
+    {
+     "name": "Anna Klales"
+    },
+    {
+     "name": "Stefan Knirck"
+    },
+    {
+     "name": "John M. Kovac"
+    },
+    {
+     "name": "Kathryn Ledbetter"
+    },
+    {
+     "name": "Mikhail Lukin"
+    },
+    {
+     "name": "L. Mahadevan"
+    },
+    {
+     "name": "Vinothan N. Manoharan"
+    },
+    {
+     "name": "Eric Mazur"
+    },
+    {
+     "name": "Logan S. McCarty"
+    },
+    {
+     "name": "Nathan Melenbrink"
+    },
+    {
+     "name": "Rashmish K. Mishra"
+    },
+    {
+     "name": "Matteo Mitrano"
+    },
+    {
+     "name": "Masahiro Morii"
+    },
+    {
+     "name": "David J. Morin"
+    }
+   ],
+   "staff_source": "https://www.physics.harvard.edu/people/faculty",
+   "staff_note": "Listenin yalnızca ilk sayfası alınabildi (A–M)."
+  },
+  {
+   "id": "oxford",
+   "name": "University of Oxford",
+   "short": "Oxford",
+   "country": "GB",
+   "query": "University of Oxford",
+   "kind": "w",
+   "rank": 3,
+   "aliases": [],
+   "head": null,
+   "head_page": "https://www.physics.ox.ac.uk/our-people",
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "stanford",
+   "name": "Stanford University",
+   "short": "Stanford",
+   "country": "US",
+   "query": "Stanford University",
+   "kind": "w",
+   "rank": 4,
+   "aliases": [],
+   "head": {
+    "name": "Peter Michelson",
+    "role": "Chair (2025 güz mesajına göre)",
+    "source": "https://physics.stanford.edu/message-chair-1"
+   },
+   "head_page": "https://physics.stanford.edu/message-chair-1",
+   "staff": [
+    {
+     "name": "Tom Abel"
+    },
+    {
+     "name": "Monika Aidelsburger"
+    },
+    {
+     "name": "Steven Allen"
+    },
+    {
+     "name": "Roger Blandford"
+    },
+    {
+     "name": "Philip Bucksbaum"
+    },
+    {
+     "name": "Patricia Burchat"
+    },
+    {
+     "name": "Blas Cabrera"
+    },
+    {
+     "name": "Steven Chu"
+    },
+    {
+     "name": "Susan E. Clark"
+    },
+    {
+     "name": "Trithep Devakul"
+    },
+    {
+     "name": "Savas Dimopoulos"
+    },
+    {
+     "name": "Persis S. Drell"
+    },
+    {
+     "name": "Ben Feldman"
+    },
+    {
+     "name": "David Goldhaber-Gordon"
+    },
+    {
+     "name": "Peter Graham"
+    },
+    {
+     "name": "Giorgio Gratta"
+    },
+    {
+     "name": "Jeongwan Haah"
+    },
+    {
+     "name": "Tom Hartman"
+    },
+    {
+     "name": "Patrick Hayden"
+    },
+    {
+     "name": "Jason Hogan"
+    },
+    {
+     "name": "Leo Hollberg"
+    },
+    {
+     "name": "Kent Irwin"
+    },
+    {
+     "name": "Aharon Kapitulnik"
+    },
+    {
+     "name": "Mark Kasevich"
+    },
+    {
+     "name": "Vedika Khemani"
+    },
+    {
+     "name": "Steven Kivelson"
+    },
+    {
+     "name": "Chao-Lin Kuo"
+    },
+    {
+     "name": "Robert Laughlin"
+    },
+    {
+     "name": "Benjamin Lev"
+    },
+    {
+     "name": "Hari Manoharan"
+    },
+    {
+     "name": "Peter Michelson"
+    },
+    {
+     "name": "Kathryn Moler"
+    },
+    {
+     "name": "Geoffrey Penington"
+    },
+    {
+     "name": "Vahe Petrosian"
+    },
+    {
+     "name": "Oliver Philcox"
+    },
+    {
+     "name": "Sasha Philippov"
+    },
+    {
+     "name": "Xiaoliang Qi"
+    },
+    {
+     "name": "Srinivas Raghu"
+    },
+    {
+     "name": "Roger Romani"
+    },
+    {
+     "name": "Monika Schleier-Smith"
+    },
+    {
+     "name": "Zhi-Xun Shen"
+    },
+    {
+     "name": "Stephen Shenker"
+    },
+    {
+     "name": "Eva Silverstein"
+    },
+    {
+     "name": "Jon Simon"
+    },
+    {
+     "name": "Douglas Stanford"
+    },
+    {
+     "name": "Leonard Susskind"
+    },
+    {
+     "name": "Lauren Tompkins"
+    },
+    {
+     "name": "Ken Van Tilburg"
+    },
+    {
+     "name": "Risa Wechsler"
+    },
+    {
+     "name": "Alfred Zong"
+    }
+   ],
+   "staff_source": "https://physics.stanford.edu/people/faculty",
+   "staff_note": null
+  },
+  {
+   "id": "cambridge",
+   "name": "University of Cambridge",
+   "short": "Cambridge",
+   "country": "GB",
+   "query": "University of Cambridge",
+   "kind": "w",
+   "rank": 5,
+   "aliases": [
+    "Cavendish"
+   ],
+   "head": {
+    "name": "Mete Atatüre",
+    "role": "Head of the Cavendish Laboratory",
+    "source": "https://www.phy.cam.ac.uk/wp-content/uploads/2026/07/CavMag-35-DIGITAL-SINGLES-JUN26.pdf"
+   },
+   "head_page": "https://www.phy.cam.ac.uk/wp-content/uploads/2026/07/CavMag-35-DIGITAL-SINGLES-JUN26.pdf",
+   "staff": [
+    {
+     "name": "Mete Atatüre"
+    }
+   ],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "berkeley",
+   "name": "University of California, Berkeley",
+   "short": "UC Berkeley",
+   "country": "US",
+   "query": "University of California, Berkeley",
+   "kind": "w",
+   "rank": 6,
+   "aliases": [
+    "UCB"
+   ],
+   "head": {
+    "name": "Irfan Siddiqi",
+    "role": "Department Chair",
+    "source": "https://physics.berkeley.edu/sites/default/files/org_chart_march_2026_physics.pdf"
+   },
+   "head_page": "https://physics.berkeley.edu/sites/default/files/org_chart_march_2026_physics.pdf",
+   "staff": [
+    {
+     "name": "Irfan Siddiqi"
+    },
+    {
+     "name": "Yury Kolomensky"
+    },
+    {
+     "name": "Carolyn Chitty"
+    },
+    {
+     "name": "Dan McKinsey"
+    }
+   ],
+   "staff_source": "https://physics.berkeley.edu/sites/default/files/org_chart_march_2026_physics.pdf",
+   "staff_note": "Yalnızca bölüm yönetimi; tam kadro değil."
+  },
+  {
+   "id": "caltech",
+   "name": "California Institute of Technology",
+   "short": "Caltech",
+   "country": "US",
+   "query": "California Institute of Technology",
+   "kind": "w",
+   "rank": 7,
+   "aliases": [],
+   "head": {
+    "name": "Hirosi Ooguri",
+    "role": "PMA Division Chair",
+    "source": "https://www.pma.caltech.edu/people/pma-leadership-and-staff"
+   },
+   "head_page": "https://www.pma.caltech.edu/people/pma-leadership-and-staff",
+   "staff": [
+    {
+     "name": "Hirosi Ooguri"
+    },
+    {
+     "name": "David Hsieh"
+    }
+   ],
+   "staff_source": "https://www.pma.caltech.edu/people/pma-leadership-and-staff",
+   "staff_note": "Yalnızca bölüm yönetimi; tam kadro değil."
+  },
+  {
+   "id": "utokyo",
+   "name": "The University of Tokyo",
+   "short": "Tokyo",
+   "country": "JP",
+   "query": "The University of Tokyo",
+   "kind": "w",
+   "rank": 8,
+   "aliases": [],
+   "head": {
+    "name": "Masahito Ueda",
+    "role": "Chair",
+    "source": "https://www.phys.s.u-tokyo.ac.jp/en/?p=4"
+   },
+   "head_page": "https://www.phys.s.u-tokyo.ac.jp/en/?p=4",
+   "staff": [
+    {
+     "name": "Masahito Ueda"
+    }
+   ],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "eth",
+   "name": "ETH Zurich",
+   "short": "ETH Zürih",
+   "country": "CH",
+   "query": "ETH Zurich",
+   "kind": "w",
+   "rank": 9,
+   "aliases": [
+    "ETHZ"
+   ],
+   "head": null,
+   "head_page": "https://www.phys.ethz.ch/",
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "princeton",
+   "name": "Princeton University",
+   "short": "Princeton",
+   "country": "US",
+   "query": "Princeton University",
+   "kind": "w",
+   "rank": 10,
+   "aliases": [],
+   "head": {
+    "name": "James Olsen",
+    "role": "Department Chair",
+    "source": "https://phy.princeton.edu/people/faculty"
+   },
+   "head_page": "https://phy.princeton.edu/people/faculty",
+   "staff": [
+    {
+     "name": "Dmitry Abanin"
+    },
+    {
+     "name": "Stephen Adler"
+    },
+    {
+     "name": "Michael Aizenman"
+    },
+    {
+     "name": "Nima Arkani-Hamed"
+    },
+    {
+     "name": "Robert Austin"
+    },
+    {
+     "name": "Waseem Bakr"
+    },
+    {
+     "name": "Bogdan A. Bernevig"
+    },
+    {
+     "name": "Ravindra Bhatt"
+    },
+    {
+     "name": "William Bialek"
+    },
+    {
+     "name": "Sylvia Biscoveanu"
+    },
+    {
+     "name": "Grace Bosse"
+    },
+    {
+     "name": "Curtis Callan"
+    },
+    {
+     "name": "Roberto Car"
+    },
+    {
+     "name": "Paul Chaikin"
+    },
+    {
+     "name": "Saptarshi Chaudhuri"
+    },
+    {
+     "name": "Lawrence Cheuk"
+    },
+    {
+     "name": "Mihalis Dafermos"
+    },
+    {
+     "name": "Nathalie P. de Leon"
+    },
+    {
+     "name": "Jo Dunkley"
+    },
+    {
+     "name": "Cristiano Galbiati"
+    },
+    {
+     "name": "Simone Giombi"
+    },
+    {
+     "name": "Sarang Gopalakrishnan"
+    },
+    {
+     "name": "Thomas Gregor"
+    },
+    {
+     "name": "David Gross"
+    },
+    {
+     "name": "Edward Groth"
+    },
+    {
+     "name": "Duncan Haldane"
+    },
+    {
+     "name": "William Happer"
+    },
+    {
+     "name": "M. Zahid Hasan"
+    },
+    {
+     "name": "John Hopfield"
+    },
+    {
+     "name": "Andrew Houck"
+    },
+    {
+     "name": "David Huse"
+    },
+    {
+     "name": "William C. Jones"
+    },
+    {
+     "name": "Igor Klebanov"
+    },
+    {
+     "name": "Andrew Leifer"
+    },
+    {
+     "name": "Biao Lian"
+    },
+    {
+     "name": "Elliott Lieb"
+    },
+    {
+     "name": "Henry W Lin"
+    },
+    {
+     "name": "Mariangela Lisanti"
+    },
+    {
+     "name": "Juan Maldacena"
+    },
+    {
+     "name": "Daniel R. Marlow"
+    },
+    {
+     "name": "Kirk McDonald"
+    },
+    {
+     "name": "Peter Meyers"
+    },
+    {
+     "name": "Katharine Moran"
+    },
+    {
+     "name": "Chiara Nappi"
+    },
+    {
+     "name": "Isobel Ojalvo"
+    },
+    {
+     "name": "James Olsen"
+    },
+    {
+     "name": "Nai Phuan Ong"
+    },
+    {
+     "name": "Lyman A. Page"
+    },
+    {
+     "name": "P. James Peebles"
+    },
+    {
+     "name": "Alexander Polyakov"
+    },
+    {
+     "name": "Frans Pretorius"
+    },
+    {
+     "name": "Silviu Pufu"
+    },
+    {
+     "name": "Gautam Reddy"
+    },
+    {
+     "name": "Michael Romalis"
+    },
+    {
+     "name": "Shinsei Ryu"
+    },
+    {
+     "name": "Peter Schiffer"
+    },
+    {
+     "name": "Leslie Schoop"
+    },
+    {
+     "name": "Nathan Seiberg"
+    },
+    {
+     "name": "Joshua Shaevitz"
+    },
+    {
+     "name": "Mansour Shayegan"
+    },
+    {
+     "name": "Yakov Sinai"
+    },
+    {
+     "name": "A. J. Stewart Smith"
+    },
+    {
+     "name": "Shivaji Sondhi"
+    },
+    {
+     "name": "David N. Spergel"
+    },
+    {
+     "name": "Suzanne T. Staggs"
+    },
+    {
+     "name": "Paul J. Steinhardt"
+    },
+    {
+     "name": "David Tank"
+    },
+    {
+     "name": "Joseph Taylor"
+    },
+    {
+     "name": "Jeffrey D. Thompson"
+    },
+    {
+     "name": "Salvatore Torquato"
+    },
+    {
+     "name": "Daniel Tsui"
+    },
+    {
+     "name": "Christopher Tully"
+    }
+   ],
+   "staff_source": "https://phy.princeton.edu/people/faculty",
+   "staff_note": "Listenin ilk sayfası; bağlı ve emekli üyeler de içinde."
+  },
+  {
+   "id": "nus",
+   "name": "National University of Singapore",
+   "short": "NUS",
+   "country": "SG",
+   "query": "National University of Singapore",
+   "kind": "w",
+   "rank": 11,
+   "aliases": [],
+   "head": null,
+   "head_page": "https://www.physics.nus.edu.sg/people/",
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "imperial",
+   "name": "Imperial College London",
+   "short": "Imperial",
+   "country": "GB",
+   "query": "Imperial College London",
+   "kind": "w",
+   "rank": 12,
+   "aliases": [],
+   "head": {
+    "name": "Michele Dougherty",
+    "role": "Head of Department (sayfa tarihsiz)",
+    "source": "https://www.imperial.ac.uk/physics/about/"
+   },
+   "head_page": "https://www.imperial.ac.uk/physics/about/",
+   "staff": [
+    {
+     "name": "Michele Dougherty"
+    }
+   ],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "pku",
+   "name": "Peking University",
+   "short": "PKU",
+   "country": "CN",
+   "query": "Peking University",
+   "kind": "w",
+   "rank": 13,
+   "aliases": [],
+   "head": null,
+   "head_page": "https://www.phy.pku.edu.cn/",
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "tsinghua",
+   "name": "Tsinghua University",
+   "short": "Tsinghua",
+   "country": "CN",
+   "query": "Tsinghua University",
+   "kind": "w",
+   "rank": 14,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "epfl",
+   "name": "École Polytechnique Fédérale de Lausanne",
+   "short": "EPFL",
+   "country": "CH",
+   "query": "École Polytechnique Fédérale de Lausanne",
+   "kind": "w",
+   "rank": 15,
+   "aliases": [],
+   "head": {
+    "name": "Jean-Paul Kneib",
+    "role": "Director, Institute of Physics",
+    "source": "https://www.epfl.ch/schools/sb/research/iphys/"
+   },
+   "head_page": "https://www.epfl.ch/schools/sb/research/iphys/",
+   "staff": [
+    {
+     "name": "Jean-Paul Kneib"
+    },
+    {
+     "name": "Suliana Manley"
+    },
+    {
+     "name": "Vladimir Manucharyan"
+    }
+   ],
+   "staff_source": "https://www.epfl.ch/schools/sb/research/iphys/",
+   "staff_note": "Yalnızca enstitü yönetimi; tam kadro değil."
+  },
+  {
+   "id": "ucla",
+   "name": "University of California, Los Angeles",
+   "short": "UCLA",
+   "country": "US",
+   "query": "University of California, Los Angeles",
+   "kind": "w",
+   "rank": 16,
+   "aliases": [],
+   "head": {
+    "name": "Stuart Brown",
+    "role": "Chair",
+    "source": "https://www.pa.ucla.edu/faculty.html"
+   },
+   "head_page": "https://www.pa.ucla.edu/faculty.html",
+   "staff": [
+    {
+     "name": "Paulo Alves"
+    },
+    {
+     "name": "Katsushi Arisaka"
+    },
+    {
+     "name": "Michalis Bachtis"
+    },
+    {
+     "name": "Eric Becklin"
+    },
+    {
+     "name": "Zvi Bern"
+    },
+    {
+     "name": "Dolores Bozovic"
+    },
+    {
+     "name": "Stuart Brown"
+    },
+    {
+     "name": "Robijn Bruinsma"
+    },
+    {
+     "name": "Richard Buttery"
+    },
+    {
+     "name": "Wes Campbell"
+    },
+    {
+     "name": "Troy Carter"
+    },
+    {
+     "name": "Sudip Chakravarty"
+    },
+    {
+     "name": "John Cornwall"
+    },
+    {
+     "name": "Ferdinand Coroniti"
+    },
+    {
+     "name": "Robert Cousins"
+    },
+    {
+     "name": "Eric D'Hoker"
+    },
+    {
+     "name": "Tuan Do"
+    },
+    {
+     "name": "Thomas Dumitrescu"
+    },
+    {
+     "name": "Sergio Ferrara"
+    },
+    {
+     "name": "Michael Fitzgerald"
+    },
+    {
+     "name": "Steven Furlanetto"
+    },
+    {
+     "name": "Pradip Gatkine"
+    },
+    {
+     "name": "Walter Gekelman"
+    },
+    {
+     "name": "Graciela Gelmini"
+    },
+    {
+     "name": "Andrea Ghez"
+    },
+    {
+     "name": "George Grüner"
+    },
+    {
+     "name": "Christopher Gutiérrez"
+    },
+    {
+     "name": "Michael Gutperle"
+    },
+    {
+     "name": "Paul Hamilton"
+    },
+    {
+     "name": "Brad Hansen"
+    },
+    {
+     "name": "Jay Hauser"
+    },
+    {
+     "name": "Karoly Holczer"
+    },
+    {
+     "name": "Huan Huang"
+    },
+    {
+     "name": "Eric Hudson"
+    },
+    {
+     "name": "Hongwen Jiang"
+    },
+    {
+     "name": "Alvine Kamaha"
+    },
+    {
+     "name": "Zhongbo Kang"
+    },
+    {
+     "name": "Anshul Kogar"
+    },
+    {
+     "name": "Per Kraus"
+    },
+    {
+     "name": "Alexander Kusenko"
+    },
+    {
+     "name": "James Larkin"
+    },
+    {
+     "name": "David Leibrandt"
+    },
+    {
+     "name": "Matthew Malkan"
+    },
+    {
+     "name": "Ian McLean"
+    },
+    {
+     "name": "Mayank Mehta"
+    },
+    {
+     "name": "Jianwei Miao"
+    },
+    {
+     "name": "George Morales"
+    },
+    {
+     "name": "Warren Mori"
+    },
+    {
+     "name": "Mark Morris"
+    },
+    {
+     "name": "Pietro Musumeci"
+    },
+    {
+     "name": "Smadar Naoz"
+    },
+    {
+     "name": "Ni Ni"
+    },
+    {
+     "name": "Christoph Niemann"
+    },
+    {
+     "name": "Rene Ong"
+    },
+    {
+     "name": "C. Kumar Patel"
+    },
+    {
+     "name": "Claudio Pellegrini"
+    },
+    {
+     "name": "Erik Petigura"
+    },
+    {
+     "name": "Jason Petta"
+    },
+    {
+     "name": "Seth Putterman"
+    },
+    {
+     "name": "B.C. Regan"
+    },
+    {
+     "name": "James Rosenzweig"
+    },
+    {
+     "name": "Rahul Roy"
+    },
+    {
+     "name": "Joseph Rudnick"
+    },
+    {
+     "name": "David Saltzberg"
+    },
+    {
+     "name": "Joshua Samani"
+    },
+    {
+     "name": "Derek Schaeffer"
+    },
+    {
+     "name": "Alice Shapley"
+    },
+    {
+     "name": "Qianhui Shi"
+    },
+    {
+     "name": "Mikhail Solon"
+    },
+    {
+     "name": "Ryan Thorngren"
+    },
+    {
+     "name": "Terry Tomboulis"
+    },
+    {
+     "name": "Tommaso Treu"
+    },
+    {
+     "name": "Yaroslav Tserkovnyak"
+    },
+    {
+     "name": "Jean Turner"
+    },
+    {
+     "name": "Roger Ulrich"
+    },
+    {
+     "name": "Vladimir Vassiliev"
+    },
+    {
+     "name": "Shenshen Wang"
+    },
+    {
+     "name": "Gary Williams"
+    },
+    {
+     "name": "Chun Wa Wong"
+    },
+    {
+     "name": "Alfred Wong"
+    },
+    {
+     "name": "Edward Wright"
+    },
+    {
+     "name": "Young Dae Yoon"
+    },
+    {
+     "name": "Giovanni Zocchi"
+    },
+    {
+     "name": "Benjamin Zuckerman"
+    }
+   ],
+   "staff_source": "https://www.pa.ucla.edu/faculty.html",
+   "staff_note": null
+  },
+  {
+   "id": "ntu",
+   "name": "Nanyang Technological University",
+   "short": "NTU",
+   "country": "SG",
+   "query": "Nanyang Technological University",
+   "kind": "w",
+   "rank": 17,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "uchicago",
+   "name": "University of Chicago",
+   "short": "Chicago",
+   "country": "US",
+   "query": "University of Chicago",
+   "kind": "w",
+   "rank": 18,
+   "aliases": [],
+   "head": null,
+   "head_page": "https://physics.uchicago.edu/",
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "cornell",
+   "name": "Cornell University",
+   "short": "Cornell",
+   "country": "US",
+   "query": "Cornell University",
+   "kind": "w",
+   "rank": 19,
+   "aliases": [],
+   "head": {
+    "name": "Eanna Flanagan",
+    "role": "Department Chair (sayfada Julia Thom-Levy ile birlikte)",
+    "source": "https://physics.cornell.edu/faculty"
+   },
+   "head_page": "https://physics.cornell.edu/faculty",
+   "staff": [
+    {
+     "name": "Eanna Flanagan"
+    },
+    {
+     "name": "Erich Mueller"
+    },
+    {
+     "name": "Liam McAllister"
+    },
+    {
+     "name": "Tomás Arias"
+    },
+    {
+     "name": "Ivan Bazarov"
+    },
+    {
+     "name": "Eberhard Bodenschatz"
+    },
+    {
+     "name": "Yiming Chen"
+    },
+    {
+     "name": "Debanjan Chowdhury"
+    },
+    {
+     "name": "Itai Cohen"
+    },
+    {
+     "name": "Abigail Crites"
+    },
+    {
+     "name": "Csaba Csaki"
+    },
+    {
+     "name": "Nils Deppe"
+    },
+    {
+     "name": "Jennet Dickinson"
+    },
+    {
+     "name": "Eric Dufresne"
+    },
+    {
+     "name": "Veit Elser"
+    },
+    {
+     "name": "Carl Franck"
+    },
+    {
+     "name": "Lawrence Gibbons"
+    },
+    {
+     "name": "Paul Ginsparg"
+    },
+    {
+     "name": "Yuval Grossman"
+    },
+    {
+     "name": "Georg Hoffstaetter de Torquat"
+    },
+    {
+     "name": "Natasha Holmes"
+    },
+    {
+     "name": "Chao-Ming Jian"
+    },
+    {
+     "name": "Eun-Ah Kim"
+    },
+    {
+     "name": "Michael Lawler"
+    },
+    {
+     "name": "Andre Leclair"
+    },
+    {
+     "name": "Matthias Liepe"
+    },
+    {
+     "name": "Xiaomeng Liu"
+    },
+    {
+     "name": "Nigel Lockyer"
+    },
+    {
+     "name": "Jared Maxson"
+    },
+    {
+     "name": "Christopher Myers"
+    },
+    {
+     "name": "Michael Niemack"
+    },
+    {
+     "name": "Matthias Neubert"
+    },
+    {
+     "name": "Katja Nowack"
+    },
+    {
+     "name": "Ritchie Patterson"
+    },
+    {
+     "name": "Maxim Perelstein"
+    },
+    {
+     "name": "Daniel Ralph"
+    },
+    {
+     "name": "Brad Ramshaw"
+    },
+    {
+     "name": "Anders Ryd"
+    },
+    {
+     "name": "Jie Shan"
+    },
+    {
+     "name": "Kyle Shen"
+    },
+    {
+     "name": "Eric Siggia"
+    },
+    {
+     "name": "Julia Thom-Levy"
+    },
+    {
+     "name": "Robert Thorne"
+    },
+    {
+     "name": "Cyrus Umrigar"
+    },
+    {
+     "name": "Z. Jane Wang"
+    },
+    {
+     "name": "Michelle Wang"
+    },
+    {
+     "name": "Hannsjörg Weber"
+    },
+    {
+     "name": "Peter Wittich"
+    }
+   ],
+   "staff_source": "https://physics.cornell.edu/faculty",
+   "staff_note": null
+  },
+  {
+   "id": "sciencetokyo",
+   "name": "Institute of Science Tokyo",
+   "short": "Science Tokyo",
+   "country": "JP",
+   "query": "Tokyo Institute of Technology",
+   "kind": "w",
+   "rank": 20,
+   "aliases": [
+    "Tokyo Tech",
+    "Tokyo Institute of Technology"
+   ],
+   "head": null,
+   "head_page": "https://www.phys.sci.isct.ac.jp/",
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "saclay",
+   "name": "Université Paris-Saclay",
+   "short": "Paris-Saclay",
+   "country": "FR",
+   "query": "Université Paris-Saclay",
+   "kind": "w",
+   "rank": 21,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null
+  },
+  {
+   "id": "yale",
+   "name": "Yale University",
+   "short": "Yale",
+   "country": "US",
+   "query": "Yale University",
+   "kind": "w",
+   "rank": 22,
+   "aliases": [],
+   "head": {
+    "name": "Sarah Demers",
+    "role": "Department Chair",
+    "source": "https://physics.yale.edu/people/faculty"
+   },
+   "head_page": "https://physics.yale.edu/people/faculty",
+   "staff": [
+    {
+     "name": "Eun-Joo Ahn"
+    },
+    {
+     "name": "Charles Ahn"
+    },
+    {
+     "name": "Yoram Alhassid"
+    },
+    {
+     "name": "Thomas Appelquist"
+    },
+    {
+     "name": "Charles Bailyn"
+    },
+    {
+     "name": "Keith Baker"
+    },
+    {
+     "name": "Charles Baltay"
+    },
+    {
+     "name": "Sean Barrett"
+    },
+    {
+     "name": "Joerg Bewersdorf"
+    },
+    {
+     "name": "Charles Brown"
+    },
+    {
+     "name": "Helen Caines"
+    },
+    {
+     "name": "Hui Cao"
+    },
+    {
+     "name": "Richard Casten"
+    },
+    {
+     "name": "Flavio Cavanna"
+    },
+    {
+     "name": "Meng Cheng"
+    },
+    {
+     "name": "Damon Clark"
+    },
+    {
+     "name": "Paolo Coppi"
+    },
+    {
+     "name": "Sarah Demers"
+    },
+    {
+     "name": "Michel Devoret"
+    },
+    {
+     "name": "Thierry Emonet"
+    },
+    {
+     "name": "Matthew Ennis"
+    },
+    {
+     "name": "Marla Geha"
+    },
+    {
+     "name": "Steven Girvin"
+    },
+    {
+     "name": "Larry Gladney"
+    },
+    {
+     "name": "Leonid Glazman"
+    },
+    {
+     "name": "Walter Goldberger"
+    },
+    {
+     "name": "Caitlin Hansen"
+    },
+    {
+     "name": "Jack Harris"
+    },
+    {
+     "name": "John Harris"
+    },
+    {
+     "name": "Laura Havener"
+    },
+    {
+     "name": "Yu He"
+    },
+    {
+     "name": "Karsten Heeger"
+    },
+    {
+     "name": "Victor Henrich"
+    },
+    {
+     "name": "Eduardo Higino da Silva Neto"
+    },
+    {
+     "name": "Jonathon Howard"
+    },
+    {
+     "name": "Francesco Iachello"
+    },
+    {
+     "name": "Sohrab Ismail-Beigi"
+    },
+    {
+     "name": "Steve Lamoreaux"
+    },
+    {
+     "name": "Konrad Lehnert"
+    },
+    {
+     "name": "Andre Levchenko"
+    },
+    {
+     "name": "Christopher Lynn"
+    },
+    {
+     "name": "Benjamin Machta"
+    },
+    {
+     "name": "Reina Maruyama"
+    },
+    {
+     "name": "Harry McNamara"
+    },
+    {
+     "name": "Owen Miller"
+    },
+    {
+     "name": "Chiara Mingarelli"
+    },
+    {
+     "name": "Simon Mochrie"
+    },
+    {
+     "name": "Vincent Moncrief"
+    },
+    {
+     "name": "David Moore"
+    },
+    {
+     "name": "Ian Moult"
+    },
+    {
+     "name": "Berndt Mueller"
+    },
+    {
+     "name": "Michael Murrell"
+    },
+    {
+     "name": "Daisuke Nagai"
+    },
+    {
+     "name": "Priyamvada Natarajan"
+    },
+    {
+     "name": "Nir Navon"
+    },
+    {
+     "name": "Andrew Neitzke"
+    },
+    {
+     "name": "Laura Newburgh"
+    },
+    {
+     "name": "Armita Nourmohammad"
+    },
+    {
+     "name": "Corey O'Hern"
+    },
+    {
+     "name": "Vidvuds Ozolins"
+    },
+    {
+     "name": "Nikhil Padmanabhan"
+    },
+    {
+     "name": "Ornella Palamara"
+    },
+    {
+     "name": "Peter Parker"
+    },
+    {
+     "name": "David Poland"
+    },
+    {
+     "name": "Daniel Prober"
+    },
+    {
+     "name": "Shruti Puri"
+    },
+    {
+     "name": "Diana Qiu"
+    },
+    {
+     "name": "Peter Rakich"
+    },
+    {
+     "name": "Rona Ramos"
+    },
+    {
+     "name": "Nicholas Read"
+    },
+    {
+     "name": "Robert Schoelkopf"
+    },
+    {
+     "name": "John Schotland"
+    },
+    {
+     "name": "Jurgen Schukraft"
+    },
+    {
+     "name": "Ramamurti Shankar"
+    },
+    {
+     "name": "Witold Skiba"
+    },
+    {
+     "name": "John Sous"
+    },
+    {
+     "name": "Adriane Steinacker"
+    },
+    {
+     "name": "A. Douglas Stone"
+    },
+    {
+     "name": "Alison Sweeney"
+    },
+    {
+     "name": "Hong Tang"
+    },
+    {
+     "name": "Paul Tipton"
+    },
+    {
+     "name": "Thomas Ullrich"
+    },
+    {
+     "name": "Meg Urry"
+    },
+    {
+     "name": "Frank van den Bosch"
+    },
+    {
+     "name": "Pieter van Dokkum"
+    },
+    {
+     "name": "John Wettlaufer"
+    },
+    {
+     "name": "Logan Wright"
+    },
+    {
+     "name": "Michael Zeller"
+    }
+   ],
+   "staff_source": "https://physics.yale.edu/people/faculty",
+   "staff_note": null
+  },
+  {
+   "id": "columbia",
+   "name": "Columbia University",
+   "short": "Columbia",
+   "country": "US",
+   "query": "Columbia University",
+   "kind": "w",
+   "rank": 23,
+   "aliases": [],
+   "head": {
+    "name": "Abhay Narayan Pasupathy",
+    "role": "Chair",
+    "source": "https://www.physics.columbia.edu/content/faculty"
+   },
+   "head_page": "https://www.physics.columbia.edu/content/faculty",
+   "staff": [
+    {
+     "name": "Boris Altshuler"
+    },
+    {
+     "name": "Elena Aprile"
+    },
+    {
+     "name": "Ana Asenjo Garcia"
+    },
+    {
+     "name": "Dmitri N. Basov"
+    },
+    {
+     "name": "Andrei M. Beloborodov"
+    },
+    {
+     "name": "Gustaaf H. Brooijmans"
+    },
+    {
+     "name": "Norman H. Christ"
+    },
+    {
+     "name": "Brian A. Cole"
+    },
+    {
+     "name": "Cory Raymond Dean"
+    },
+    {
+     "name": "Frederik M. Denef"
+    },
+    {
+     "name": "Jeremy R. Dodd"
+    },
+    {
+     "name": "Brian Greene"
+    },
+    {
+     "name": "Rebecca I. Grossman"
+    },
+    {
+     "name": "Charles J. Hailey"
+    },
+    {
+     "name": "Tony F. Heinz"
+    },
+    {
+     "name": "J. Colin Hill"
+    },
+    {
+     "name": "Emlyn Willard Hughes"
+    },
+    {
+     "name": "Lam Hui"
+    },
+    {
+     "name": "Georgia Karagiorgi"
+    },
+    {
+     "name": "Yuri Levin"
+    },
+    {
+     "name": "Szabolcs Marka"
+    },
+    {
+     "name": "Robert D. Mawhinney"
+    },
+    {
+     "name": "Morgan May"
+    },
+    {
+     "name": "James W. McIver"
+    },
+    {
+     "name": "Brian David Metzger"
+    },
+    {
+     "name": "Andrew J. Millis"
+    },
+    {
+     "name": "Sebastian Mizera"
+    },
+    {
+     "name": "Alfred H. Mueller"
+    },
+    {
+     "name": "Abhay Narayan Pasupathy"
+    },
+    {
+     "name": "Alberto Nicolis"
+    },
+    {
+     "name": "Hector Ochoa De Eguileor Romillo"
+    },
+    {
+     "name": "Angela Olinto"
+    },
+    {
+     "name": "John A. Parsons"
+    },
+    {
+     "name": "Kerstin M. Perez"
+    },
+    {
+     "name": "Raquel Queiroz"
+    },
+    {
+     "name": "Eric J. Raymer"
+    },
+    {
+     "name": "Mark Ross-Lonergan"
+    },
+    {
+     "name": "Ozgur Sahin"
+    },
+    {
+     "name": "Frank J. Sciulli"
+    },
+    {
+     "name": "Michael Herman Shaevitz"
+    },
+    {
+     "name": "Horst Störmer"
+    },
+    {
+     "name": "Philip Michael Tuts"
+    },
+    {
+     "name": "Yasutomo J. Uemura"
+    },
+    {
+     "name": "Erick J. Weinberg"
+    },
+    {
+     "name": "Sebastian Will"
+    },
+    {
+     "name": "Zhenjie Yan"
+    },
+    {
+     "name": "William Allen Zajc"
+    },
+    {
+     "name": "Tanya Zelevinsky"
+    }
+   ],
+   "staff_source": "https://www.physics.columbia.edu/content/faculty",
+   "staff_note": null
+  },
+  {
+   "id": "ucsb",
+   "name": "University of California, Santa Barbara",
+   "short": "UC Santa Barbara",
+   "country": "US",
+   "query": "University of California, Santa Barbara",
+   "kind": "w",
+   "rank": 23,
+   "aliases": [
+    "UCSB"
+   ],
+   "head": {
+    "name": "David Weld",
+    "role": "Department Chair",
+    "source": "https://www.physics.ucsb.edu/people/faculty"
+   },
+   "head_page": "https://www.physics.ucsb.edu/people/faculty",
+   "staff": [
+    {
+     "name": "Prateek Agrawal"
+    },
+    {
+     "name": "Leon Balents"
+    },
+    {
+     "name": "David Berenstein"
+    },
+    {
+     "name": "Tengiz Bibilashvili"
+    },
+    {
+     "name": "Lars Bildsten"
+    },
+    {
+     "name": "Ania Bleszynski Jayich"
+    },
+    {
+     "name": "Dirk Bouwmeester"
+    },
+    {
+     "name": "Mark Bowick"
+    },
+    {
+     "name": "Brendan Bowler"
+    },
+    {
+     "name": "Frank Brown"
+    },
+    {
+     "name": "Claudio Campagnari"
+    },
+    {
+     "name": "David Caratelli"
+    },
+    {
+     "name": "Jean Carlson"
+    },
+    {
+     "name": "Caitlin Casey"
+    },
+    {
+     "name": "Nathaniel Craig"
+    },
+    {
+     "name": "Michel Devoret"
+    },
+    {
+     "name": "Zvonimir Dogic"
+    },
+    {
+     "name": "Xi Dong"
+    },
+    {
+     "name": "Matthew Fisher"
+    },
+    {
+     "name": "Deborah Fygenson"
+    },
+    {
+     "name": "Robert Geller"
+    },
+    {
+     "name": "Steven Giddings"
+    },
+    {
+     "name": "David Gross"
+    },
+    {
+     "name": "Sathya Guruswamy"
+    },
+    {
+     "name": "Joseph Hennawi"
+    },
+    {
+     "name": "Gary Horowitz"
+    },
+    {
+     "name": "Andy Howell"
+    },
+    {
+     "name": "Joe Incandela"
+    },
+    {
+     "name": "Andrew Jayich"
+    },
+    {
+     "name": "Chenhao Jin"
+    },
+    {
+     "name": "Clifford Johnson"
+    },
+    {
+     "name": "Ousmane Kodio"
+    },
+    {
+     "name": "Georgios Koutroulakis"
+    },
+    {
+     "name": "Everett Lipman"
+    },
+    {
+     "name": "Hugh Lippincott"
+    },
+    {
+     "name": "Matthieu Louis"
+    },
+    {
+     "name": "Philip Lubin"
+    },
+    {
+     "name": "Andreas Ludwig"
+    },
+    {
+     "name": "Xiao Luo"
+    },
+    {
+     "name": "M. Cristina Marchetti"
+    },
+    {
+     "name": "Donald Marolf"
+    },
+    {
+     "name": "Crystal Martin"
+    },
+    {
+     "name": "John Martinis"
+    },
+    {
+     "name": "Benjamin Mazin"
+    },
+    {
+     "name": "Maxwell Millar-Blanchaer"
+    },
+    {
+     "name": "David Morrison"
+    },
+    {
+     "name": "Chetan Nayak"
+    },
+    {
+     "name": "Harry Nelson"
+    },
+    {
+     "name": "S. Peng Oh"
+    },
+    {
+     "name": "David Patterson"
+    },
+    {
+     "name": "Jeffrey Richman"
+    },
+    {
+     "name": "Cyrus Safinya"
+    },
+    {
+     "name": "Omar A. Saleh"
+    },
+    {
+     "name": "Joan-Emma Shea"
+    },
+    {
+     "name": "Mark Sherwin"
+    },
+    {
+     "name": "Boris Shraiman"
+    },
+    {
+     "name": "Sebastian Streichan"
+    },
+    {
+     "name": "David Stuart"
+    },
+    {
+     "name": "Tejaswi Venumadhav Nerella"
+    },
+    {
+     "name": "Sagar Vijay"
+    },
+    {
+     "name": "David Weld"
+    },
+    {
+     "name": "Cenke Xu"
+    },
+    {
+     "name": "Andrea Young"
+    },
+    {
+     "name": "Anthony Zee"
+    }
+   ],
+   "staff_source": "https://www.physics.ucsb.edu/people/faculty",
+   "staff_note": null
+  },
+  {
+   "id": "ucl",
+   "name": "University College London",
+   "short": "UCL",
+   "country": "GB",
+   "query": "University College London",
+   "kind": "w",
+   "rank": 25,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null
+  }
+ ]
+}
