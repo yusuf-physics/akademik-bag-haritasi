@@ -25,7 +25,7 @@ export function searchPeople(people, q, limit = 40) {
     for (const x of t) {
       if (n.includes(x)) score += 2;
       else if (n.some(y => y.startsWith(x))) score += 1;
-      else if (x.length > 1 && n.some(y => y.length === 1 && x.startsWith(y))) score += 0.2;
+      else if (x.length > 1 && x !== t[t.length - 1] && n.some(y => y.length === 1 && x.startsWith(y))) score += 0.2; // baş harf; soyadı için geçmez
       else { ok = false; break; }
     }
     if (!ok || !t.some(x => x.length > 1 && n.some(y => y.startsWith(x)))) continue;

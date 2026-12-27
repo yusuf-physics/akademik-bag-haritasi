@@ -10,6 +10,8 @@ test('arama', () => {
   const people = [{ name: 'Alev Devrim Güçlü', n: 5 }, { name: 'Ali Yılmaz', n: 9 }];
   assert.equal(searchPeople(people, 'guclu dev')[0].name, 'Alev Devrim Güçlü');
   assert.equal(searchPeople(people, 'zzz').length, 0);
+  assert.equal(searchPeople([{ name: 'Edward W. Kolb', n: 5 }], 'Edward Witten').length, 0);
+  assert.equal(searchPeople([{ name: 'A. D. Güçlü', n: 5 }], 'Alev Güçlü').length, 1);
   const u = [{ id: 'itu', name: 'İstanbul Teknik Üniversitesi', short: 'İTÜ', aliases: [] }, { id: 'iu', name: 'İstanbul Üniversitesi', short: 'İÜ', aliases: [] }];
   assert.deepEqual(searchUnis(u, 'itü').map(x => x.id), ['itu']);
   assert.equal(searchUnis(u, 'istanbul üniversitesi fizik').length, 2);

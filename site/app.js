@@ -98,7 +98,8 @@ async function results(q, my) {
       live.innerHTML = l.length ? `<h2>Bu bölümlerin dışındakiler</h2><ul class="list plain">${l.map(p => personRow(p, nf.format(p.n) + ' yayın')).join('')}</ul>` : `<p class="muted">${ps.length || us.length ? 'Başka kimse bulunamadı.' : 'Bu adla kimse bulunamadı. Yazımı kontrol edin ya da yalnızca soyadını deneyin.'}</p>`;
     } catch (e) { if (my === turn) live.innerHTML = `<p class="note">${esc(e.message)}</p>`; }
   };
-  if (ps.length || us.length) { live.innerHTML = '<p class="more"><button>Tüm akademisyenlerde ara</button></p>'; $('button', live).onclick = run; } else run();
+  const found = us.length || ps.some(p => tokens(q).every(x => p.tok.includes(x)));
+  if (found) { live.innerHTML = '<p class="more"><button>Tüm akademisyenlerde ara</button></p>'; $('button', live).onclick = run; } else run();
 }
 
 function unpack(id, d) {
