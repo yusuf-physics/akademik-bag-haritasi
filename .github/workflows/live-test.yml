@@ -1,0 +1,25 @@
+name: Canlı sorgu testi
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [site/app.js, site/core.js, tests/live.mjs, .github/workflows/live-test.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Veri ve site
+        run: |
+          mkdir -p data && git fetch --depth 1 origin data && git archive FETCH_HEAD | tar -x -C data
+          python3 scripts/build.py
+          npm install --no-save --no-package-lock playwright-core@1.55.0
+      - run: |
+          python3 -m http.server 8000 -d site >/dev/null 2>&1 &
+          sleep 2; node tests/live.mjs http://localhost:8000/
