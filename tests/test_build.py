@@ -47,9 +47,9 @@ class Build(unittest.TestCase):
         self.t = tempfile.TemporaryDirectory()
         r = Path(self.t.name)
         (r / "d/works").mkdir(parents=True)
-        uni = dict(id="u1", name="Bir", short="B", country="TR", rank=None, aliases=[], head={"name": "Ali Can Er", "role": "Başkan", "source": "https://x"}, head_page=None,
+        uni = dict(id="u1", name="Bir", short="B", country="TR", rank=None, urap=None, aliases=[], head={"name": "Ali Can Er", "role": "Başkan", "source": "https://x"}, head_page=None,
                    staff=[{"name": "Ali Can Er", "title": "Prof."}, {"name": "Yayını Yok"}], staff_source=None, staff_note=None)
-        (r / "c.json").write_text(json.dumps({"checked": "x", "ranking_source": "x", "universities": [uni]}))
+        (r / "c.json").write_text(json.dumps({"checked": "x", "ranking_source": "x", "turkey_source": "x", "universities": [uni]}))
         (r / "d/institutions.json").write_text(json.dumps({"u1": {"id": "I1"}}))
         works = [
             ["W1", "10/1", "A sufficiently long first title", Y, 1, [a("A1", "A. C. Er", ["I1"]), a("A2", "Bora Tan", ["I1"]), a("A3", "Cem Far", ["I2"])]],
@@ -67,7 +67,7 @@ class Build(unittest.TestCase):
         self.t.cleanup()
 
     def person(self, i):
-        return json.loads((self.o / f"p/{zlib.crc32(i.encode()) % 256}.json").read_text())[i]
+        return json.loads((self.o / f"p/{zlib.crc32(i.encode()) % 2048}.json").read_text())[i]
 
     def test_links(self):
         p = self.person("A1")
@@ -75,12 +75,13 @@ class Build(unittest.TestCase):
         self.assertEqual(p["oa"], ["A1", "A4"])
         self.assertEqual(p["n"], 2)                      # ön baskı ile dergi sürümü tek makale
         self.assertEqual([(c[1], c[3], c[5]) for c in p["contacts"]], [("Cem Far", 2, 0), ("Bora Tan", 1, 1)])
-        self.assertEqual([(c[1], c[3]) for c in p["colleagues"]], [("Deniz Oz", 1), ("Yayını Yok", 0)])
+        self.assertEqual(p["near"], [["A5", 1]])
         self.assertEqual(p["profiles"][0]["head"], "Başkan")
 
     def test_institution(self):
         d = json.loads((self.o / "i/u1.json").read_text())
         self.assertEqual(d["head_pid"], "A1")
+        self.assertEqual([(x[0], x[1]) for x in d["staff"]], [("A1", "Ali Can Er"), (None, "Yayını Yok")])
         self.assertEqual([x[1] for x in d["others"]], ["Deniz Oz"])
 
 

@@ -52,6 +52,21 @@ export function searchUnis(unis, q) {
   }).filter(x => x[0]).sort((a, b) => b[0] - a[0]).map(x => x[1]);
 }
 
+// Aynı kurumda olup ortak makalesi olmayanlar: kurum listesinden, ortak tanıdığı çok olan önce.
+export function colleaguesFrom(rosters, me, contactIds, near) {
+  const mutual = new Map(near), skip = new Set([me, ...contactIds]), out = new Map();
+  for (const { inst, staff, others } of rosters) {
+    const rows = [...staff.map(([id, name, , url]) => ({ id, name, url, staff: 1 })), ...others.map(([id, name]) => ({ id, name, staff: 0 }))];
+    for (const r of rows) {
+      const k = r.id || 'x' + r.name;
+      if (r.id && skip.has(r.id)) continue;
+      if (out.has(k)) out.get(k).insts.push(inst);
+      else out.set(k, { ...r, insts: [inst], papers: 0, mutual: mutual.get(r.id) || 0, type: 'near' });
+    }
+  }
+  return [...out.values()].sort((a, b) => b.mutual - a.mutual || b.staff - a.staff || a.name.localeCompare(b.name, 'tr'));
+}
+
 const short = x => (x || '').split('/').pop();
 export const MAX_AUTHORS = 30;
 // OpenAlex'in canlı yanıtını, hazır kişi dosyalarıyla aynı yapıya çevirir.
@@ -92,7 +107,7 @@ export function fromWorks(author, works, resolve = x => x) {
   for (const c of contacts) { c.type = typeOf(c.papers, c.same); delete c.ref; delete c.iy; }
   return {
     id: me, name: author.display_name, live: true, orcid: short(author.orcid) || null, oa: [me], insts: mine, profiles: [], variants: [],
-    n: papers.length, skipped, contacts, colleagues: [], ncolleagues: 0,
+    n: papers.length, skipped, contacts, colleagues: [],
     links: [...links].map(([oa, n]) => ({ ...insts.get(oa), n })).sort((a, b) => b.n - a.n), papers,
   };
 }

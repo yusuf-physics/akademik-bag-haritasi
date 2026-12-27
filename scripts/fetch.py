@@ -18,14 +18,14 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 API = "https://api.openalex.org"
-WORKERS = 4
+WORKERS = 6
 MAX_MINUTES = 60  # Actions süresi dolmadan dur; kalan birimler ertesi çalışmaya
 MAX_AUTHORS = 30  # daha kalabalık makaleler "tanışıklık" göstermez (büyük deney işbirlikleri)
 # Fizik ve astronomi; Türkiye için bölüm fizikçilerinin sık yayın yaptığı komşu alanlar da taranır.
 FIELDS = {"tr": "fields/31|fields/25|fields/22|fields/16", "w": "fields/31"}
 FIRST_YEAR = {"tr": 2015, "w": 2020}
 DEPT = re.compile(
-    r"\b(physics|physik|fizik|physique|fisica|physiques|phys\.|astronomy|astrophysics|cavendish|clarendon|blackett|iphys)\b", re.I)
+    r"\b(physics|physik|fizik|physiques?|phys\.|f[ií]sica|fysik|fysica|natuurkunde|физик\w*|astronomy|astrophysics|cavendish|clarendon|blackett|iphys)\b", re.I)
 NOT_DEPT = re.compile(r"medical physics|physics education|physics teacher|radiation physics clinic", re.I)
 
 
@@ -46,7 +46,8 @@ class Client:
         if self.key:
             params["api_key"] = self.key
         url = f"{API}/{path}?{urllib.parse.urlencode(params)}"
-        for attempt in range(6):
+        tries = 12
+        for attempt in range(tries):
             with self.lock:
                 if self.left <= 0:
                     self.stop = self.stop or "çağrı bütçesi doldu"
@@ -63,16 +64,19 @@ class Client:
             except urllib.error.HTTPError as e:
                 body = e.read()[:300].decode("utf-8", "replace")
                 if e.code == 429:
-                    if attempt >= 2:
+                    # Yeni hesaplarda kısa süreli hız sınırı var; sunucunun söylediği kadar bekle.
+                    m = re.search(r"retry in (\d+) second", body)
+                    wait = int(m.group(1)) if m else 3 * (attempt + 1)
+                    if wait > 600 or (attempt >= 2 and not m) or attempt >= tries - 1:
                         self.stop = "OpenAlex 429: " + body
                         raise Quota(self.stop)
-                    time.sleep(3 * (attempt + 1))
+                    time.sleep(max(wait, 5 * (attempt + 1)))
                 elif e.code >= 500:
-                    time.sleep(2 ** attempt)
+                    time.sleep(min(2 ** attempt, 30))
                 else:
                     raise RuntimeError(f"OpenAlex {e.code}: {body}") from None
             except (urllib.error.URLError, TimeoutError, ConnectionError):
-                time.sleep(2 ** attempt)
+                time.sleep(min(2 ** attempt, 30))
         raise RuntimeError("OpenAlex yanıt vermedi")
 
 
@@ -175,7 +179,12 @@ def main():
     try:
         for u in unis:
             if u["id"] not in ids:
-                ids[u["id"]] = resolve(client, u)
+                try:
+                    ids[u["id"]] = resolve(client, u)
+                except RuntimeError as e:
+                    failed.append(f"{u['id']}: {e}")
+                    print("HATA", failed[-1], flush=True)
+                    continue
                 print("kurum", u["id"], ids[u["id"]], flush=True)
                 ids_path.write_text(json.dumps(ids, ensure_ascii=False, indent=1), "utf-8")
         # Sıra: hiç alınmamışlar, (anahtar varsa) eksik kalanlar, sonra bayatlayanlar.
@@ -189,6 +198,7 @@ def main():
                 return 1
             age = (now - dt.date.fromisoformat(d["fetched"])).days
             return 2 if age >= (14 if y >= now.year - 1 else 180) else 3
+        units = [x for x in units if x[0]["id"] in ids]
         states = [(state(u, y), n, (u, y)) for n, (u, y) in enumerate(units)]
         queue = [x[2] for x in sorted(states, key=lambda x: x[:2]) if x[0] < 3]
         def run(u, y):
@@ -212,7 +222,7 @@ def main():
                 except RuntimeError as e:
                     failed.append(f"{jobs[j]}: {e}")
                     print("HATA", failed[-1], flush=True)
-                    if len(failed) >= 5:
+                    if len(failed) >= 15:
                         client.stop = "art arda hata"
         if client.stop:
             raise Quota(client.stop)

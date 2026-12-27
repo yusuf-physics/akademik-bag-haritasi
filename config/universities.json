@@ -3,99 +3,93 @@
  "checked": "2026-12-27",
  "universities": [
   {
-   "id": "itu",
-   "name": "İstanbul Teknik Üniversitesi",
-   "short": "İTÜ",
+   "id": "koc",
+   "name": "Koç Üniversitesi",
+   "short": "Koç",
    "country": "TR",
-   "query": "Istanbul Technical University",
+   "query": "Koç University",
    "kind": "tr",
    "rank": null,
    "aliases": [
-    "ITU",
-    "Istanbul Technical University"
+    "Koc University",
+    "KU"
    ],
-   "head": {
-    "name": "Emre Onur Kahya",
-    "role": "Bölüm Başkanı",
-    "source": "https://fizik.itu.edu.tr/hakkimizda/yonetim"
-   },
-   "head_page": "https://fizik.itu.edu.tr/hakkimizda/yonetim",
+   "head": null,
+   "head_page": "https://science.ku.edu.tr/en/departments/physics/faculty/",
    "staff": [
     {
-     "name": "Emre Onur Kahya",
+     "name": "Ali Serpengüzel"
+    },
+    {
+     "name": "Alphan Sennaroğlu"
+    },
+    {
+     "name": "Alper Kiraz"
+    },
+    {
+     "name": "Tekin Dereli"
+    },
+    {
+     "name": "Kaan Güven"
+    },
+    {
+     "name": "Menderes Işkın"
+    },
+    {
+     "name": "Alkan Kabakçıoğlu"
+    },
+    {
+     "name": "Ali Mostafazadeh"
+    },
+    {
+     "name": "Özgür Müstecaplıoğlu"
+    },
+    {
+     "name": "Fethi Mübin Ramazanoğlu"
+    },
+    {
+     "name": "Umran İnan"
+    }
+   ],
+   "staff_source": "https://science.ku.edu.tr/en/departments/physics/research/",
+   "staff_note": "Liste bölümün araştırma sayfasından; tam kadro olmayabilir.",
+   "urap": 1
+  },
+  {
+   "id": "hacettepe",
+   "name": "Hacettepe Üniversitesi",
+   "short": "Hacettepe",
+   "country": "TR",
+   "query": "Hacettepe University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "Hacettepe University"
+   ],
+   "head": {
+    "name": "Mustafa Polat",
+    "role": "Bölüm Başkanı",
+    "source": "https://phys.hacettepe.edu.tr/by_en.php"
+   },
+   "head_page": "https://phys.hacettepe.edu.tr/by_en.php",
+   "staff": [
+    {
+     "name": "Mustafa Polat",
      "title": "Prof. Dr."
     },
     {
-     "name": "Mehmet Özkan",
-     "title": "Prof. Dr. (Bölüm Başkan Yrd.)"
+     "name": "Mehmet Dilaver",
+     "title": "Doç. Dr. (Bölüm Başkan Yrd.)",
+     "url": "https://avesis.hacettepe.edu.tr/dilaver"
     },
     {
-     "name": "Berna Morova",
+     "name": "Gamze Atak",
      "title": "Dr. Öğr. Üyesi (Bölüm Başkan Yrd.)"
-    },
-    {
-     "name": "Özgür Akarsu"
-    },
-    {
-     "name": "Seda Aksoy Esinoğlu"
-    },
-    {
-     "name": "Baki Altuncevahir"
-    },
-    {
-     "name": "Esra Alveroğlu Durucu"
-    },
-    {
-     "name": "Tolga Birkandan"
-    },
-    {
-     "name": "Kerem Cankoçak"
-    },
-    {
-     "name": "Altan Çakır"
-    },
-    {
-     "name": "Zuhal Er"
-    },
-    {
-     "name": "Gülay Fırat Acar"
-    },
-    {
-     "name": "Ali Gelir"
-    },
-    {
-     "name": "Oğuzhan Gürlü"
-    },
-    {
-     "name": "Yakup Hundur"
-    },
-    {
-     "name": "Sevim İşçi"
-    },
-    {
-     "name": "Hakan Karaağaç"
-    },
-    {
-     "name": "Hakkı Tunçay Özer"
-    },
-    {
-     "name": "Mehmet Ramazanoğlu"
-    },
-    {
-     "name": "Cem Servantie"
-    },
-    {
-     "name": "Levent Subaşı"
-    },
-    {
-     "name": "Şaziye Uğur"
-    },
-    {
-     "name": "Yaşar Yılmaz"
     }
    ],
-   "staff_source": "https://www3.fizik.itu.edu.tr/eng/members.php?gid=2",
-   "staff_note": "Kadro listesi bölümün eski sitesinden; tarihi belirtilmemiş, güncel olmayabilir."
+   "staff_source": "https://phys.hacettepe.edu.tr/by_en.php",
+   "staff_note": "Yalnızca bölüm yönetimi; tam kadro değil.",
+   "urap": 2
   },
   {
    "id": "odtu",
@@ -274,1175 +268,104 @@
     }
    ],
    "staff_source": "https://phys.metu.edu.tr/index.php/tr/ogretim-uyeleri",
-   "staff_note": null
+   "staff_note": null,
+   "urap": 3
   },
   {
-   "id": "ytu",
-   "name": "Yıldız Teknik Üniversitesi",
-   "short": "YTÜ",
+   "id": "itu",
+   "name": "İstanbul Teknik Üniversitesi",
+   "short": "İTÜ",
    "country": "TR",
-   "query": "Yıldız Technical University",
+   "query": "Istanbul Technical University",
    "kind": "tr",
    "rank": null,
    "aliases": [
-    "YTU",
-    "Yildiz Technical University"
-   ],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
-   "staff_note": null
-  },
-  {
-   "id": "iu",
-   "name": "İstanbul Üniversitesi",
-   "short": "İÜ",
-   "country": "TR",
-   "query": "Istanbul University",
-   "kind": "tr",
-   "rank": null,
-   "aliases": [
-    "IU",
-    "Istanbul University"
+    "ITU",
+    "Istanbul Technical University"
    ],
    "head": {
-    "name": "Suat Özkorucuklu",
+    "name": "Emre Onur Kahya",
     "role": "Bölüm Başkanı",
-    "source": "https://fizik-fen.istanbul.edu.tr/en/haber/prof-dr-suat-ozkorucuklu-head-of-department-43004E004E00530078003900750043002D0032006E0039007900700046006200610041004F003200370077003200"
+    "source": "https://fizik.itu.edu.tr/hakkimizda/yonetim"
    },
-   "head_page": "https://fizik-fen.istanbul.edu.tr/en/haber/prof-dr-suat-ozkorucuklu-head-of-department-43004E004E00530078003900750043002D0032006E0039007900700046006200610041004F003200370077003200",
+   "head_page": "https://fizik.itu.edu.tr/hakkimizda/yonetim",
    "staff": [
     {
-     "name": "Suat Özkorucuklu",
-     "title": "Prof. Dr."
-    }
-   ],
-   "staff_source": null,
-   "staff_note": null
-  },
-  {
-   "id": "marmara",
-   "name": "Marmara Üniversitesi",
-   "short": "Marmara",
-   "country": "TR",
-   "query": "Marmara University",
-   "kind": "tr",
-   "rank": null,
-   "aliases": [
-    "Marmara University"
-   ],
-   "head": {
-    "name": "Kadir Esmer",
-    "role": "Bölüm Başkanı",
-    "source": "https://fzk-fen.marmara.edu.tr/en/people/faculty"
-   },
-   "head_page": "https://fzk-fen.marmara.edu.tr/en/people/faculty",
-   "staff": [
-    {
-     "name": "Bülent Oktay Akkoyunlu",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/bulentoktay"
-    },
-    {
-     "name": "Şahin Aktaş",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/saktas"
-    },
-    {
-     "name": "Mustafa Alevli",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/mustafaalevli"
-    },
-    {
-     "name": "Ahmet Ataç",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/15791"
-    },
-    {
-     "name": "Erdi Ata Bleda",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/ata.bleda"
-    },
-    {
-     "name": "Nilay Bostan",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://avesis.marmara.edu.tr/nilay.bostan"
-    },
-    {
-     "name": "Saba Arife Bozpolat",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://avesis.marmara.edu.tr/saba.bozpolat"
-    },
-    {
-     "name": "Tuba Çonka Yıldız",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/15985"
-    },
-    {
-     "name": "Caner Değer",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/caner.deger"
-    },
-    {
-     "name": "Özgür Delice",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/ozgur.delice"
-    },
-    {
-     "name": "Fatih Dumludağ",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/fatihdumludag"
-    },
-    {
-     "name": "Kadir Esmer",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/kadir.esmer"
-    },
-    {
-     "name": "Gülşen Görk",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://avesis.marmara.edu.tr/gulsen.kosoglu"
-    },
-    {
-     "name": "Mithat Kaya",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/mithat.kaya"
-    },
-    {
-     "name": "Cengiz Okay",
-     "title": "Doç. Dr.",
-     "url": "https://avesis.marmara.edu.tr/cokay"
-    },
-    {
-     "name": "Makbule Tamkaş",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://avesis.marmara.edu.tr/15964"
-    },
-    {
-     "name": "Cumali Tav",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/ctav"
-    },
-    {
-     "name": "Derya Vural",
-     "title": "Doç. Dr.",
-     "url": "https://avesis.marmara.edu.tr/15015"
-    },
-    {
-     "name": "Uğur Yahşi",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/uyahsi"
-    },
-    {
-     "name": "Ayşe Yumak Yahşi",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/ayumak"
-    },
-    {
-     "name": "Doğan Yaşar",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/15974"
-    },
-    {
-     "name": "İlhan Yavuz",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.marmara.edu.tr/ilhan.yavuz"
-    },
-    {
-     "name": "Ali Zerentürk",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://avesis.marmara.edu.tr/ali.zerenturk"
-    }
-   ],
-   "staff_source": "https://fzk-fen.marmara.edu.tr/en/people/faculty",
-   "staff_note": null
-  },
-  {
-   "id": "gtu",
-   "name": "Gebze Teknik Üniversitesi",
-   "short": "GTÜ",
-   "country": "TR",
-   "query": "Gebze Technical University",
-   "kind": "tr",
-   "rank": null,
-   "aliases": [
-    "GTU",
-    "Gebze Technical University"
-   ],
-   "head": {
-    "name": "Faik Mikailzade",
-    "role": "Bölüm Başkanı",
-    "source": "https://www.gtu.edu.tr/en/kategori/611/12/display.aspx"
-   },
-   "head_page": "https://www.gtu.edu.tr/en/kategori/611/12/display.aspx",
-   "staff": [
-    {
-     "name": "Faik Mikailzade",
-     "title": "Prof. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=188&languageID=1"
-    },
-    {
-     "name": "Bulat Rami",
-     "title": "Prof. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=88&languageID=1"
-    },
-    {
-     "name": "Çetin Kılıç",
-     "title": "Prof. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=120&languageID=1"
-    },
-    {
-     "name": "Fevzi Necati Ecevit",
-     "title": "Prof. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=211&languageID=1"
-    },
-    {
-     "name": "Leyla Çolakerol Arslan",
-     "title": "Prof. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=322&languageID=1"
-    },
-    {
-     "name": "Mevlüt Karabulut",
-     "title": "Prof. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=373&languageID=1"
-    },
-    {
-     "name": "Mirhasan Seyitsoy",
-     "title": "Prof. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=376&languageID=1"
-    },
-    {
-     "name": "Murat Taş",
-     "title": "Prof. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=390&languageID=1"
-    },
-    {
-     "name": "Numan Akdoğan",
-     "title": "Prof. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=415&languageID=1"
-    },
-    {
-     "name": "Osman Öztürk",
-     "title": "Prof. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=440&languageID=1"
-    },
-    {
-     "name": "Savaş Berber",
-     "title": "Prof. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=485&languageID=1"
-    },
-    {
-     "name": "Sergiy Tarapov",
-     "title": "Prof. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=22830&languageID=1"
-    },
-    {
-     "name": "Eda Goldenberg",
-     "title": "Doç. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=997&languageID=1"
-    },
-    {
-     "name": "Georgy Mozzhukhin",
-     "title": "Doç. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=225&languageID=1"
-    },
-    {
-     "name": "Hatice Gülay Algül",
-     "title": "Doç. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=269&languageID=1"
-    },
-    {
-     "name": "Serkan Büyükköse",
-     "title": "Doç. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=513&languageID=1"
-    },
-    {
-     "name": "Sibel Tokdemir Öztürk",
-     "title": "Doç. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=524&languageID=1"
-    },
-    {
-     "name": "Sinan Kazan",
-     "title": "Doç. Dr.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=526&languageID=1"
-    },
-    {
-     "name": "Ali Şems Ahsen",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=34&languageID=1"
-    },
-    {
-     "name": "Bektaş Çolak",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=992&languageID=1"
-    },
-    {
-     "name": "Kamil Çınar",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=988&languageID=1"
-    },
-    {
-     "name": "Kateryna Sova",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=22826&languageID=1"
-    },
-    {
-     "name": "Mahmut Akşit",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=324&languageID=1"
-    },
-    {
-     "name": "Pavel Kupriianov",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=22829&languageID=1"
-    },
-    {
-     "name": "Saime Çiğdem Yorulmaz",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=928&languageID=1"
-    },
-    {
-     "name": "Ayhan Öztürk",
-     "title": "Öğr. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=49&languageID=1"
-    },
-    {
-     "name": "Erdem Demirci",
-     "title": "Öğr. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=174&languageID=1"
-    },
-    {
-     "name": "Fatih Kandaz",
-     "title": "Öğr. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=191&languageID=1"
-    },
-    {
-     "name": "Melek Türksoy Öcal",
-     "title": "Öğr. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=351&languageID=1"
-    },
-    {
-     "name": "Selma Durak Yanar",
-     "title": "Öğr. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=54936&languageID=1"
-    },
-    {
-     "name": "Alp Kılıç",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=24028&languageID=1"
-    },
-    {
-     "name": "Ayşe Sönmez",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=55&languageID=1"
-    },
-    {
-     "name": "Duygu Önal Tayyar",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=136&languageID=1"
-    },
-    {
-     "name": "Mehmet Erdem",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=329&languageID=1"
-    },
-    {
-     "name": "Yasin Şale",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=585&languageID=1"
-    },
-    {
-     "name": "Atacan Tunay Köksal",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=22983&languageID=1"
-    },
-    {
-     "name": "Bilal Bulduk",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=1051&languageID=1"
-    },
-    {
-     "name": "Cem Katma",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=959&languageID=1"
-    },
-    {
-     "name": "Emel Tuğba Ertuğrul",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=23997&languageID=1"
-    },
-    {
-     "name": "Gökhan İlhan",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=1003&languageID=1"
-    },
-    {
-     "name": "Halil Gürsoy",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=251&languageID=1"
-    },
-    {
-     "name": "Hasan Şafak Erdağ",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=24004&languageID=1"
-    },
-    {
-     "name": "İlker Öztoprak",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=1009&languageID=1"
-    },
-    {
-     "name": "Mesadet Asuman Sınmaz Durmuş",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=369&languageID=1"
-    },
-    {
-     "name": "Ozan Pamir Akkoca",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=64503&languageID=1"
-    },
-    {
-     "name": "Recep Furkan Koç",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=24038&languageID=1"
-    },
-    {
-     "name": "Serdar Gören",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=508&languageID=1"
-    },
-    {
-     "name": "Sümeyra Güler Kılıç",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=534&languageID=1"
-    },
-    {
-     "name": "Yusuf Samed İlerisoy",
-     "title": "Arş. Gör.",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=64676&languageID=1"
-    },
-    {
-     "name": "Burcu Binici",
-     "title": "Araştırmacı",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=75032&languageID=1"
-    },
-    {
-     "name": "Cihan Kuzu",
-     "title": "Araştırmacı",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=75031&languageID=1"
-    },
-    {
-     "name": "Murat Salim Karabinaoğlu",
-     "title": "Araştırmacı",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=46631&languageID=1"
-    },
-    {
-     "name": "Murtaza Vefadar",
-     "title": "Araştırmacı",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=54461&languageID=1"
-    },
-    {
-     "name": "Turgay Özkan",
-     "title": "Araştırmacı",
-     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=75030&languageID=1"
-    }
-   ],
-   "staff_source": "https://www.gtu.edu.tr/en/kategori/611/12/display.aspx",
-   "staff_note": null
-  },
-  {
-   "id": "koc",
-   "name": "Koç Üniversitesi",
-   "short": "Koç",
-   "country": "TR",
-   "query": "Koç University",
-   "kind": "tr",
-   "rank": null,
-   "aliases": [
-    "Koc University",
-    "KU"
-   ],
-   "head": null,
-   "head_page": "https://science.ku.edu.tr/en/departments/physics/faculty/",
-   "staff": [
-    {
-     "name": "Ali Serpengüzel"
-    },
-    {
-     "name": "Alphan Sennaroğlu"
-    },
-    {
-     "name": "Alper Kiraz"
-    },
-    {
-     "name": "Tekin Dereli"
-    },
-    {
-     "name": "Kaan Güven"
-    },
-    {
-     "name": "Menderes Işkın"
-    },
-    {
-     "name": "Alkan Kabakçıoğlu"
-    },
-    {
-     "name": "Ali Mostafazadeh"
-    },
-    {
-     "name": "Özgür Müstecaplıoğlu"
-    },
-    {
-     "name": "Fethi Mübin Ramazanoğlu"
-    },
-    {
-     "name": "Umran İnan"
-    }
-   ],
-   "staff_source": "https://science.ku.edu.tr/en/departments/physics/research/",
-   "staff_note": "Liste bölümün araştırma sayfasından; tam kadro olmayabilir."
-  },
-  {
-   "id": "sabanci",
-   "name": "Sabancı Üniversitesi",
-   "short": "Sabancı",
-   "country": "TR",
-   "query": "Sabancı University",
-   "kind": "tr",
-   "rank": null,
-   "aliases": [
-    "SU",
-    "Sabanci University"
-   ],
-   "head": null,
-   "head_page": "https://phys.sabanciuniv.edu/en/people/faculty",
-   "staff": [
-    {
-     "name": "Alhun Aydın"
-    },
-    {
-     "name": "Emrah Kalemci"
-    },
-    {
-     "name": "Ersin Göğüş"
-    },
-    {
-     "name": "Göktuğ Karpat"
-    },
-    {
-     "name": "İnanç Adagideli"
-    },
-    {
-     "name": "İsmet İnönü Kaya"
-    },
-    {
-     "name": "Ünal Ertan"
-    },
-    {
-     "name": "Zafer Gedik"
-    },
-    {
-     "name": "Burç Mısırlıoğlu",
-     "title": "Bağlı öğretim üyesi"
-    },
-    {
-     "name": "Emre Erdem",
-     "title": "Bağlı öğretim üyesi"
-    },
-    {
-     "name": "Gözde İnce",
-     "title": "Bağlı öğretim üyesi"
-    },
-    {
-     "name": "Mehmet Ali Alpar",
-     "title": "Emekli öğretim üyesi"
-    }
-   ],
-   "staff_source": "https://phys.sabanciuniv.edu/en/people/faculty",
-   "staff_note": null
-  },
-  {
-   "id": "sau",
-   "name": "Sakarya Üniversitesi",
-   "short": "SAÜ",
-   "country": "TR",
-   "query": "Sakarya University",
-   "kind": "tr",
-   "rank": null,
-   "aliases": [
-    "SAU",
-    "Sakarya University"
-   ],
-   "head": {
-    "name": "Recep Akkaya",
-    "role": "Bölüm Başkanı",
-    "source": "https://fizik.sakarya.edu.tr/en/personel-liste/17175/89828/administration"
-   },
-   "head_page": "https://fizik.sakarya.edu.tr/en/personel-liste/17175/89828/administration",
-   "staff": [
-    {
-     "name": "Recep Akkaya",
+     "name": "Emre Onur Kahya",
      "title": "Prof. Dr."
     },
     {
-     "name": "Adil Başoğlu",
-     "title": "Prof. Dr.",
-     "url": "https://abasoglu.sakarya.edu.tr"
+     "name": "Mehmet Özkan",
+     "title": "Prof. Dr. (Bölüm Başkan Yrd.)"
     },
     {
-     "name": "Ali Çoruh",
-     "title": "Prof. Dr.",
-     "url": "https://coruh.sakarya.edu.tr"
-    },
-    {
-     "name": "Aligholi Niaei",
-     "title": "Prof. Dr.",
-     "url": "https://aliniaei.sakarya.edu.tr"
-    },
-    {
-     "name": "Davut Avcı",
-     "title": "Prof. Dr.",
-     "url": "https://davci.sakarya.edu.tr"
-    },
-    {
-     "name": "Emre Tabar",
-     "title": "Prof. Dr.",
-     "url": "https://etabar.sakarya.edu.tr"
-    },
-    {
-     "name": "Filiz Ertuğral Yamaç",
-     "title": "Prof. Dr.",
-     "url": "https://ertugral.sakarya.edu.tr"
-    },
-    {
-     "name": "Hakan Yakut",
-     "title": "Prof. Dr.",
-     "url": "https://hyakut.sakarya.edu.tr"
-    },
-    {
-     "name": "Hüseyin Murat Tütüncü",
-     "title": "Prof. Dr.",
-     "url": "https://tutuncu.sakarya.edu.tr"
-    },
-    {
-     "name": "Leyla Özdemir",
-     "title": "Prof. Dr.",
-     "url": "https://lozdemir.sakarya.edu.tr"
-    },
-    {
-     "name": "Mehmet Bektaşoğlu",
-     "title": "Prof. Dr.",
-     "url": "https://mehmetb.sakarya.edu.tr"
-    },
-    {
-     "name": "Ömer Tamer",
-     "title": "Prof. Dr.",
-     "url": "https://omertamer.sakarya.edu.tr"
-    },
-    {
-     "name": "Sadık Bağcı",
-     "title": "Prof. Dr.",
-     "url": "https://sbagci.sakarya.edu.tr"
-    },
-    {
-     "name": "Yusuf Atalay",
-     "title": "Prof. Dr.",
-     "url": "https://yatalay.sakarya.edu.tr"
-    },
-    {
-     "name": "Ali Serdar Arıkan",
-     "title": "Doç. Dr.",
-     "url": "https://sarikan.sakarya.edu.tr"
-    },
-    {
-     "name": "Ertuğrul Karaca",
-     "title": "Doç. Dr.",
-     "url": "https://ertugrulkaraca.sakarya.edu.tr"
-    },
-    {
-     "name": "Hüseyin Yasin Uzunok",
-     "title": "Doç. Dr.",
-     "url": "https://hyuzunok.sakarya.edu.tr"
-    },
-    {
-     "name": "Gülay Günday Konan",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://ggunday.sakarya.edu.tr"
-    },
-    {
-     "name": "Hacı Ahmet Yıldırım",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://ahmety.sakarya.edu.tr"
-    },
-    {
-     "name": "Mohammed Alburiahi",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://alburiahi.sakarya.edu.tr"
-    },
-    {
-     "name": "Nagihan Delibaş",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://caylak.sakarya.edu.tr"
-    },
-    {
-     "name": "Nilüfer Demirci Saygı",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://demirci.sakarya.edu.tr"
-    },
-    {
-     "name": "Selda Eser",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://skabakci.sakarya.edu.tr"
-    },
-    {
-     "name": "Yusuf Karakuş",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://ykarakus.sakarya.edu.tr"
-    },
-    {
-     "name": "Büşra Ata",
-     "title": "Arş. Gör.",
-     "url": "https://busraata.sakarya.edu.tr"
-    },
-    {
-     "name": "Halime Yarar",
-     "title": "Arş. Gör.",
-     "url": "https://halimeyarar.sakarya.edu.tr"
-    },
-    {
-     "name": "Tuana Gel",
-     "title": "Arş. Gör.",
-     "url": "https://tuanagel.sakarya.edu.tr"
-    },
-    {
-     "name": "Tuğçe Ayşegül Çelebi",
-     "title": "Arş. Gör.",
-     "url": "https://tugcecelebi.sakarya.edu.tr"
-    },
-    {
-     "name": "Elif Kemah",
-     "title": "Dr.",
-     "url": "https://elifkemah.sakarya.edu.tr"
-    },
-    {
-     "name": "Gamze Hoşgör",
-     "title": "Dr.",
-     "url": "https://gamzeh.sakarya.edu.tr"
-    },
-    {
-     "name": "Merve Şimşek",
-     "title": "Dr.",
-     "url": "https://mervesimsek.sakarya.edu.tr"
-    }
-   ],
-   "staff_source": "https://fizik.sakarya.edu.tr/en/9238/akademik_kadro_anabilimli",
-   "staff_note": null
-  },
-  {
-   "id": "kou",
-   "name": "Kocaeli Üniversitesi",
-   "short": "KOÜ",
-   "country": "TR",
-   "query": "Kocaeli University",
-   "kind": "tr",
-   "rank": null,
-   "aliases": [
-    "KOU",
-    "Kocaeli University"
-   ],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
-   "staff_note": null
-  },
-  {
-   "id": "ktu",
-   "name": "Karadeniz Teknik Üniversitesi",
-   "short": "KTÜ",
-   "country": "TR",
-   "query": "Karadeniz Technical University",
-   "kind": "tr",
-   "rank": null,
-   "aliases": [
-    "KTU",
-    "Karadeniz Technical University"
-   ],
-   "head": {
-    "name": "Tuncay Bayram",
-    "role": "Bölüm Başkanı",
-    "source": "https://www.ktu.edu.tr/physics/administration"
-   },
-   "head_page": "https://www.ktu.edu.tr/physics/administration",
-   "staff": [
-    {
-     "name": "Gökhan Apaydın",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.ktu.edu.tr/gapaydin"
-    },
-    {
-     "name": "Alev Aydıner",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.ktu.edu.tr/aates"
-    },
-    {
-     "name": "Emin Bacaksız",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.ktu.edu.tr/eminb"
-    },
-    {
-     "name": "Tuncay Bayram",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.ktu.edu.tr/t.bayram"
-    },
-    {
-     "name": "Süleyman Bolat",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.ktu.edu.tr/sbolat"
-    },
-    {
-     "name": "Mehmet Demirci",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.ktu.edu.tr/mehmetdemirci"
-    },
-    {
-     "name": "Belgin Küçükömeroğlu",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.ktu.edu.tr/bel"
-    },
-    {
-     "name": "Tayfur Küçükömeroğlu",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.ktu.edu.tr/tayfun"
-    },
-    {
-     "name": "Engin Tıraşoğlu",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.ktu.edu.tr/engint"
-    },
-    {
-     "name": "Ahmet Hakan Yılmaz",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.ktu.edu.tr/hakany"
-    },
-    {
-     "name": "Uğur Çevik",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.ktu.edu.tr/ugurc"
-    },
-    {
-     "name": "Ali Öztürk",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.ktu.edu.tr/ozturk"
-    },
-    {
-     "name": "Ufuk Kemal Öztürk",
-     "title": "Prof. Dr.",
-     "url": "https://avesis.ktu.edu.tr/kozturk"
-    },
-    {
-     "name": "Selcen Uzun Duran",
-     "title": "Doç. Dr.",
-     "url": "https://avesis.ktu.edu.tr/selcenduran"
-    },
-    {
-     "name": "Kübra Karaoğlu Uzun",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://avesis.ktu.edu.tr/kubrauzun"
-    },
-    {
-     "name": "Muhammad Fauzi Mustamin",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://avesis.ktu.edu.tr/mfmustamin"
-    },
-    {
-     "name": "Emine Yıldırım",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://avesis.ktu.edu.tr/emineyildirim"
-    },
-    {
-     "name": "Ayhan Anıl Akdağ",
-     "title": "Arş. Gör.",
-     "url": "https://avesis.ktu.edu.tr/anilakdag"
-    },
-    {
-     "name": "Taylan Başkan",
-     "title": "Arş. Gör.",
-     "url": "https://avesis.ktu.edu.tr/taylanbaskan"
-    },
-    {
-     "name": "Sedanur Eren",
-     "title": "Arş. Gör.",
-     "url": "https://avesis.ktu.edu.tr/sedanureren"
-    },
-    {
-     "name": "Mehmet Sinan Ergun",
-     "title": "Arş. Gör.",
-     "url": "https://avesis.ktu.edu.tr/msergun"
-    },
-    {
-     "name": "İrem Esin Gümrükçüoğlu",
-     "title": "Arş. Gör.",
-     "url": "https://avesis.ktu.edu.tr/iegumrukcuoglu"
-    },
-    {
-     "name": "Gürsel Kazıl",
-     "title": "Arş. Gör.",
-     "url": "https://avesis.ktu.edu.tr/gurselkazil"
-    },
-    {
-     "name": "Alper Köseoğlu",
-     "title": "Arş. Gör.",
-     "url": "https://avesis.ktu.edu.tr/alperkoseoglu"
-    },
-    {
-     "name": "Sadettin Berkay Şarlı",
-     "title": "Arş. Gör.",
-     "url": "https://avesis.ktu.edu.tr/sbsarli"
-    }
-   ],
-   "staff_source": "https://www.ktu.edu.tr/physics/academicstaff",
-   "staff_note": null
-  },
-  {
-   "id": "iyte",
-   "name": "İzmir Yüksek Teknoloji Enstitüsü",
-   "short": "İYTE",
-   "country": "TR",
-   "query": "Izmir Institute of Technology",
-   "kind": "tr",
-   "rank": null,
-   "aliases": [
-    "IYTE",
-    "IYT",
-    "İYT",
-    "IZTECH"
-   ],
-   "head": {
-    "name": "Alev Devrim Güçlü",
-    "role": "Bölüm Başkanı",
-    "source": "https://physics.iyte.edu.tr/ogretim-uyeleri/"
-   },
-   "head_page": "https://physics.iyte.edu.tr/ogretim-uyeleri/",
-   "staff": [
-    {
-     "name": "Alev Devrim Güçlü",
-     "title": "Prof. Dr."
-    },
-    {
-     "name": "Özgür Çakır",
-     "title": "Doç. Dr."
-    },
-    {
-     "name": "Günnur Güler",
-     "title": "Doç. Dr."
-    },
-    {
-     "name": "Gürcan Aral",
-     "title": "Dr. Öğr. Üyesi"
-    },
-    {
-     "name": "Evren Ataman",
-     "title": "Dr. Öğr. Üyesi"
-    },
-    {
-     "name": "Gülnur Aygün",
-     "title": "Prof. Dr."
-    },
-    {
-     "name": "Nejat Bulut",
-     "title": "Prof. Dr."
-    },
-    {
-     "name": "Cem Çelebi",
-     "title": "Prof. Dr.",
-     "url": "https://qdl.iyte.edu.tr"
-    },
-    {
-     "name": "Recai Erdem",
-     "title": "Prof. Dr."
-    },
-    {
-     "name": "Shahram Jalalzadeh",
-     "title": "Prof. Dr."
-    },
-    {
-     "name": "Orhan Öztürk",
-     "title": "Prof. Dr."
-    },
-    {
-     "name": "Lütfi Özyüzer",
-     "title": "Prof. Dr.",
-     "url": "http://web.iyte.edu.tr/~lutfiozyuzer/"
-    },
-    {
-     "name": "Enver Tarhan",
-     "title": "Doç. Dr."
-    },
-    {
-     "name": "Heeseung Zoe",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://www.gulctp.com/"
-    }
-   ],
-   "staff_source": "https://physics.iyte.edu.tr/ogretim-uyeleri/",
-   "staff_note": null
-  },
-  {
-   "id": "bilkent",
-   "name": "Bilkent Üniversitesi",
-   "short": "Bilkent",
-   "country": "TR",
-   "query": "Bilkent University",
-   "kind": "tr",
-   "rank": null,
-   "aliases": [
-    "Bilkent University"
-   ],
-   "head": {
-    "name": "Ceyhun Bulutay",
-    "role": "Bölüm Başkanı",
-    "source": "https://physics.bilkent.edu.tr/faculty-members"
-   },
-   "head_page": "https://physics.bilkent.edu.tr/faculty-members",
-   "staff": [
-    {
-     "name": "Ceyhun Bulutay",
-     "url": "https://ceyhunbulutay.bilkent.edu.tr"
-    },
-    {
-     "name": "Deniz Aybaş",
-     "url": "https://quantumsensing.bilkent.edu.tr/"
-    },
-    {
-     "name": "Şahin Büyükdağlı",
-     "url": "https://sites.google.com/site/buyukresearch"
-    },
-    {
-     "name": "Hilmi Volkan Demir",
-     "url": "http://volkan.bilkent.edu.tr/"
-    },
-    {
-     "name": "Oğuz Gülseren",
-     "url": "http://www.fen.bilkent.edu.tr/~gulseren/"
-    },
-    {
-     "name": "Aydın Cem Keser"
-    },
-    {
-     "name": "Mehmet Özgür Oktel",
-     "url": "https://oktel.bilkent.edu.tr"
-    },
-    {
-     "name": "Ekmel Özbay",
-     "url": "http://www.fen.bilkent.edu.tr/~ozbay/"
-    },
-    {
-     "name": "Emre Ozan Polat",
-     "url": "http://nanolab.bilkent.edu.tr"
-    },
-    {
-     "name": "Hâldun Sevinçli",
-     "url": "http://fen.bilkent.edu.tr/~sevincli"
-    },
-    {
-     "name": "Sevilay Sevinçli"
-    },
-    {
-     "name": "Manouchehr Takrimi"
-    },
-    {
-     "name": "Bilal Tanatar",
-     "url": "http://www.fen.bilkent.edu.tr/~tanatar/"
-    },
-    {
-     "name": "Bayram Tekin"
-    },
-    {
-     "name": "Onur Tokel",
-     "url": "https://staff.bilkent.edu.tr/onurtokel/"
-    },
-    {
-     "name": "Cemal Yalabık",
-     "url": "http://www.fen.bilkent.edu.tr/~yalabik/"
-    },
-    {
-     "name": "Ali Ulvi Yılmazer"
-    }
-   ],
-   "staff_source": "https://physics.bilkent.edu.tr/faculty-members",
-   "staff_note": null
-  },
-  {
-   "id": "boun",
-   "name": "Boğaziçi Üniversitesi",
-   "short": "Boğaziçi",
-   "country": "TR",
-   "query": "Boğaziçi University",
-   "kind": "tr",
-   "rank": null,
-   "aliases": [
-    "BOUN",
-    "Bogazici University"
-   ],
-   "head": {
-    "name": "Osman Teoman Turgut",
-    "role": "Bölüm Başkan Vekili",
-    "source": "https://bogazici.edu.tr/tr/pages/bolum-baskanliklari/676"
-   },
-   "head_page": "https://bogazici.edu.tr/tr/pages/bolum-baskanliklari/676",
-   "staff": [
-    {
-     "name": "Osman Teoman Turgut",
-     "title": "Prof. Dr."
-    },
-    {
-     "name": "İbrahim Semiz",
-     "title": "Prof. Dr."
-    },
-    {
-     "name": "Hakan Erkol",
-     "title": "Doç. Dr."
-    }
-   ],
-   "staff_source": "https://mediastore.cc.bogazici.edu.tr/web/upload/sayfalar/1507-fen-fakultesi-20260326-153313.pdf",
-   "staff_note": "Yalnızca fakülte raporunda adı geçenler; tam kadro değil."
-  },
-  {
-   "id": "hacettepe",
-   "name": "Hacettepe Üniversitesi",
-   "short": "Hacettepe",
-   "country": "TR",
-   "query": "Hacettepe University",
-   "kind": "tr",
-   "rank": null,
-   "aliases": [
-    "Hacettepe University"
-   ],
-   "head": {
-    "name": "Mustafa Polat",
-    "role": "Bölüm Başkanı",
-    "source": "https://phys.hacettepe.edu.tr/by_en.php"
-   },
-   "head_page": "https://phys.hacettepe.edu.tr/by_en.php",
-   "staff": [
-    {
-     "name": "Mustafa Polat",
-     "title": "Prof. Dr."
-    },
-    {
-     "name": "Mehmet Dilaver",
-     "title": "Doç. Dr. (Bölüm Başkan Yrd.)",
-     "url": "https://avesis.hacettepe.edu.tr/dilaver"
-    },
-    {
-     "name": "Gamze Atak",
+     "name": "Berna Morova",
      "title": "Dr. Öğr. Üyesi (Bölüm Başkan Yrd.)"
+    },
+    {
+     "name": "Özgür Akarsu"
+    },
+    {
+     "name": "Seda Aksoy Esinoğlu"
+    },
+    {
+     "name": "Baki Altuncevahir"
+    },
+    {
+     "name": "Esra Alveroğlu Durucu"
+    },
+    {
+     "name": "Tolga Birkandan"
+    },
+    {
+     "name": "Kerem Cankoçak"
+    },
+    {
+     "name": "Altan Çakır"
+    },
+    {
+     "name": "Zuhal Er"
+    },
+    {
+     "name": "Gülay Fırat Acar"
+    },
+    {
+     "name": "Ali Gelir"
+    },
+    {
+     "name": "Oğuzhan Gürlü"
+    },
+    {
+     "name": "Yakup Hundur"
+    },
+    {
+     "name": "Sevim İşçi"
+    },
+    {
+     "name": "Hakan Karaağaç"
+    },
+    {
+     "name": "Hakkı Tunçay Özer"
+    },
+    {
+     "name": "Mehmet Ramazanoğlu"
+    },
+    {
+     "name": "Cem Servantie"
+    },
+    {
+     "name": "Levent Subaşı"
+    },
+    {
+     "name": "Şaziye Uğur"
+    },
+    {
+     "name": "Yaşar Yılmaz"
     }
    ],
-   "staff_source": "https://phys.hacettepe.edu.tr/by_en.php",
-   "staff_note": "Yalnızca bölüm yönetimi; tam kadro değil."
+   "staff_source": "https://www3.fizik.itu.edu.tr/eng/members.php?gid=2",
+   "staff_note": "Kadro listesi bölümün eski sitesinden; tarihi belirtilmemiş, güncel olmayabilir.",
+   "urap": 4
   },
   {
    "id": "ankara",
@@ -1460,165 +383,8 @@
    "head_page": null,
    "staff": [],
    "staff_source": null,
-   "staff_note": null
-  },
-  {
-   "id": "ege",
-   "name": "Ege Üniversitesi",
-   "short": "Ege",
-   "country": "TR",
-   "query": "Ege University",
-   "kind": "tr",
-   "rank": null,
-   "aliases": [
-    "Ege University"
-   ],
-   "head": null,
-   "head_page": "https://fizik.ege.edu.tr/eng-8918/head_of_department_massage.html",
-   "staff": [
-    {
-     "name": "Mustafa Tepe",
-     "title": "Prof. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=mustafa.tepe"
-    },
-    {
-     "name": "Füsun Çam",
-     "title": "Prof. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=fusun.cam"
-    },
-    {
-     "name": "Cüneyt Çeliktaş",
-     "title": "Prof. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=cuneyt.celiktas"
-    },
-    {
-     "name": "Rena Çiftçi",
-     "title": "Prof. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=rena.ciftci"
-    },
-    {
-     "name": "Murat Gerçeklioğlu",
-     "title": "Prof. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=murat.gerceklioglu"
-    },
-    {
-     "name": "Ozan Ünsalan",
-     "title": "Prof. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=ozan.unsalan"
-    },
-    {
-     "name": "Cemal Parlak",
-     "title": "Prof. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=cemal.parlak"
-    },
-    {
-     "name": "Abdullah Engin Çalık",
-     "title": "Prof. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=engin.calik"
-    },
-    {
-     "name": "Metin Bilge",
-     "title": "Prof. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=metin.bilge"
-    },
-    {
-     "name": "Özgür Afşar",
-     "title": "Doç. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=ozgur.afsar"
-    },
-    {
-     "name": "İlbeyi Avcı",
-     "title": "Doç. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=ilbeyi.avci"
-    },
-    {
-     "name": "Melek Duygu Bilge",
-     "title": "Doç. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=duygu.bilge"
-    },
-    {
-     "name": "Mine Çapar",
-     "title": "Doç. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=mine.capar"
-    },
-    {
-     "name": "Alper Çetinel",
-     "title": "Doç. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=alper.cetinel"
-    },
-    {
-     "name": "Gökhan Utlu",
-     "title": "Doç. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=gokhan.utlu"
-    },
-    {
-     "name": "Emir Haliki",
-     "title": "Doç. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=emir.haliki"
-    },
-    {
-     "name": "Özgür Masalcı",
-     "title": "Doç. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=ozgur.masalci"
-    },
-    {
-     "name": "Hümeyra Örücü",
-     "title": "Doç. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=humeyra.orucu"
-    },
-    {
-     "name": "Buket Canbaz Öztürk",
-     "title": "Doç. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=buket.canbaz.ozturk"
-    },
-    {
-     "name": "İpek Şahin",
-     "title": "Doç. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=ipek.sahin"
-    },
-    {
-     "name": "Hüseyin Şirin",
-     "title": "Doç. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=huseyin.sirin"
-    },
-    {
-     "name": "Aykut Evren Yavuz",
-     "title": "Doç. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=aykut.evren.yavuz"
-    },
-    {
-     "name": "Ahmet Çelikoğlu",
-     "title": "Doç. Dr.",
-     "url": "https://unisis.ege.edu.tr/researcher=ahmet.celikoglu"
-    },
-    {
-     "name": "Mehmet Göz",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://unisis.ege.edu.tr/researcher=mehmet.goz"
-    },
-    {
-     "name": "Oğuz Gürbulak",
-     "title": "Dr. Öğr. Üyesi",
-     "url": "https://unisis.ege.edu.tr/researcher=oguz.gurbulak"
-    },
-    {
-     "name": "İbrahim Özken",
-     "title": "Arş. Gör.",
-     "url": "https://unisis.ege.edu.tr/researcher=ibrahim.ozken"
-    },
-    {
-     "name": "Ertuğrul Özkan",
-     "title": "Arş. Gör.",
-     "url": "https://unisis.ege.edu.tr/researcher=ertugrul.ozkan"
-    },
-    {
-     "name": "Sefer Haşim Burgaz",
-     "title": "Arş. Gör.",
-     "url": "https://unisis.ege.edu.tr/researcher=sefer.hasim.burgaz"
-    }
-   ],
-   "staff_source": "https://fizik.ege.edu.tr/eng-8926/academic_staff.html",
-   "staff_note": null
+   "staff_note": null,
+   "urap": 5
   },
   {
    "id": "gazi",
@@ -1914,7 +680,1979 @@
     }
    ],
    "staff_source": "https://fizik.gazi.edu.tr/akademik-personel",
-   "staff_note": null
+   "staff_note": null,
+   "urap": 6
+  },
+  {
+   "id": "ege",
+   "name": "Ege Üniversitesi",
+   "short": "Ege",
+   "country": "TR",
+   "query": "Ege University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "Ege University"
+   ],
+   "head": null,
+   "head_page": "https://fizik.ege.edu.tr/eng-8918/head_of_department_massage.html",
+   "staff": [
+    {
+     "name": "Mustafa Tepe",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=mustafa.tepe"
+    },
+    {
+     "name": "Füsun Çam",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=fusun.cam"
+    },
+    {
+     "name": "Cüneyt Çeliktaş",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=cuneyt.celiktas"
+    },
+    {
+     "name": "Rena Çiftçi",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=rena.ciftci"
+    },
+    {
+     "name": "Murat Gerçeklioğlu",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=murat.gerceklioglu"
+    },
+    {
+     "name": "Ozan Ünsalan",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=ozan.unsalan"
+    },
+    {
+     "name": "Cemal Parlak",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=cemal.parlak"
+    },
+    {
+     "name": "Abdullah Engin Çalık",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=engin.calik"
+    },
+    {
+     "name": "Metin Bilge",
+     "title": "Prof. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=metin.bilge"
+    },
+    {
+     "name": "Özgür Afşar",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=ozgur.afsar"
+    },
+    {
+     "name": "İlbeyi Avcı",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=ilbeyi.avci"
+    },
+    {
+     "name": "Melek Duygu Bilge",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=duygu.bilge"
+    },
+    {
+     "name": "Mine Çapar",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=mine.capar"
+    },
+    {
+     "name": "Alper Çetinel",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=alper.cetinel"
+    },
+    {
+     "name": "Gökhan Utlu",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=gokhan.utlu"
+    },
+    {
+     "name": "Emir Haliki",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=emir.haliki"
+    },
+    {
+     "name": "Özgür Masalcı",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=ozgur.masalci"
+    },
+    {
+     "name": "Hümeyra Örücü",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=humeyra.orucu"
+    },
+    {
+     "name": "Buket Canbaz Öztürk",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=buket.canbaz.ozturk"
+    },
+    {
+     "name": "İpek Şahin",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=ipek.sahin"
+    },
+    {
+     "name": "Hüseyin Şirin",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=huseyin.sirin"
+    },
+    {
+     "name": "Aykut Evren Yavuz",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=aykut.evren.yavuz"
+    },
+    {
+     "name": "Ahmet Çelikoğlu",
+     "title": "Doç. Dr.",
+     "url": "https://unisis.ege.edu.tr/researcher=ahmet.celikoglu"
+    },
+    {
+     "name": "Mehmet Göz",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://unisis.ege.edu.tr/researcher=mehmet.goz"
+    },
+    {
+     "name": "Oğuz Gürbulak",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://unisis.ege.edu.tr/researcher=oguz.gurbulak"
+    },
+    {
+     "name": "İbrahim Özken",
+     "title": "Arş. Gör.",
+     "url": "https://unisis.ege.edu.tr/researcher=ibrahim.ozken"
+    },
+    {
+     "name": "Ertuğrul Özkan",
+     "title": "Arş. Gör.",
+     "url": "https://unisis.ege.edu.tr/researcher=ertugrul.ozkan"
+    },
+    {
+     "name": "Sefer Haşim Burgaz",
+     "title": "Arş. Gör.",
+     "url": "https://unisis.ege.edu.tr/researcher=sefer.hasim.burgaz"
+    }
+   ],
+   "staff_source": "https://fizik.ege.edu.tr/eng-8926/academic_staff.html",
+   "staff_note": null,
+   "urap": 7
+  },
+  {
+   "id": "iu",
+   "name": "İstanbul Üniversitesi",
+   "short": "İÜ",
+   "country": "TR",
+   "query": "Istanbul University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "IU",
+    "Istanbul University"
+   ],
+   "head": {
+    "name": "Suat Özkorucuklu",
+    "role": "Bölüm Başkanı",
+    "source": "https://fizik-fen.istanbul.edu.tr/en/haber/prof-dr-suat-ozkorucuklu-head-of-department-43004E004E00530078003900750043002D0032006E0039007900700046006200610041004F003200370077003200"
+   },
+   "head_page": "https://fizik-fen.istanbul.edu.tr/en/haber/prof-dr-suat-ozkorucuklu-head-of-department-43004E004E00530078003900750043002D0032006E0039007900700046006200610041004F003200370077003200",
+   "staff": [
+    {
+     "name": "Suat Özkorucuklu",
+     "title": "Prof. Dr."
+    }
+   ],
+   "staff_source": null,
+   "staff_note": null,
+   "urap": 9
+  },
+  {
+   "id": "sabanci",
+   "name": "Sabancı Üniversitesi",
+   "short": "Sabancı",
+   "country": "TR",
+   "query": "Sabancı University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "SU",
+    "Sabanci University"
+   ],
+   "head": null,
+   "head_page": "https://phys.sabanciuniv.edu/en/people/faculty",
+   "staff": [
+    {
+     "name": "Alhun Aydın"
+    },
+    {
+     "name": "Emrah Kalemci"
+    },
+    {
+     "name": "Ersin Göğüş"
+    },
+    {
+     "name": "Göktuğ Karpat"
+    },
+    {
+     "name": "İnanç Adagideli"
+    },
+    {
+     "name": "İsmet İnönü Kaya"
+    },
+    {
+     "name": "Ünal Ertan"
+    },
+    {
+     "name": "Zafer Gedik"
+    },
+    {
+     "name": "Burç Mısırlıoğlu",
+     "title": "Bağlı öğretim üyesi"
+    },
+    {
+     "name": "Emre Erdem",
+     "title": "Bağlı öğretim üyesi"
+    },
+    {
+     "name": "Gözde İnce",
+     "title": "Bağlı öğretim üyesi"
+    },
+    {
+     "name": "Mehmet Ali Alpar",
+     "title": "Emekli öğretim üyesi"
+    }
+   ],
+   "staff_source": "https://phys.sabanciuniv.edu/en/people/faculty",
+   "staff_note": null,
+   "urap": 10
+  },
+  {
+   "id": "ytu",
+   "name": "Yıldız Teknik Üniversitesi",
+   "short": "YTÜ",
+   "country": "TR",
+   "query": "Yıldız Technical University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "YTU",
+    "Yildiz Technical University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "urap": 11
+  },
+  {
+   "id": "gtu",
+   "name": "Gebze Teknik Üniversitesi",
+   "short": "GTÜ",
+   "country": "TR",
+   "query": "Gebze Technical University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "GTU",
+    "Gebze Technical University"
+   ],
+   "head": {
+    "name": "Faik Mikailzade",
+    "role": "Bölüm Başkanı",
+    "source": "https://www.gtu.edu.tr/en/kategori/611/12/display.aspx"
+   },
+   "head_page": "https://www.gtu.edu.tr/en/kategori/611/12/display.aspx",
+   "staff": [
+    {
+     "name": "Faik Mikailzade",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=188&languageID=1"
+    },
+    {
+     "name": "Bulat Rami",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=88&languageID=1"
+    },
+    {
+     "name": "Çetin Kılıç",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=120&languageID=1"
+    },
+    {
+     "name": "Fevzi Necati Ecevit",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=211&languageID=1"
+    },
+    {
+     "name": "Leyla Çolakerol Arslan",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=322&languageID=1"
+    },
+    {
+     "name": "Mevlüt Karabulut",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=373&languageID=1"
+    },
+    {
+     "name": "Mirhasan Seyitsoy",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=376&languageID=1"
+    },
+    {
+     "name": "Murat Taş",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=390&languageID=1"
+    },
+    {
+     "name": "Numan Akdoğan",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=415&languageID=1"
+    },
+    {
+     "name": "Osman Öztürk",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=440&languageID=1"
+    },
+    {
+     "name": "Savaş Berber",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=485&languageID=1"
+    },
+    {
+     "name": "Sergiy Tarapov",
+     "title": "Prof. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=22830&languageID=1"
+    },
+    {
+     "name": "Eda Goldenberg",
+     "title": "Doç. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=997&languageID=1"
+    },
+    {
+     "name": "Georgy Mozzhukhin",
+     "title": "Doç. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=225&languageID=1"
+    },
+    {
+     "name": "Hatice Gülay Algül",
+     "title": "Doç. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=269&languageID=1"
+    },
+    {
+     "name": "Serkan Büyükköse",
+     "title": "Doç. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=513&languageID=1"
+    },
+    {
+     "name": "Sibel Tokdemir Öztürk",
+     "title": "Doç. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=524&languageID=1"
+    },
+    {
+     "name": "Sinan Kazan",
+     "title": "Doç. Dr.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=526&languageID=1"
+    },
+    {
+     "name": "Ali Şems Ahsen",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=34&languageID=1"
+    },
+    {
+     "name": "Bektaş Çolak",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=992&languageID=1"
+    },
+    {
+     "name": "Kamil Çınar",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=988&languageID=1"
+    },
+    {
+     "name": "Kateryna Sova",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=22826&languageID=1"
+    },
+    {
+     "name": "Mahmut Akşit",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=324&languageID=1"
+    },
+    {
+     "name": "Pavel Kupriianov",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=22829&languageID=1"
+    },
+    {
+     "name": "Saime Çiğdem Yorulmaz",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=928&languageID=1"
+    },
+    {
+     "name": "Ayhan Öztürk",
+     "title": "Öğr. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=49&languageID=1"
+    },
+    {
+     "name": "Erdem Demirci",
+     "title": "Öğr. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=174&languageID=1"
+    },
+    {
+     "name": "Fatih Kandaz",
+     "title": "Öğr. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=191&languageID=1"
+    },
+    {
+     "name": "Melek Türksoy Öcal",
+     "title": "Öğr. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=351&languageID=1"
+    },
+    {
+     "name": "Selma Durak Yanar",
+     "title": "Öğr. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=54936&languageID=1"
+    },
+    {
+     "name": "Alp Kılıç",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=24028&languageID=1"
+    },
+    {
+     "name": "Ayşe Sönmez",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=55&languageID=1"
+    },
+    {
+     "name": "Duygu Önal Tayyar",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=136&languageID=1"
+    },
+    {
+     "name": "Mehmet Erdem",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=329&languageID=1"
+    },
+    {
+     "name": "Yasin Şale",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=585&languageID=1"
+    },
+    {
+     "name": "Atacan Tunay Köksal",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=22983&languageID=1"
+    },
+    {
+     "name": "Bilal Bulduk",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=1051&languageID=1"
+    },
+    {
+     "name": "Cem Katma",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=959&languageID=1"
+    },
+    {
+     "name": "Emel Tuğba Ertuğrul",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=23997&languageID=1"
+    },
+    {
+     "name": "Gökhan İlhan",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=1003&languageID=1"
+    },
+    {
+     "name": "Halil Gürsoy",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=251&languageID=1"
+    },
+    {
+     "name": "Hasan Şafak Erdağ",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=24004&languageID=1"
+    },
+    {
+     "name": "İlker Öztoprak",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=1009&languageID=1"
+    },
+    {
+     "name": "Mesadet Asuman Sınmaz Durmuş",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=369&languageID=1"
+    },
+    {
+     "name": "Ozan Pamir Akkoca",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=64503&languageID=1"
+    },
+    {
+     "name": "Recep Furkan Koç",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=24038&languageID=1"
+    },
+    {
+     "name": "Serdar Gören",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=508&languageID=1"
+    },
+    {
+     "name": "Sümeyra Güler Kılıç",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=534&languageID=1"
+    },
+    {
+     "name": "Yusuf Samed İlerisoy",
+     "title": "Arş. Gör.",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=64676&languageID=1"
+    },
+    {
+     "name": "Burcu Binici",
+     "title": "Araştırmacı",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=75032&languageID=1"
+    },
+    {
+     "name": "Cihan Kuzu",
+     "title": "Araştırmacı",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=75031&languageID=1"
+    },
+    {
+     "name": "Murat Salim Karabinaoğlu",
+     "title": "Araştırmacı",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=46631&languageID=1"
+    },
+    {
+     "name": "Murtaza Vefadar",
+     "title": "Araştırmacı",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=54461&languageID=1"
+    },
+    {
+     "name": "Turgay Özkan",
+     "title": "Araştırmacı",
+     "url": "https://akademik.gtu.edu.tr/Arama/SonucAkademisyenKisiselBilgiler?personelID=75030&languageID=1"
+    }
+   ],
+   "staff_source": "https://www.gtu.edu.tr/en/kategori/611/12/display.aspx",
+   "staff_note": null,
+   "urap": 12
+  },
+  {
+   "rank": null,
+   "urap": 13,
+   "aliases": [
+    "Atatürk University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ataturk",
+   "name": "Atatürk Üniversitesi",
+   "short": "Atatürk",
+   "country": "TR",
+   "query": "Atatürk University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 14,
+   "aliases": [
+    "Erciyes University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "erciyes",
+   "name": "Erciyes Üniversitesi",
+   "short": "ERÜ",
+   "country": "TR",
+   "query": "Erciyes University",
+   "kind": "tr"
+  },
+  {
+   "id": "marmara",
+   "name": "Marmara Üniversitesi",
+   "short": "Marmara",
+   "country": "TR",
+   "query": "Marmara University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "Marmara University"
+   ],
+   "head": {
+    "name": "Kadir Esmer",
+    "role": "Bölüm Başkanı",
+    "source": "https://fzk-fen.marmara.edu.tr/en/people/faculty"
+   },
+   "head_page": "https://fzk-fen.marmara.edu.tr/en/people/faculty",
+   "staff": [
+    {
+     "name": "Bülent Oktay Akkoyunlu",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/bulentoktay"
+    },
+    {
+     "name": "Şahin Aktaş",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/saktas"
+    },
+    {
+     "name": "Mustafa Alevli",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/mustafaalevli"
+    },
+    {
+     "name": "Ahmet Ataç",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/15791"
+    },
+    {
+     "name": "Erdi Ata Bleda",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/ata.bleda"
+    },
+    {
+     "name": "Nilay Bostan",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.marmara.edu.tr/nilay.bostan"
+    },
+    {
+     "name": "Saba Arife Bozpolat",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.marmara.edu.tr/saba.bozpolat"
+    },
+    {
+     "name": "Tuba Çonka Yıldız",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/15985"
+    },
+    {
+     "name": "Caner Değer",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/caner.deger"
+    },
+    {
+     "name": "Özgür Delice",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/ozgur.delice"
+    },
+    {
+     "name": "Fatih Dumludağ",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/fatihdumludag"
+    },
+    {
+     "name": "Kadir Esmer",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/kadir.esmer"
+    },
+    {
+     "name": "Gülşen Görk",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.marmara.edu.tr/gulsen.kosoglu"
+    },
+    {
+     "name": "Mithat Kaya",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/mithat.kaya"
+    },
+    {
+     "name": "Cengiz Okay",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.marmara.edu.tr/cokay"
+    },
+    {
+     "name": "Makbule Tamkaş",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.marmara.edu.tr/15964"
+    },
+    {
+     "name": "Cumali Tav",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/ctav"
+    },
+    {
+     "name": "Derya Vural",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.marmara.edu.tr/15015"
+    },
+    {
+     "name": "Uğur Yahşi",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/uyahsi"
+    },
+    {
+     "name": "Ayşe Yumak Yahşi",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/ayumak"
+    },
+    {
+     "name": "Doğan Yaşar",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/15974"
+    },
+    {
+     "name": "İlhan Yavuz",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.marmara.edu.tr/ilhan.yavuz"
+    },
+    {
+     "name": "Ali Zerentürk",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.marmara.edu.tr/ali.zerenturk"
+    }
+   ],
+   "staff_source": "https://fzk-fen.marmara.edu.tr/en/people/faculty",
+   "staff_note": null,
+   "urap": 15
+  },
+  {
+   "id": "bilkent",
+   "name": "Bilkent Üniversitesi",
+   "short": "Bilkent",
+   "country": "TR",
+   "query": "Bilkent University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "Bilkent University"
+   ],
+   "head": {
+    "name": "Ceyhun Bulutay",
+    "role": "Bölüm Başkanı",
+    "source": "https://physics.bilkent.edu.tr/faculty-members"
+   },
+   "head_page": "https://physics.bilkent.edu.tr/faculty-members",
+   "staff": [
+    {
+     "name": "Ceyhun Bulutay",
+     "url": "https://ceyhunbulutay.bilkent.edu.tr"
+    },
+    {
+     "name": "Deniz Aybaş",
+     "url": "https://quantumsensing.bilkent.edu.tr/"
+    },
+    {
+     "name": "Şahin Büyükdağlı",
+     "url": "https://sites.google.com/site/buyukresearch"
+    },
+    {
+     "name": "Hilmi Volkan Demir",
+     "url": "http://volkan.bilkent.edu.tr/"
+    },
+    {
+     "name": "Oğuz Gülseren",
+     "url": "http://www.fen.bilkent.edu.tr/~gulseren/"
+    },
+    {
+     "name": "Aydın Cem Keser"
+    },
+    {
+     "name": "Mehmet Özgür Oktel",
+     "url": "https://oktel.bilkent.edu.tr"
+    },
+    {
+     "name": "Ekmel Özbay",
+     "url": "http://www.fen.bilkent.edu.tr/~ozbay/"
+    },
+    {
+     "name": "Emre Ozan Polat",
+     "url": "http://nanolab.bilkent.edu.tr"
+    },
+    {
+     "name": "Hâldun Sevinçli",
+     "url": "http://fen.bilkent.edu.tr/~sevincli"
+    },
+    {
+     "name": "Sevilay Sevinçli"
+    },
+    {
+     "name": "Manouchehr Takrimi"
+    },
+    {
+     "name": "Bilal Tanatar",
+     "url": "http://www.fen.bilkent.edu.tr/~tanatar/"
+    },
+    {
+     "name": "Bayram Tekin"
+    },
+    {
+     "name": "Onur Tokel",
+     "url": "https://staff.bilkent.edu.tr/onurtokel/"
+    },
+    {
+     "name": "Cemal Yalabık",
+     "url": "http://www.fen.bilkent.edu.tr/~yalabik/"
+    },
+    {
+     "name": "Ali Ulvi Yılmazer"
+    }
+   ],
+   "staff_source": "https://physics.bilkent.edu.tr/faculty-members",
+   "staff_note": null,
+   "urap": 16
+  },
+  {
+   "rank": null,
+   "urap": 17,
+   "aliases": [
+    "Fırat University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "firat",
+   "name": "Fırat Üniversitesi",
+   "short": "Fırat",
+   "country": "TR",
+   "query": "Fırat University",
+   "kind": "tr"
+  },
+  {
+   "id": "boun",
+   "name": "Boğaziçi Üniversitesi",
+   "short": "Boğaziçi",
+   "country": "TR",
+   "query": "Boğaziçi University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "BOUN",
+    "Bogazici University"
+   ],
+   "head": {
+    "name": "Osman Teoman Turgut",
+    "role": "Bölüm Başkan Vekili",
+    "source": "https://bogazici.edu.tr/tr/pages/bolum-baskanliklari/676"
+   },
+   "head_page": "https://bogazici.edu.tr/tr/pages/bolum-baskanliklari/676",
+   "staff": [
+    {
+     "name": "Osman Teoman Turgut",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "İbrahim Semiz",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Hakan Erkol",
+     "title": "Doç. Dr."
+    }
+   ],
+   "staff_source": "https://mediastore.cc.bogazici.edu.tr/web/upload/sayfalar/1507-fen-fakultesi-20260326-153313.pdf",
+   "staff_note": "Yalnızca fakülte raporunda adı geçenler; tam kadro değil.",
+   "urap": 18
+  },
+  {
+   "rank": null,
+   "urap": 19,
+   "aliases": [
+    "Dokuz Eylül University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "deu",
+   "name": "Dokuz Eylül Üniversitesi",
+   "short": "DEÜ",
+   "country": "TR",
+   "query": "Dokuz Eylül University",
+   "kind": "tr"
+  },
+  {
+   "id": "ktu",
+   "name": "Karadeniz Teknik Üniversitesi",
+   "short": "KTÜ",
+   "country": "TR",
+   "query": "Karadeniz Technical University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "KTU",
+    "Karadeniz Technical University"
+   ],
+   "head": {
+    "name": "Tuncay Bayram",
+    "role": "Bölüm Başkanı",
+    "source": "https://www.ktu.edu.tr/physics/administration"
+   },
+   "head_page": "https://www.ktu.edu.tr/physics/administration",
+   "staff": [
+    {
+     "name": "Gökhan Apaydın",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/gapaydin"
+    },
+    {
+     "name": "Alev Aydıner",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/aates"
+    },
+    {
+     "name": "Emin Bacaksız",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/eminb"
+    },
+    {
+     "name": "Tuncay Bayram",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/t.bayram"
+    },
+    {
+     "name": "Süleyman Bolat",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/sbolat"
+    },
+    {
+     "name": "Mehmet Demirci",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/mehmetdemirci"
+    },
+    {
+     "name": "Belgin Küçükömeroğlu",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/bel"
+    },
+    {
+     "name": "Tayfur Küçükömeroğlu",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/tayfun"
+    },
+    {
+     "name": "Engin Tıraşoğlu",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/engint"
+    },
+    {
+     "name": "Ahmet Hakan Yılmaz",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/hakany"
+    },
+    {
+     "name": "Uğur Çevik",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/ugurc"
+    },
+    {
+     "name": "Ali Öztürk",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/ozturk"
+    },
+    {
+     "name": "Ufuk Kemal Öztürk",
+     "title": "Prof. Dr.",
+     "url": "https://avesis.ktu.edu.tr/kozturk"
+    },
+    {
+     "name": "Selcen Uzun Duran",
+     "title": "Doç. Dr.",
+     "url": "https://avesis.ktu.edu.tr/selcenduran"
+    },
+    {
+     "name": "Kübra Karaoğlu Uzun",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.ktu.edu.tr/kubrauzun"
+    },
+    {
+     "name": "Muhammad Fauzi Mustamin",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.ktu.edu.tr/mfmustamin"
+    },
+    {
+     "name": "Emine Yıldırım",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://avesis.ktu.edu.tr/emineyildirim"
+    },
+    {
+     "name": "Ayhan Anıl Akdağ",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/anilakdag"
+    },
+    {
+     "name": "Taylan Başkan",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/taylanbaskan"
+    },
+    {
+     "name": "Sedanur Eren",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/sedanureren"
+    },
+    {
+     "name": "Mehmet Sinan Ergun",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/msergun"
+    },
+    {
+     "name": "İrem Esin Gümrükçüoğlu",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/iegumrukcuoglu"
+    },
+    {
+     "name": "Gürsel Kazıl",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/gurselkazil"
+    },
+    {
+     "name": "Alper Köseoğlu",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/alperkoseoglu"
+    },
+    {
+     "name": "Sadettin Berkay Şarlı",
+     "title": "Arş. Gör.",
+     "url": "https://avesis.ktu.edu.tr/sbsarli"
+    }
+   ],
+   "staff_source": "https://www.ktu.edu.tr/physics/academicstaff",
+   "staff_note": null,
+   "urap": 20
+  },
+  {
+   "rank": null,
+   "urap": 21,
+   "aliases": [
+    "Akdeniz University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "akdeniz",
+   "name": "Akdeniz Üniversitesi",
+   "short": "Akdeniz",
+   "country": "TR",
+   "query": "Akdeniz University",
+   "kind": "tr"
+  },
+  {
+   "id": "iyte",
+   "name": "İzmir Yüksek Teknoloji Enstitüsü",
+   "short": "İYTE",
+   "country": "TR",
+   "query": "Izmir Institute of Technology",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "IYTE",
+    "IYT",
+    "İYT",
+    "IZTECH"
+   ],
+   "head": {
+    "name": "Alev Devrim Güçlü",
+    "role": "Bölüm Başkanı",
+    "source": "https://physics.iyte.edu.tr/ogretim-uyeleri/"
+   },
+   "head_page": "https://physics.iyte.edu.tr/ogretim-uyeleri/",
+   "staff": [
+    {
+     "name": "Alev Devrim Güçlü",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Özgür Çakır",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Günnur Güler",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Gürcan Aral",
+     "title": "Dr. Öğr. Üyesi"
+    },
+    {
+     "name": "Evren Ataman",
+     "title": "Dr. Öğr. Üyesi"
+    },
+    {
+     "name": "Gülnur Aygün",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Nejat Bulut",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Cem Çelebi",
+     "title": "Prof. Dr.",
+     "url": "https://qdl.iyte.edu.tr"
+    },
+    {
+     "name": "Recai Erdem",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Shahram Jalalzadeh",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Orhan Öztürk",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Lütfi Özyüzer",
+     "title": "Prof. Dr.",
+     "url": "http://web.iyte.edu.tr/~lutfiozyuzer/"
+    },
+    {
+     "name": "Enver Tarhan",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Heeseung Zoe",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://www.gulctp.com/"
+    }
+   ],
+   "staff_source": "https://physics.iyte.edu.tr/ogretim-uyeleri/",
+   "staff_note": null,
+   "urap": 22
+  },
+  {
+   "rank": null,
+   "urap": 24,
+   "aliases": [
+    "Çukurova University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "cukurova",
+   "name": "Çukurova Üniversitesi",
+   "short": "ÇÜ",
+   "country": "TR",
+   "query": "Çukurova University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 26,
+   "aliases": [
+    "Selçuk University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "selcuk",
+   "name": "Selçuk Üniversitesi",
+   "short": "Selçuk",
+   "country": "TR",
+   "query": "Selçuk University",
+   "kind": "tr"
+  },
+  {
+   "id": "sau",
+   "name": "Sakarya Üniversitesi",
+   "short": "SAÜ",
+   "country": "TR",
+   "query": "Sakarya University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "SAU",
+    "Sakarya University"
+   ],
+   "head": {
+    "name": "Recep Akkaya",
+    "role": "Bölüm Başkanı",
+    "source": "https://fizik.sakarya.edu.tr/en/personel-liste/17175/89828/administration"
+   },
+   "head_page": "https://fizik.sakarya.edu.tr/en/personel-liste/17175/89828/administration",
+   "staff": [
+    {
+     "name": "Recep Akkaya",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Adil Başoğlu",
+     "title": "Prof. Dr.",
+     "url": "https://abasoglu.sakarya.edu.tr"
+    },
+    {
+     "name": "Ali Çoruh",
+     "title": "Prof. Dr.",
+     "url": "https://coruh.sakarya.edu.tr"
+    },
+    {
+     "name": "Aligholi Niaei",
+     "title": "Prof. Dr.",
+     "url": "https://aliniaei.sakarya.edu.tr"
+    },
+    {
+     "name": "Davut Avcı",
+     "title": "Prof. Dr.",
+     "url": "https://davci.sakarya.edu.tr"
+    },
+    {
+     "name": "Emre Tabar",
+     "title": "Prof. Dr.",
+     "url": "https://etabar.sakarya.edu.tr"
+    },
+    {
+     "name": "Filiz Ertuğral Yamaç",
+     "title": "Prof. Dr.",
+     "url": "https://ertugral.sakarya.edu.tr"
+    },
+    {
+     "name": "Hakan Yakut",
+     "title": "Prof. Dr.",
+     "url": "https://hyakut.sakarya.edu.tr"
+    },
+    {
+     "name": "Hüseyin Murat Tütüncü",
+     "title": "Prof. Dr.",
+     "url": "https://tutuncu.sakarya.edu.tr"
+    },
+    {
+     "name": "Leyla Özdemir",
+     "title": "Prof. Dr.",
+     "url": "https://lozdemir.sakarya.edu.tr"
+    },
+    {
+     "name": "Mehmet Bektaşoğlu",
+     "title": "Prof. Dr.",
+     "url": "https://mehmetb.sakarya.edu.tr"
+    },
+    {
+     "name": "Ömer Tamer",
+     "title": "Prof. Dr.",
+     "url": "https://omertamer.sakarya.edu.tr"
+    },
+    {
+     "name": "Sadık Bağcı",
+     "title": "Prof. Dr.",
+     "url": "https://sbagci.sakarya.edu.tr"
+    },
+    {
+     "name": "Yusuf Atalay",
+     "title": "Prof. Dr.",
+     "url": "https://yatalay.sakarya.edu.tr"
+    },
+    {
+     "name": "Ali Serdar Arıkan",
+     "title": "Doç. Dr.",
+     "url": "https://sarikan.sakarya.edu.tr"
+    },
+    {
+     "name": "Ertuğrul Karaca",
+     "title": "Doç. Dr.",
+     "url": "https://ertugrulkaraca.sakarya.edu.tr"
+    },
+    {
+     "name": "Hüseyin Yasin Uzunok",
+     "title": "Doç. Dr.",
+     "url": "https://hyuzunok.sakarya.edu.tr"
+    },
+    {
+     "name": "Gülay Günday Konan",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://ggunday.sakarya.edu.tr"
+    },
+    {
+     "name": "Hacı Ahmet Yıldırım",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://ahmety.sakarya.edu.tr"
+    },
+    {
+     "name": "Mohammed Alburiahi",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://alburiahi.sakarya.edu.tr"
+    },
+    {
+     "name": "Nagihan Delibaş",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://caylak.sakarya.edu.tr"
+    },
+    {
+     "name": "Nilüfer Demirci Saygı",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://demirci.sakarya.edu.tr"
+    },
+    {
+     "name": "Selda Eser",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://skabakci.sakarya.edu.tr"
+    },
+    {
+     "name": "Yusuf Karakuş",
+     "title": "Dr. Öğr. Üyesi",
+     "url": "https://ykarakus.sakarya.edu.tr"
+    },
+    {
+     "name": "Büşra Ata",
+     "title": "Arş. Gör.",
+     "url": "https://busraata.sakarya.edu.tr"
+    },
+    {
+     "name": "Halime Yarar",
+     "title": "Arş. Gör.",
+     "url": "https://halimeyarar.sakarya.edu.tr"
+    },
+    {
+     "name": "Tuana Gel",
+     "title": "Arş. Gör.",
+     "url": "https://tuanagel.sakarya.edu.tr"
+    },
+    {
+     "name": "Tuğçe Ayşegül Çelebi",
+     "title": "Arş. Gör.",
+     "url": "https://tugcecelebi.sakarya.edu.tr"
+    },
+    {
+     "name": "Elif Kemah",
+     "title": "Dr.",
+     "url": "https://elifkemah.sakarya.edu.tr"
+    },
+    {
+     "name": "Gamze Hoşgör",
+     "title": "Dr.",
+     "url": "https://gamzeh.sakarya.edu.tr"
+    },
+    {
+     "name": "Merve Şimşek",
+     "title": "Dr.",
+     "url": "https://mervesimsek.sakarya.edu.tr"
+    }
+   ],
+   "staff_source": "https://fizik.sakarya.edu.tr/en/9238/akademik_kadro_anabilimli",
+   "staff_note": null,
+   "urap": 28
+  },
+  {
+   "rank": null,
+   "urap": 29,
+   "aliases": [
+    "Ondokuz Mayıs University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "omu",
+   "name": "Ondokuz Mayıs Üniversitesi",
+   "short": "OMÜ",
+   "country": "TR",
+   "query": "Ondokuz Mayıs University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 30,
+   "aliases": [
+    "Bursa Uludağ Üniversitesi"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "uludag",
+   "name": "Bursa Uludağ Üniversitesi",
+   "short": "BUÜ",
+   "country": "TR",
+   "query": "Bursa Uludağ Üniversitesi",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 32,
+   "aliases": [
+    "Eskişehir Osmangazi University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ogu",
+   "name": "Eskişehir Osmangazi Üniversitesi",
+   "short": "ESOGÜ",
+   "country": "TR",
+   "query": "Eskişehir Osmangazi University",
+   "kind": "tr"
+  },
+  {
+   "id": "kou",
+   "name": "Kocaeli Üniversitesi",
+   "short": "KOÜ",
+   "country": "TR",
+   "query": "Kocaeli University",
+   "kind": "tr",
+   "rank": null,
+   "aliases": [
+    "KOU",
+    "Kocaeli University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "urap": 33
+  },
+  {
+   "rank": null,
+   "urap": 35,
+   "aliases": [
+    "İnönü University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "inonu",
+   "name": "İnönü Üniversitesi",
+   "short": "İnönü",
+   "country": "TR",
+   "query": "İnönü University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 39,
+   "aliases": [
+    "Recep Tayyip Erdoğan University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "rteu",
+   "name": "Recep Tayyip Erdoğan Üniversitesi",
+   "short": "RTEÜ",
+   "country": "TR",
+   "query": "Recep Tayyip Erdoğan University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 42,
+   "aliases": [
+    "Süleyman Demirel University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "sdu",
+   "name": "Süleyman Demirel Üniversitesi",
+   "short": "SDÜ",
+   "country": "TR",
+   "query": "Süleyman Demirel University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 43,
+   "aliases": [
+    "Mersin University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "mersin",
+   "name": "Mersin Üniversitesi",
+   "short": "MEÜ",
+   "country": "TR",
+   "query": "Mersin University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 44,
+   "aliases": [
+    "Eskisehir Technical University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "estu",
+   "name": "Eskişehir Teknik Üniversitesi",
+   "short": "ESTÜ",
+   "country": "TR",
+   "query": "Eskisehir Technical University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 45,
+   "aliases": [
+    "Harran University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "harran",
+   "name": "Harran Üniversitesi",
+   "short": "Harran",
+   "country": "TR",
+   "query": "Harran University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 49,
+   "aliases": [
+    "Gaziantep University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "gaziantep",
+   "name": "Gaziantep Üniversitesi",
+   "short": "GAÜN",
+   "country": "TR",
+   "query": "Gaziantep University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 50,
+   "aliases": [
+    "Yeditepe University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "yeditepe",
+   "name": "Yeditepe Üniversitesi",
+   "short": "Yeditepe",
+   "country": "TR",
+   "query": "Yeditepe University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 52,
+   "aliases": [
+    "Çanakkale Onsekiz Mart University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "comu",
+   "name": "Çanakkale Onsekiz Mart Üniversitesi",
+   "short": "ÇOMÜ",
+   "country": "TR",
+   "query": "Çanakkale Onsekiz Mart University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 54,
+   "aliases": [
+    "Sivas Cumhuriyet Üniversitesi"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "cumhuriyet",
+   "name": "Sivas Cumhuriyet Üniversitesi",
+   "short": "SCÜ",
+   "country": "TR",
+   "query": "Sivas Cumhuriyet Üniversitesi",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 55,
+   "aliases": [
+    "Muğla Sıtkı Koçman University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "mku",
+   "name": "Muğla Sıtkı Koçman Üniversitesi",
+   "short": "MSKÜ",
+   "country": "TR",
+   "query": "Muğla Sıtkı Koçman University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 61,
+   "aliases": [
+    "Niğde Ömer Halisdemir University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ohu",
+   "name": "Niğde Ömer Halisdemir Üniversitesi",
+   "short": "NÖHÜ",
+   "country": "TR",
+   "query": "Niğde Ömer Halisdemir University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 63,
+   "aliases": [
+    "Bolu Abant İzzet Baysal Üniversitesi"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ibu",
+   "name": "Bolu Abant İzzet Baysal Üniversitesi",
+   "short": "BAİBÜ",
+   "country": "TR",
+   "query": "Bolu Abant İzzet Baysal Üniversitesi",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 64,
+   "aliases": [
+    "Manisa Celal Bayar University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "cbu",
+   "name": "Manisa Celâl Bayar Üniversitesi",
+   "short": "MCBÜ",
+   "country": "TR",
+   "query": "Manisa Celal Bayar University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 68,
+   "aliases": [
+    "Adnan Menderes University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "adu",
+   "name": "Aydın Adnan Menderes Üniversitesi",
+   "short": "ADÜ",
+   "country": "TR",
+   "query": "Adnan Menderes University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 70,
+   "aliases": [
+    "Pamukkale University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "pau",
+   "name": "Pamukkale Üniversitesi",
+   "short": "PAÜ",
+   "country": "TR",
+   "query": "Pamukkale University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 73,
+   "aliases": [
+    "Bursa Technical University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "btu",
+   "name": "Bursa Teknik Üniversitesi",
+   "short": "BTÜ",
+   "country": "TR",
+   "query": "Bursa Technical University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 79,
+   "aliases": [
+    "Zonguldak Bülent Ecevit University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "beun",
+   "name": "Zonguldak Bülent Ecevit Üniversitesi",
+   "short": "BEÜN",
+   "country": "TR",
+   "query": "Zonguldak Bülent Ecevit University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 80,
+   "aliases": [
+    "Tekirdağ Namık Kemal University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "nku",
+   "name": "Tekirdağ Namık Kemal Üniversitesi",
+   "short": "NKÜ",
+   "country": "TR",
+   "query": "Tekirdağ Namık Kemal University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 86,
+   "aliases": [
+    "Çankırı Karatekin University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "karatekin",
+   "name": "Çankırı Karatekin Üniversitesi",
+   "short": "ÇAKÜ",
+   "country": "TR",
+   "query": "Çankırı Karatekin University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 89,
+   "aliases": [
+    "Kırıkkale University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "kku",
+   "name": "Kırıkkale Üniversitesi",
+   "short": "KKÜ",
+   "country": "TR",
+   "query": "Kırıkkale University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 91,
+   "aliases": [
+    "Trakya University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "trakya",
+   "name": "Trakya Üniversitesi",
+   "short": "TÜ",
+   "country": "TR",
+   "query": "Trakya University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 94,
+   "aliases": [
+    "Dicle University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "dicle",
+   "name": "Dicle Üniversitesi",
+   "short": "DÜ",
+   "country": "TR",
+   "query": "Dicle University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": 96,
+   "aliases": [
+    "Izmir University of Economics"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ieu",
+   "name": "İzmir Ekonomi Üniversitesi",
+   "short": "İEÜ",
+   "country": "TR",
+   "query": "Izmir University of Economics",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": null,
+   "aliases": [
+    "Ankara Hacı Bayram Veli University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "hbv",
+   "name": "Ankara Hacı Bayram Veli Üniversitesi",
+   "short": "AHBV",
+   "country": "TR",
+   "query": "Ankara Hacı Bayram Veli University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": null,
+   "aliases": [
+    "Balıkesir University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "balikesir",
+   "name": "Balıkesir Üniversitesi",
+   "short": "BAÜN",
+   "country": "TR",
+   "query": "Balıkesir University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": null,
+   "aliases": [
+    "Kafkas University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "kafkas",
+   "name": "Kafkas Üniversitesi",
+   "short": "KAÜ",
+   "country": "TR",
+   "query": "Kafkas University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": null,
+   "aliases": [
+    "Kütahya Dumlupınar University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "dpu",
+   "name": "Kütahya Dumlupınar Üniversitesi",
+   "short": "DPÜ",
+   "country": "TR",
+   "query": "Kütahya Dumlupınar University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": null,
+   "aliases": [
+    "Mimar Sinan Fine Arts University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "msgsu",
+   "name": "Mimar Sinan Güzel Sanatlar Üniversitesi",
+   "short": "MSGSÜ",
+   "country": "TR",
+   "query": "Mimar Sinan Fine Arts University",
+   "kind": "tr"
+  },
+  {
+   "rank": null,
+   "urap": null,
+   "aliases": [
+    "Osmaniye Korkut Ata University"
+   ],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "oku",
+   "name": "Osmaniye Korkut Ata Üniversitesi",
+   "short": "OKÜ",
+   "country": "TR",
+   "query": "Osmaniye Korkut Ata University",
+   "kind": "tr"
   },
   {
    "id": "mit",
@@ -2270,7 +3008,8 @@
     }
    ],
    "staff_source": "https://physics.mit.edu/faculty",
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "harvard",
@@ -2440,7 +3179,8 @@
     }
    ],
    "staff_source": "https://www.physics.harvard.edu/people/faculty",
-   "staff_note": "Listenin yalnızca ilk sayfası alınabildi (A–M)."
+   "staff_note": "Listenin yalnızca ilk sayfası alınabildi (A–M).",
+   "urap": null
   },
   {
    "id": "oxford",
@@ -2455,7 +3195,8 @@
    "head_page": "https://www.physics.ox.ac.uk/our-people",
    "staff": [],
    "staff_source": null,
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "stanford",
@@ -2625,7 +3366,8 @@
     }
    ],
    "staff_source": "https://physics.stanford.edu/people/faculty",
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "cambridge",
@@ -2650,7 +3392,8 @@
     }
    ],
    "staff_source": null,
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "berkeley",
@@ -2684,7 +3427,8 @@
     }
    ],
    "staff_source": "https://physics.berkeley.edu/sites/default/files/org_chart_march_2026_physics.pdf",
-   "staff_note": "Yalnızca bölüm yönetimi; tam kadro değil."
+   "staff_note": "Yalnızca bölüm yönetimi; tam kadro değil.",
+   "urap": null
   },
   {
    "id": "caltech",
@@ -2710,7 +3454,8 @@
     }
    ],
    "staff_source": "https://www.pma.caltech.edu/people/pma-leadership-and-staff",
-   "staff_note": "Yalnızca bölüm yönetimi; tam kadro değil."
+   "staff_note": "Yalnızca bölüm yönetimi; tam kadro değil.",
+   "urap": null
   },
   {
    "id": "utokyo",
@@ -2733,7 +3478,8 @@
     }
    ],
    "staff_source": null,
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "eth",
@@ -2750,7 +3496,8 @@
    "head_page": "https://www.phys.ethz.ch/",
    "staff": [],
    "staff_source": null,
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "princeton",
@@ -2986,7 +3733,8 @@
     }
    ],
    "staff_source": "https://phy.princeton.edu/people/faculty",
-   "staff_note": "Listenin ilk sayfası; bağlı ve emekli üyeler de içinde."
+   "staff_note": "Listenin ilk sayfası; bağlı ve emekli üyeler de içinde.",
+   "urap": null
   },
   {
    "id": "nus",
@@ -3001,7 +3749,8 @@
    "head_page": "https://www.physics.nus.edu.sg/people/",
    "staff": [],
    "staff_source": null,
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "imperial",
@@ -3024,7 +3773,8 @@
     }
    ],
    "staff_source": null,
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "pku",
@@ -3039,7 +3789,8 @@
    "head_page": "https://www.phy.pku.edu.cn/",
    "staff": [],
    "staff_source": null,
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "tsinghua",
@@ -3054,7 +3805,8 @@
    "head_page": null,
    "staff": [],
    "staff_source": null,
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "epfl",
@@ -3083,7 +3835,8 @@
     }
    ],
    "staff_source": "https://www.epfl.ch/schools/sb/research/iphys/",
-   "staff_note": "Yalnızca enstitü yönetimi; tam kadro değil."
+   "staff_note": "Yalnızca enstitü yönetimi; tam kadro değil.",
+   "urap": null
   },
   {
    "id": "ucla",
@@ -3355,7 +4108,8 @@
     }
    ],
    "staff_source": "https://www.pa.ucla.edu/faculty.html",
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "ntu",
@@ -3370,7 +4124,8 @@
    "head_page": null,
    "staff": [],
    "staff_source": null,
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "uchicago",
@@ -3385,7 +4140,8 @@
    "head_page": "https://physics.uchicago.edu/",
    "staff": [],
    "staff_source": null,
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "cornell",
@@ -3549,7 +4305,8 @@
     }
    ],
    "staff_source": "https://physics.cornell.edu/faculty",
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "sciencetokyo",
@@ -3567,7 +4324,8 @@
    "head_page": "https://www.phys.sci.isct.ac.jp/",
    "staff": [],
    "staff_source": null,
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "saclay",
@@ -3582,7 +4340,8 @@
    "head_page": null,
    "staff": [],
    "staff_source": null,
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "yale",
@@ -3866,7 +4625,8 @@
     }
    ],
    "staff_source": "https://physics.yale.edu/people/faculty",
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "columbia",
@@ -4030,7 +4790,8 @@
     }
    ],
    "staff_source": "https://www.physics.columbia.edu/content/faculty",
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "ucsb",
@@ -4244,7 +5005,8 @@
     }
    ],
    "staff_source": "https://www.physics.ucsb.edu/people/faculty",
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
   },
   {
    "id": "ucl",
@@ -4259,7 +5021,1241 @@
    "head_page": null,
    "staff": [],
    "staff_source": null,
-   "staff_note": null
+   "staff_note": null,
+   "urap": null
+  },
+  {
+   "rank": 26,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "kyoto",
+   "name": "Kyoto University",
+   "short": "Kyoto University",
+   "country": "JP",
+   "query": "Kyoto University",
+   "kind": "w"
+  },
+  {
+   "rank": 27,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "tum",
+   "name": "Technical University of Munich",
+   "short": "TUM",
+   "country": "DE",
+   "query": "Technical University of Munich",
+   "kind": "w"
+  },
+  {
+   "rank": 28,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "snu",
+   "name": "Seoul National University",
+   "short": "SNU",
+   "country": "KR",
+   "query": "Seoul National University",
+   "kind": "w"
+  },
+  {
+   "rank": 29,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "uiuc",
+   "name": "University of Illinois Urbana-Champaign",
+   "short": "UIUC",
+   "country": "US",
+   "query": "University of Illinois Urbana-Champaign",
+   "kind": "w"
+  },
+  {
+   "rank": 29,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "toronto",
+   "name": "University of Toronto",
+   "short": "University of Toronto",
+   "country": "CA",
+   "query": "University of Toronto",
+   "kind": "w"
+  },
+  {
+   "rank": 31,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "utaustin",
+   "name": "The University of Texas at Austin",
+   "short": "UT Austin",
+   "country": "US",
+   "query": "The University of Texas at Austin",
+   "kind": "w"
+  },
+  {
+   "rank": 32,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "sorbonne",
+   "name": "Sorbonne Université",
+   "short": "Sorbonne Université",
+   "country": "FR",
+   "query": "Sorbonne Université",
+   "kind": "w"
+  },
+  {
+   "rank": 32,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "psl",
+   "name": "Université Paris Sciences et Lettres",
+   "short": "PSL",
+   "country": "FR",
+   "query": "Université Paris Sciences et Lettres",
+   "kind": "w"
+  },
+  {
+   "rank": 34,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "manchester",
+   "name": "University of Manchester",
+   "short": "University of Manchester",
+   "country": "GB",
+   "query": "University of Manchester",
+   "kind": "w"
+  },
+  {
+   "rank": 34,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "michigan",
+   "name": "University of Michigan",
+   "short": "University of Michigan",
+   "country": "US",
+   "query": "University of Michigan",
+   "kind": "w"
+  },
+  {
+   "rank": 36,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "sjtu",
+   "name": "Shanghai Jiao Tong University",
+   "short": "SJTU",
+   "country": "CN",
+   "query": "Shanghai Jiao Tong University",
+   "kind": "w"
+  },
+  {
+   "rank": 37,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ucsd",
+   "name": "University of California San Diego",
+   "short": "UCSD",
+   "country": "US",
+   "query": "University of California San Diego",
+   "kind": "w"
+  },
+  {
+   "rank": 38,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "sapienza",
+   "name": "Sapienza University of Rome",
+   "short": "Sapienza University of Rome",
+   "country": "IT",
+   "query": "Sapienza University of Rome",
+   "kind": "w"
+  },
+  {
+   "rank": 39,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "delft",
+   "name": "Delft University of Technology",
+   "short": "TU Delft",
+   "country": "NL",
+   "query": "Delft University of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": 39,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "lmu",
+   "name": "Ludwig-Maximilians-Universität München",
+   "short": "LMU",
+   "country": "DE",
+   "query": "Ludwig-Maximilians-Universität München",
+   "kind": "w"
+  },
+  {
+   "rank": 41,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "umd",
+   "name": "University of Maryland, College Park",
+   "short": "UMD",
+   "country": "US",
+   "query": "University of Maryland, College Park",
+   "kind": "w"
+  },
+  {
+   "rank": 42,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "edinburgh",
+   "name": "University of Edinburgh",
+   "short": "University of Edinburgh",
+   "country": "GB",
+   "query": "University of Edinburgh",
+   "kind": "w"
+  },
+  {
+   "rank": 43,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ustc",
+   "name": "University of Science and Technology of China",
+   "short": "USTC",
+   "country": "CN",
+   "query": "University of Science and Technology of China",
+   "kind": "w"
+  },
+  {
+   "rank": 43,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "heidelberg",
+   "name": "Heidelberg University",
+   "short": "Heidelberg University",
+   "country": "DE",
+   "query": "Heidelberg University",
+   "kind": "w"
+  },
+  {
+   "rank": 45,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ipparis",
+   "name": "Institut Polytechnique de Paris",
+   "short": "Institut Polytechnique de Paris",
+   "country": "FR",
+   "query": "Institut Polytechnique de Paris",
+   "kind": "w"
+  },
+  {
+   "rank": 46,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "tohoku",
+   "name": "Tohoku University",
+   "short": "Tohoku University",
+   "country": "JP",
+   "query": "Tohoku University",
+   "kind": "w"
+  },
+  {
+   "rank": 47,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "fudan",
+   "name": "Fudan University",
+   "short": "Fudan University",
+   "country": "CN",
+   "query": "Fudan University",
+   "kind": "w"
+  },
+  {
+   "rank": 48,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "anu",
+   "name": "Australian National University",
+   "short": "ANU",
+   "country": "AU",
+   "query": "Australian National University",
+   "kind": "w"
+  },
+  {
+   "rank": 48,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "upenn",
+   "name": "University of Pennsylvania",
+   "short": "UPenn",
+   "country": "US",
+   "query": "University of Pennsylvania",
+   "kind": "w"
+  },
+  {
+   "rank": 50,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ubc",
+   "name": "University of British Columbia",
+   "short": "UBC",
+   "country": "CA",
+   "query": "University of British Columbia",
+   "kind": "w"
+  },
+  {
+   "rank": 50,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "washington",
+   "name": "University of Washington",
+   "short": "University of Washington",
+   "country": "US",
+   "query": "University of Washington",
+   "kind": "w"
+  },
+  {
+   "rank": 52,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "postech",
+   "name": "Pohang University of Science and Technology",
+   "short": "POSTECH",
+   "country": "KR",
+   "query": "Pohang University of Science and Technology",
+   "kind": "w"
+  },
+  {
+   "rank": 53,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "gatech",
+   "name": "Georgia Institute of Technology",
+   "short": "Georgia Tech",
+   "country": "US",
+   "query": "Georgia Institute of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": 54,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "osaka",
+   "name": "The University of Osaka",
+   "short": "The University of Osaka",
+   "country": "JP",
+   "query": "Osaka University",
+   "kind": "w"
+  },
+  {
+   "rank": 55,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "kit",
+   "name": "Karlsruhe Institute of Technology",
+   "short": "KIT",
+   "country": "DE",
+   "query": "Karlsruhe Institute of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": 56,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "msu-ru",
+   "name": "Lomonosov Moscow State University",
+   "short": "Lomonosov Moscow State University",
+   "country": "RU",
+   "query": "Lomonosov Moscow State University",
+   "kind": "w"
+  },
+  {
+   "rank": 57,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "melbourne",
+   "name": "The University of Melbourne",
+   "short": "The University of Melbourne",
+   "country": "AU",
+   "query": "University of Melbourne",
+   "kind": "w"
+  },
+  {
+   "rank": 57,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "amsterdam",
+   "name": "University of Amsterdam",
+   "short": "UvA",
+   "country": "NL",
+   "query": "University of Amsterdam",
+   "kind": "w"
+  },
+  {
+   "rank": 57,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "colorado",
+   "name": "University of Colorado Boulder",
+   "short": "University of Colorado Boulder",
+   "country": "US",
+   "query": "University of Colorado Boulder",
+   "kind": "w"
+  },
+  {
+   "rank": 60,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "nagoya",
+   "name": "Nagoya University",
+   "short": "Nagoya University",
+   "country": "JP",
+   "query": "Nagoya University",
+   "kind": "w"
+  },
+  {
+   "rank": 61,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "mcgill",
+   "name": "McGill University",
+   "short": "McGill University",
+   "country": "CA",
+   "query": "McGill University",
+   "kind": "w"
+  },
+  {
+   "rank": 61,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "psu",
+   "name": "Pennsylvania State University",
+   "short": "Penn State",
+   "country": "US",
+   "query": "Pennsylvania State University",
+   "kind": "w"
+  },
+  {
+   "rank": 63,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "hku",
+   "name": "University of Hong Kong",
+   "short": "HKU",
+   "country": "HK",
+   "query": "University of Hong Kong",
+   "kind": "w"
+  },
+  {
+   "rank": 64,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "jhu",
+   "name": "Johns Hopkins University",
+   "short": "JHU",
+   "country": "US",
+   "query": "Johns Hopkins University",
+   "kind": "w"
+  },
+  {
+   "rank": 65,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "nju",
+   "name": "Nanjing University",
+   "short": "Nanjing University",
+   "country": "CN",
+   "query": "Nanjing University",
+   "kind": "w"
+  },
+  {
+   "rank": 65,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ntu-tw",
+   "name": "National Taiwan University",
+   "short": "National Taiwan University",
+   "country": "TW",
+   "query": "National Taiwan University",
+   "kind": "w"
+  },
+  {
+   "rank": 67,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "durham",
+   "name": "Durham University",
+   "short": "Durham University",
+   "country": "GB",
+   "query": "Durham University",
+   "kind": "w"
+  },
+  {
+   "rank": 67,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "sydney",
+   "name": "The University of Sydney",
+   "short": "The University of Sydney",
+   "country": "AU",
+   "query": "University of Sydney",
+   "kind": "w"
+  },
+  {
+   "rank": 69,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "rwth",
+   "name": "RWTH Aachen University",
+   "short": "RWTH",
+   "country": "DE",
+   "query": "RWTH Aachen University",
+   "kind": "w"
+  },
+  {
+   "rank": 69,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "uam",
+   "name": "Universidad Autónoma de Madrid",
+   "short": "UAM",
+   "country": "ES",
+   "query": "Universidad Autónoma de Madrid",
+   "kind": "w"
+  },
+  {
+   "rank": 71,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "purdue",
+   "name": "Purdue University West Lafayette",
+   "short": "Purdue University West Lafayette",
+   "country": "US",
+   "query": "Purdue University West Lafayette",
+   "kind": "w"
+  },
+  {
+   "rank": 72,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "kth",
+   "name": "KTH Royal Institute of Technology",
+   "short": "KTH",
+   "country": "SE",
+   "query": "KTH Royal Institute of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": 72,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "unsw",
+   "name": "UNSW Sydney",
+   "short": "UNSW",
+   "country": "AU",
+   "query": "UNSW Sydney",
+   "kind": "w"
+  },
+  {
+   "rank": 74,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "zju",
+   "name": "Zhejiang University",
+   "short": "Zhejiang University",
+   "country": "CN",
+   "query": "Zhejiang University",
+   "kind": "w"
+  },
+  {
+   "rank": 75,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "kuleuven",
+   "name": "KU Leuven",
+   "short": "KU Leuven",
+   "country": "BE",
+   "query": "KU Leuven",
+   "kind": "w"
+  },
+  {
+   "rank": 76,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "northwestern",
+   "name": "Northwestern University",
+   "short": "Northwestern University",
+   "country": "US",
+   "query": "Northwestern University",
+   "kind": "w"
+  },
+  {
+   "rank": 76,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "hamburg",
+   "name": "Universität Hamburg",
+   "short": "Universität Hamburg",
+   "country": "DE",
+   "query": "Universität Hamburg",
+   "kind": "w"
+  },
+  {
+   "rank": 78,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "leiden",
+   "name": "Leiden University",
+   "short": "Leiden University",
+   "country": "NL",
+   "query": "Leiden University",
+   "kind": "w"
+  },
+  {
+   "rank": 78,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "waterloo",
+   "name": "University of Waterloo",
+   "short": "University of Waterloo",
+   "country": "CA",
+   "query": "University of Waterloo",
+   "kind": "w"
+  },
+  {
+   "rank": 78,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "padua",
+   "name": "University of Padua",
+   "short": "University of Padua",
+   "country": "IT",
+   "query": "University of Padua",
+   "kind": "w"
+  },
+  {
+   "rank": 81,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "kcl",
+   "name": "King's College London",
+   "short": "KCL",
+   "country": "GB",
+   "query": "King's College London",
+   "kind": "w"
+  },
+  {
+   "rank": 81,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "usp",
+   "name": "Universidade de São Paulo",
+   "short": "USP",
+   "country": "BR",
+   "query": "Universidade de São Paulo",
+   "kind": "w"
+  },
+  {
+   "rank": 83,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "hkust",
+   "name": "Hong Kong University of Science and Technology",
+   "short": "HKUST",
+   "country": "HK",
+   "query": "Hong Kong University of Science and Technology",
+   "kind": "w"
+  },
+  {
+   "rank": 84,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "geneva",
+   "name": "University of Geneva",
+   "short": "University of Geneva",
+   "country": "CH",
+   "query": "University of Geneva",
+   "kind": "w"
+  },
+  {
+   "rank": 85,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "stonybrook",
+   "name": "Stony Brook University",
+   "short": "Stony Brook University",
+   "country": "US",
+   "query": "Stony Brook University",
+   "kind": "w"
+  },
+  {
+   "rank": 85,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "unam",
+   "name": "Universidad Nacional Autónoma de México",
+   "short": "UNAM",
+   "country": "MX",
+   "query": "Universidad Nacional Autónoma de México",
+   "kind": "w"
+  },
+  {
+   "rank": 85,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ucas",
+   "name": "University of Chinese Academy of Sciences",
+   "short": "UCAS",
+   "country": "CN",
+   "query": "University of Chinese Academy of Sciences",
+   "kind": "w"
+  },
+  {
+   "rank": 85,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "yonsei",
+   "name": "Yonsei University",
+   "short": "Yonsei University",
+   "country": "KR",
+   "query": "Yonsei University",
+   "kind": "w"
+  },
+  {
+   "rank": 89,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "polimi",
+   "name": "Politecnico di Milano",
+   "short": "Politecnico di Milano",
+   "country": "IT",
+   "query": "Politecnico di Milano",
+   "kind": "w"
+  },
+  {
+   "rank": 90,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "iisc",
+   "name": "Indian Institute of Science Bangalore",
+   "short": "IISc",
+   "country": "IN",
+   "query": "Indian Institute of Science Bangalore",
+   "kind": "w"
+  },
+  {
+   "rank": 90,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "copenhagen",
+   "name": "University of Copenhagen",
+   "short": "University of Copenhagen",
+   "country": "DK",
+   "query": "University of Copenhagen",
+   "kind": "w"
+  },
+  {
+   "rank": 92,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "bologna",
+   "name": "University of Bologna",
+   "short": "University of Bologna",
+   "country": "IT",
+   "query": "University of Bologna",
+   "kind": "w"
+  },
+  {
+   "rank": 93,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "cmu",
+   "name": "Carnegie Mellon University",
+   "short": "CMU",
+   "country": "US",
+   "query": "Carnegie Mellon University",
+   "kind": "w"
+  },
+  {
+   "rank": 93,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "monash",
+   "name": "Monash University",
+   "short": "Monash University",
+   "country": "AU",
+   "query": "Monash University",
+   "kind": "w"
+  },
+  {
+   "rank": 95,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "michiganstate",
+   "name": "Michigan State University",
+   "short": "Michigan State University",
+   "country": "US",
+   "query": "Michigan State University",
+   "kind": "w"
+  },
+  {
+   "rank": 96,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "rice",
+   "name": "Rice University",
+   "short": "Rice University",
+   "country": "US",
+   "query": "Rice University",
+   "kind": "w"
+  },
+  {
+   "rank": 96,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "birmingham",
+   "name": "University of Birmingham",
+   "short": "University of Birmingham",
+   "country": "GB",
+   "query": "University of Birmingham",
+   "kind": "w"
+  },
+  {
+   "rank": 98,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "bostonu",
+   "name": "Boston University",
+   "short": "Boston University",
+   "country": "US",
+   "query": "Boston University",
+   "kind": "w"
+  },
+  {
+   "rank": 98,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "hu-berlin",
+   "name": "Humboldt-Universität zu Berlin",
+   "short": "HU Berlin",
+   "country": "DE",
+   "query": "Humboldt-Universität zu Berlin",
+   "kind": "w"
+  },
+  {
+   "rank": 100,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "tudresden",
+   "name": "Technische Universität Dresden",
+   "short": "TU Dresden",
+   "country": "DE",
+   "query": "Technische Universität Dresden",
+   "kind": "w"
+  },
+  {
+   "rank": 100,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "arizona",
+   "name": "University of Arizona",
+   "short": "University of Arizona",
+   "country": "US",
+   "query": "University of Arizona",
+   "kind": "w"
+  },
+  {
+   "rank": 100,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "wisconsin",
+   "name": "University of Wisconsin–Madison",
+   "short": "University of Wisconsin–Madison",
+   "country": "US",
+   "query": "University of Wisconsin–Madison",
+   "kind": "w"
   }
- ]
+ ],
+ "turkey_source": "URAP Türkiye 2025–2026"
 }

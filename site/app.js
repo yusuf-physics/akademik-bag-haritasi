@@ -1,4 +1,4 @@
-import { fold, tokens, crc32, TYPES, typeOf, searchPeople, searchUnis, fromWorks } from './core.js';
+import { colleaguesFrom, fold, tokens, crc32, TYPES, typeOf, searchPeople, searchUnis, fromWorks } from './core.js';
 
 const $ = (s, r = document) => r.querySelector(s);
 const app = $('#app');
@@ -72,7 +72,7 @@ function searchBox(host, value = '', focus = false) {
 /* ---- Sayfalar ---- */
 function home() {
   app.innerHTML = `<section class="home"><h1>Fizikte kim kimi tanıyor?</h1><div id="hs" style="display:contents"></div><p class="muted">Bir fizikçinin ya da üniversitenin adını yazın.</p></section>
-  <h2>Türkiye</h2><ul class="unis" id="tr"></ul><h2>Dünya <span class="muted small">${esc(DB.meta.ranking_source)} sırasıyla</span></h2><ul class="unis" id="w"></ul>`;
+  <h2>Türkiye <span class="muted small">${esc(DB.meta.turkey_source)} sırasıyla</span></h2><ul class="unis" id="tr"></ul><h2>Dünya <span class="muted small">${esc(DB.meta.ranking_source)} sırasıyla</span></h2><ul class="unis" id="w"></ul>`;
   searchBox($('#hs'), '', true);
   const li = u => `<li><a href="#/kurum/${u.id}">${esc(u.name)}</a></li>`;
   $('#tr').innerHTML = DB.meta.universities.filter(u => !u.rank).map(li).join('');
@@ -106,7 +106,6 @@ function unpack(id, d) {
   const inst = l => l.map(i => DB.I[i]);
   const contacts = d.contacts.map(([cid, name, i, papers, last, same]) => ({ id: cid, name, insts: inst(i), papers, last, type: typeOf(papers, same) }));
   return { id, ...d, insts: inst(d.insts), contacts,
-    colleagues: d.colleagues.map(([cid, name, i, mutual, url]) => ({ id: cid, name, insts: inst(i), papers: 0, mutual, url, type: 'near' })),
     links: d.inst_links.map(([i, n]) => ({ ...DB.I[i], n })),
     papers: d.papers.map(([title, year, doi, cites, who, wid]) => ({ title, year, doi, cites, who, id: wid })) };
 }
@@ -137,6 +136,9 @@ async function person(id, my) {
   if (DB.ids.has(real)) {
     const d = (await load(`p/${crc32(real) % DB.meta.shards}.json`))[real];
     p = unpack(real, d);
+    const homes = p.insts.map(i => ({ i, u: DB.byOa.get(i.oa) })).filter(x => x.u);
+    const rosters = await Promise.all(homes.map(async x => ({ inst: x.i, ...(await load(`i/${x.u.id}.json`)) })));
+    p.colleagues = colleaguesFrom(rosters, real, p.contacts.map(c => c.id), d.near);
   } else if (/^A\d+$/.test(real)) {
     app.innerHTML = '<p class="muted pad">Makaleleri OpenAlex’ten getiriliyor…</p>';
     p = await livePerson(real);
@@ -148,7 +150,7 @@ async function person(id, my) {
   if (p.oa[0]) cv.push(['https://openalex.org/' + p.oa[0], 'Tüm yayınları']);
   cv.push(['https://scholar.google.com/citations?view_op=search_authors&mauthors=' + encodeURIComponent(p.name), 'Google Akademik’te ara']);
   const role = p.profiles.map(x => [x.title, x.head].filter(Boolean).join(', ')).filter(Boolean).join('; ');
-  const all = [...p.contacts, ...p.colleagues], count = t => t === 'near' ? p.ncolleagues : p.contacts.filter(c => c.type === t).length;
+  const all = [...p.contacts, ...p.colleagues], count = t => all.filter(c => c.type === t).length;
   app.innerHTML = `<div class="head"><h1>${esc(p.name)}</h1><p>${role ? esc(role) + ' · ' : ''}${instLinks(p.insts)}</p>
     <p class="muted small">${nf.format(p.n)} makale${p.years ? `, ${p.years[0]}–${p.years[1]}` : ''}; ${nf.format(p.contacts.length)} ortak yazar${p.variants?.length ? `. Makalelerde şu yazımlarla da geçiyor: ${esc(p.variants.join('; '))}` : ''}</p>
     <ul class="links">${cv.map(([u, t]) => `<li><a href="${safe(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>
@@ -162,7 +164,7 @@ async function person(id, my) {
   const draw = () => {
     const l = all.filter(c => (!type || c.type === type) && needle.every(x => fold(c.name + ' ' + c.insts.map(instName).join(' ')).includes(x)));
     cl.innerHTML = l.slice(0, shown).map(c => `<li class="row t-${c.type}"><span class="dot" role="img" aria-label="${TYPES[c.type].label}"></span>${c.id ? `<a href="${personHref(c.id)}">${esc(c.name)}</a>` : `<a href="#/ara/${encodeURIComponent(c.name)}">${esc(c.name)}</a>`}<span class="r">${c.papers ? `<button data-k="${p.contacts.indexOf(c)}" aria-expanded="false">${c.papers} ortak makale</button>` : `<span class="muted">${c.mutual ? c.mutual + ' ortak tanıdık' : 'aynı bölüm'}</span>`}</span><span class="sub">${instLinks(c.insts)}${c.last ? ` · son ${c.last}` : ''}</span></li>`).join('') || '<li class="muted">Eşleşen kimse yok.</li>';
-    $('#cm').innerHTML = l.length > shown ? `<button>${nf.format(l.length - shown)} kişi daha</button>` : (!needle.length && (!type || type === 'near') && p.ncolleagues > p.colleagues.length ? `<span class="muted small">Aynı bölümden ${nf.format(p.ncolleagues - p.colleagues.length)} kişi daha var; tamamı kurum sayfasında.</span>` : '');
+    $('#cm').innerHTML = l.length > shown ? `<button>${nf.format(l.length - shown)} kişi daha</button>` : '';
     const b = $('#cm button'); if (b) b.onclick = () => { shown += 100; draw(); };
   };
   document.querySelectorAll('.filters button').forEach(b => b.onclick = () => { type = type === b.dataset.t ? null : b.dataset.t; shown = 30; document.querySelectorAll('.filters button').forEach(x => x.setAttribute('aria-pressed', x.dataset.t === type)); draw(); });
@@ -191,7 +193,7 @@ async function institution(id, my) {
   if (my !== turn) return;
   document.title = d.name + ' · Akademik Bağ Haritası';
   const h = d.head;
-  app.innerHTML = `<div class="head"><h1>${esc(d.name)}</h1><p class="muted">Fizik bölümü${d.rank ? ` · dünya sıralaması ${d.rank}` : ''}</p></div>
+  app.innerHTML = `<div class="head"><h1>${esc(d.name)}</h1><p class="muted">Fizik bölümü${d.rank ? ` · ${esc(DB.meta.ranking_source)} sırası ${d.rank}` : d.urap ? ` · ${esc(DB.meta.turkey_source)} sırası ${d.urap}` : ''}</p></div>
   <div class="boss">${h ? `<span class="muted small">${esc(h.role)}</span><br><b><a href="${d.head_pid ? personHref(d.head_pid) : '#/ara/' + encodeURIComponent(h.name)}">${esc(h.name)}</a></b><br><a class="small" href="${safe(h.source)}" target="_blank" rel="noopener">Kaynak</a> <span class="muted small">(${esc(DB.meta.checked)} tarihinde bakıldı)</span>` : `<span class="muted">Bölüm yöneticisi resmi bir sayfadan doğrulanamadı.</span>${d.head_page ? ` <a href="${safe(d.head_page)}" target="_blank" rel="noopener">Bölüm sayfası</a>` : ''}`}</div>
   ${d.staff.length ? `<h2>Bölüm sayfasındaki çalışanlar (${d.staff.length})</h2>${d.staff_note ? `<p class="note">${esc(d.staff_note)}</p>` : ''}<ul class="list plain" id="st"></ul><p class="more" id="sm"></p>${d.staff_source ? `<p class="small"><a href="${safe(d.staff_source)}" target="_blank" rel="noopener">Listenin kaynağı</a></p>` : ''}` : ''}
   <h2>${d.staff.length ? 'Makalelerinde bu bölümü adres gösteren diğer kişiler' : 'Makalelerinde bu bölümü adres gösterenler'} (${nf.format(d.others.length)})</h2><p class="muted small">Son üç yılın makalelerinden çıkarıldı. Öğrenciler, doktora sonrası araştırmacılar ve ayrılmış olanlar da bulunabilir.</p><ul class="list plain" id="ot"></ul><p class="more" id="om"></p>

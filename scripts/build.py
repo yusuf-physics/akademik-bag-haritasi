@@ -12,11 +12,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from names import compatible, fold, has_full_given, key, tokens  # noqa: E402
 
-SHARDS = 256
+SHARDS = 2048
 RECENT = 3        # "şu anki kurum" için son kaç yıl
 MIN_PAPERS = 2    # kadro listesinde olmayanlar için en az makale
-MAX_PAPERS = 150  # kişi sayfasında listelenen makale
-MAX_COLLEAGUES = 80
+MAX_PAPERS = 100  # kişi sayfasında listelenen makale
+MAX_COLLEAGUES = 60
 # Birçok üniversiteyi kapsayan çatı kurumlar "aynı kurum" sayılmaz.
 UMBRELLA = {fold(x) for x in (
     "Centre National de la Recherche Scientifique", "University of California System", "Max Planck Society",
@@ -307,7 +307,7 @@ def build(data, config, out):
         contacts, inst_c, inst_w = [], Counter(), defaultdict(set)
         for c in order:
             q = P[c]
-            contacts.append([E[c], q["name"], [ino(i) for i in q["insts"]], p["co"][c], last_shared[c], 1 if mine & set(q["insts"]) else 0, 1 if c in core else 0])
+            contacts.append([E[c], q["name"], [ino(i) for i in q["insts"]], p["co"][c], last_shared[c], 1 if mine & set(q["insts"]) else 0])
         for wi in p["works"]:
             on = {i for a in works[wi][5] if u.find(a[0]) != pid for i in a[3] if i not in umb}
             for i in on:
@@ -321,21 +321,14 @@ def build(data, config, out):
         for wi in ps[:MAX_PAPERS]:
             w = works[wi]
             papers.append([w[2], w[3], w[1], w[4], sorted({pos[c] for c in (u.find(a[0]) for a in w[5]) if c != pid}), w[0]])
-        # Aynı bölümde olup ortak makalesi olmayanlar; ortak tanıdığı çok olan önce.
+        # Aynı bölümde olup ortak makalesi olmayanlardan ortak tanıdığı en çok olanlar.
+        # Kalan meslektaşları sayfa, kurum dosyasındaki listeden tamamlar.
         near = Counter()
-        same = set().union(*(members[i] for i in mine if i in by_oa)) if mine else set()
-        same -= {pid} | set(p["co"])
+        homes = [i for i in p["insts"] if i in by_oa]
         for c in p["co"]:
-            for d in P[c]["co"]:
-                if d in same:
-                    near[d] += 1
-        coll = sorted(same, key=lambda c: (-near[c], 0 if P[c]["staff"] else 1, P[c]["name"]))
-        colleagues = [[E[c], P[c]["name"], [ino(i) for i in P[c]["insts"]], near[c]] for c in coll[:MAX_COLLEAGUES]]
-        # Kadroda olup makalesi bulunamayan meslektaşlar da aynı kurum bağıdır.
-        for i in mine:
-            if i in by_oa:
-                colleagues += [[None, s["name"], [ino(i)], 0, s.get("url")] for s, m in rosters[by_oa[i]["id"]] if m is None]
-        ncoll = len(coll) + sum(1 for c in colleagues if c[0] is None)
+            for i in homes:
+                near.update(P[c]["co"].keys() & members[i])
+        colleagues = [[E[d], n] for d, n in near.most_common() if d != pid and d not in p["co"]][:MAX_COLLEAGUES]
         prof = [{"uni": k, **v} for k, v in p["staff"].items()]
         for k, v in p["staff"].items():
             h = next(x for x in unis if x["id"] == k)["head"]
@@ -347,7 +340,7 @@ def build(data, config, out):
             "orcid": p["orcid"].most_common(1)[0][0] if p["orcid"] else None,
             "oa": sorted(p["oa"]), "insts": [ino(i) for i in p["insts"]], "years": [p["first"], p["last"]],
             "n": len(p["works"]), "profiles": prof, "contacts": contacts,
-            "colleagues": colleagues, "ncolleagues": ncoll,
+            "near": colleagues,
             "inst_links": [[ino(i), len(inst_w[i]), inst_c[i]] for i in insts], "papers": papers}
         index.append([e, p["name"], [ino(i) for i in p["insts"]][:2], len(p["works"]), 1 if p["staff"] else 0])
         for o in p["oa"]:
@@ -372,10 +365,10 @@ def build(data, config, out):
         if uni["head"]:
             k = key(uni["head"]["name"])
             hp = next((r[0] for r in rows if key(r[1]) == k), None)
-        d = {k: uni[k] for k in ("id", "name", "short", "country", "rank", "head", "head_page", "staff_source", "staff_note")}
+        d = {k: uni[k] for k in ("id", "name", "short", "country", "rank", "urap", "head", "head_page", "staff_source", "staff_note")}
         d.update(oa=oa, ror=ids.get(uni["id"], {}).get("ror"), head_pid=hp, staff=rows, others=auto, links=[[ino(i), n] for i, n in links.most_common(40)])
         (out / "i" / f"{uni['id']}.json").write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), "utf-8")
-        summary.append({"id": uni["id"], "oa": oa, "name": uni["name"], "short": uni["short"], "country": uni["country"], "rank": uni["rank"], "aliases": uni["aliases"], "n": len(rows) + len(auto)})
+        summary.append({"id": uni["id"], "oa": oa, "name": uni["name"], "short": uni["short"], "country": uni["country"], "rank": uni["rank"], "urap": uni["urap"], "aliases": uni["aliases"], "n": len(rows) + len(auto)})
     for s in range(SHARDS):
         (out / "p" / f"{s}.json").write_text(json.dumps(shards.get(s, {}), ensure_ascii=False, separators=(",", ":")), "utf-8")
 
@@ -385,7 +378,7 @@ def build(data, config, out):
     dump("insts.json", inst_list)
     dump("index.json", {"people": index, "alias": alias})
     dump("meta.json", {"universities": summary, "shards": SHARDS, "works": len(works), "people": len(index), "progress": prog,
-                       "checked": conf["checked"], "ranking_source": conf["ranking_source"], "built": dt.date.today().isoformat()})
+                       "checked": conf["checked"], "ranking_source": conf["ranking_source"], "turkey_source": conf["turkey_source"], "built": dt.date.today().isoformat()})
     print(f"{len(works)} makale, {len(P)} yazar, {len(index)} kişi sayfası; kadro eşleşmesi "
           f"{sum(1 for r in rosters.values() for x in r if x[1])}/{sum(len(r) for r in rosters.values())}")
 

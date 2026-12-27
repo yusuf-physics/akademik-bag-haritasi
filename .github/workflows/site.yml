@@ -6,6 +6,10 @@ on:
   schedule:
     - cron: "20 3 * * *"
   workflow_dispatch:
+    inputs:
+      budget:
+        description: En çok kaç OpenAlex çağrısı (0 = otomatik)
+        default: "0"
 
 permissions:
   contents: write
@@ -40,7 +44,8 @@ jobs:
       - name: Yeni makaleleri topla
         env:
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
-        run: python scripts/fetch.py --data data
+          BUDGET: ${{ inputs.budget }}
+        run: python scripts/fetch.py --data data --budget "${BUDGET:-0}"
       - name: Veriyi sakla
         if: always()
         run: |
