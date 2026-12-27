@@ -116,16 +116,16 @@ function graph(p) {
   if (!nodes.length) return '';
   const max = Math.max(...top.map(c => c.papers), 1), S = 640, C = S / 2;
   const cut = (s, n) => s.length > n ? s.slice(0, n - 1) + '…' : s;
-  const lines = [], dots = [];
+  const dots = [];
   nodes.forEach((c, i) => {
     const a = (i / nodes.length) * 2 * Math.PI - Math.PI / 2, near = c.type === 'near';
-    const r = near ? 190 : 80 + 110 * (1 - Math.sqrt(c.papers / max)), x = C + r * Math.cos(a), y = C + r * Math.sin(a);
-    const left = Math.cos(a) < -1e-9, deg = a * 180 / Math.PI + (left ? 180 : 0), lx = C + 204 * Math.cos(a), ly = C + 204 * Math.sin(a);
+    const r = near ? 190 : 95 + 95 * (1 - Math.sqrt(c.papers / max)), x = C + r * Math.cos(a), y = C + r * Math.sin(a);
+    const left = Math.cos(a) < -1e-9, deg = a * 180 / Math.PI + (left ? 180 : 0), lx = C + (r + 13) * Math.cos(a), ly = C + (r + 13) * Math.sin(a);
     const size = near ? 5 : 4.5 + 5 * Math.sqrt(c.papers / max);
     const tip = near ? `${c.name}: ${TYPES.near.label.toLocaleLowerCase('tr')}` : `${c.name}: ${c.papers} ortak makale`;
     dots.push(`<a href="${personHref(c.id)}" class="t-${c.type}"><title>${esc(tip)}</title><line class="ln" x1="${C}" y1="${C}" x2="${x}" y2="${y}" stroke="var(--c)" stroke-width="${near ? 1.5 : 1.5 + 2.5 * c.papers / max}" ${near ? 'stroke-dasharray="4 4"' : ''}/><circle cx="${x}" cy="${y}" r="${size}" fill="${near ? 'var(--bg)' : 'var(--c)'}" stroke="${near ? 'var(--c)' : 'var(--bg)'}" stroke-width="2"/><text x="${lx}" y="${ly}" dy=".35em" text-anchor="${left ? 'end' : 'start'}" transform="rotate(${deg} ${lx} ${ly})">${esc(cut(c.name, 19))}</text></a>`);
   });
-  return `<div class="graph"><svg viewBox="0 0 ${S} ${S}" role="group" aria-label="${esc(p.name)} için bağ haritası">${lines.join('')}${dots.join('')}<circle cx="${C}" cy="${C}" r="9" fill="var(--ink)" stroke="var(--bg)" stroke-width="3"/><text class="me" x="${C}" y="${C + 28}" text-anchor="middle" stroke="var(--bg)" stroke-width="5" paint-order="stroke">${esc(p.name)}</text></svg><p class="muted small">Merkeze yakın olanlarla daha çok ortak makale var. ${p.contacts.length > top.length ? `En güçlü ${top.length} makale bağı gösteriliyor.` : ''}</p></div>`;
+  return `<div class="graph"><svg viewBox="0 0 ${S} ${S}" role="group" aria-label="${esc(p.name)} için bağ haritası">${dots.join('')}<circle cx="${C}" cy="${C}" r="9" fill="var(--ink)" stroke="var(--bg)" stroke-width="3"/><text class="me" x="${C}" y="${C + 28}" text-anchor="middle" stroke="var(--bg)" stroke-width="5" paint-order="stroke">${esc(p.name)}</text></svg><p class="muted small">Merkeze yakın olanlarla daha çok ortak makale var. ${p.contacts.length > top.length ? `En güçlü ${top.length} makale bağı gösteriliyor.` : ''}</p></div>`;
 }
 
 const paperLink = w => `<a href="${w.doi ? 'https://doi.org/' + encodeURI(w.doi) : 'https://openalex.org/' + esc(w.id)}" target="_blank" rel="noopener">${esc(w.title || 'Başlıksız')}</a>`;

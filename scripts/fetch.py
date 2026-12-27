@@ -9,13 +9,17 @@ import gzip
 import json
 import os
 import re
+import threading
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 API = "https://api.openalex.org"
+WORKERS = 4
+MAX_MINUTES = 60  # Actions süresi dolmadan dur; kalan birimler ertesi çalışmaya
 MAX_AUTHORS = 30  # daha kalabalık makaleler "tanışıklık" göstermez (büyük deney işbirlikleri)
 # Fizik ve astronomi; Türkiye için bölüm fizikçilerinin sık yayın yaptığı komşu alanlar da taranır.
 FIELDS = {"tr": "fields/31|fields/25|fields/22|fields/16", "w": "fields/31"}
@@ -34,16 +38,24 @@ class Client:
         self.key = os.environ.get("OPENALEX_API_KEY", "").strip()
         self.left = budget if budget else (9000 if self.key else 900)
         self.calls = 0
+        self.lock = threading.Lock()
+        self.deadline = time.monotonic() + MAX_MINUTES * 60
+        self.stop = None
 
     def get(self, path, **params):
-        if self.left <= 0:
-            raise Quota("çağrı bütçesi doldu")
         if self.key:
             params["api_key"] = self.key
         url = f"{API}/{path}?{urllib.parse.urlencode(params)}"
         for attempt in range(6):
-            self.left -= 1
-            self.calls += 1
+            with self.lock:
+                if self.left <= 0:
+                    self.stop = self.stop or "çağrı bütçesi doldu"
+                if time.monotonic() > self.deadline:
+                    self.stop = self.stop or "süre doldu"
+                if self.stop:
+                    raise Quota(self.stop)
+                self.left -= 1
+                self.calls += 1
             try:
                 req = urllib.request.Request(url, headers={"User-Agent": "akademik-bag-haritasi/1.0"})
                 with urllib.request.urlopen(req, timeout=90) as r:
@@ -52,7 +64,8 @@ class Client:
                 body = e.read()[:300].decode("utf-8", "replace")
                 if e.code == 429:
                     if attempt >= 2:
-                        raise Quota("OpenAlex 429: " + body)
+                        self.stop = "OpenAlex 429: " + body
+                        raise Quota(self.stop)
                     time.sleep(3 * (attempt + 1))
                 elif e.code >= 500:
                     time.sleep(2 ** attempt)
@@ -178,23 +191,33 @@ def main():
             return 2 if age >= (14 if y >= now.year - 1 else 180) else 3
         states = [(state(u, y), n, (u, y)) for n, (u, y) in enumerate(units)]
         queue = [x[2] for x in sorted(states, key=lambda x: x[:2]) if x[0] < 3]
-        for u, y in queue:
-            try:
-                d = fetch_unit(client, u, ids[u["id"]]["id"], y)
-            except RuntimeError as e:
-                failed.append(f"{u['id']}-{y}: {e}")
-                print("HATA", failed[-1], flush=True)
-                if len(failed) >= 5:
-                    raise
-                continue
+        def run(u, y):
+            d = fetch_unit(client, u, ids[u["id"]]["id"], y)
             d["fetched"] = now.isoformat()
-            tmp = data / "works" / "tmp.gz"
+            path = data / "works" / f"{u['id']}-{y}.json.gz"
+            tmp = path.with_suffix(".tmp")
             with gzip.open(tmp, "wt", encoding="utf-8") as f:
                 json.dump(d, f, ensure_ascii=False, separators=(",", ":"))
-            tmp.replace(data / "works" / f"{u['id']}-{y}.json.gz")
-            print(f"{u['id']} {y}: {d['seen']} makale tarandı{'' if d['complete'] else ' (ilk sayfa)'}, {len(d['works'])} fizik bölümü makalesi", flush=True)
+            tmp.replace(path)
+            part = "" if d["complete"] else " (ilk sayfa)"
+            print(f"{u['id']} {y}: {d['seen']} makale tarandı{part}, {len(d['works'])} fizik bölümü makalesi", flush=True)
+
+        with ThreadPoolExecutor(WORKERS) as pool:
+            jobs = {pool.submit(run, u, y): f"{u['id']}-{y}" for u, y in queue}
+            for j in as_completed(jobs):
+                try:
+                    j.result()
+                except Quota:
+                    pass
+                except RuntimeError as e:
+                    failed.append(f"{jobs[j]}: {e}")
+                    print("HATA", failed[-1], flush=True)
+                    if len(failed) >= 5:
+                        client.stop = "art arda hata"
+        if client.stop:
+            raise Quota(client.stop)
     except Quota as e:
-        status = f"kota doldu, sonraki çalışmada sürecek ({e})"
+        status = f"sonraki çalışmada sürecek: {e}"
     done = complete = 0
     for u, y in units:
         p = data / "works" / f"{u['id']}-{y}.json.gz"
@@ -205,6 +228,8 @@ def main():
     prog = {"updated": now.isoformat(), "done": done, "complete": complete, "total": len(units), "status": status, "calls": client.calls, "failed": failed}
     (data / "progress.json").write_text(json.dumps(prog, ensure_ascii=False, indent=1), "utf-8")
     print(prog)
+    if done == 0:
+        raise SystemExit("hiç veri alınamadı")
 
 
 if __name__ == "__main__":
