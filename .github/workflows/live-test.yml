@@ -23,3 +23,5 @@ jobs:
       - run: |
           python3 -m http.server 8000 -d site >/dev/null 2>&1 &
           sleep 2; node tests/live.mjs http://localhost:8000/
+      - name: Yayındaki site
+        run: node tests/live.mjs https://yusuf-physics.github.io/akademik-bag-haritasi/
