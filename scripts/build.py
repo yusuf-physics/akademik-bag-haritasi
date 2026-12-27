@@ -45,13 +45,21 @@ class Union:
             self.p[max(a, b)] = min(a, b)
 
 
-def load(data):
+def load(data, canon):
+    """canon: aynı üniversitenin ikinci OpenAlex kaydı -> asıl kaydı."""
     works, names = {}, {}
     for f in sorted((data / "works").glob("*.json.gz")):
         with gzip.open(f, "rt", encoding="utf-8") as h:
             d = json.load(h)
         names.update(d["names"])
         for w in d["works"]:
+            for a in w[5]:
+                a[3], a[4] = (list(dict.fromkeys(canon.get(i, i) for i in x)) for x in (a[3], a[4]))
+            old = works.get(w[0])
+            if old and len(old[5]) == len(w[5]):
+                # Bölüm bilgisi her üniversitenin kendi taramasından gelir; birleştir.
+                for a, b in zip(w[5], old[5]):
+                    a[4] = list(dict.fromkeys(a[4] + b[4]))
             works[w[0]] = w
     # Ön baskı ile dergi sürümü aynı makaledir: başlık + yazar soyadlarıyla teke indir.
     uniq = {}
@@ -185,7 +193,7 @@ def build(data, config, out):
     ids = json.loads((data / "institutions.json").read_text("utf-8"))
     prog = json.loads((data / "progress.json").read_text("utf-8")) if (data / "progress.json").exists() else {}
     by_oa = {ids[u["id"]]["id"]: u for u in unis if u["id"] in ids}
-    works, inst_names = load(data)
+    works, inst_names = load(data, {x: v["id"] for v in ids.values() for x in v.get("also", [])})
     u, rec = identify(works)
     this_year = dt.date.today().year
 

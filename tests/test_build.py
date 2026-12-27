@@ -1,5 +1,6 @@
 import gzip
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -10,7 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parents[1] / "scripts"))
 from build import build  # noqa: E402
 from fetch import compact  # noqa: E402
-from names import compatible, key  # noqa: E402
+from names import compatible, key, tokens  # noqa: E402
 
 Y = date.today().year
 
@@ -34,6 +35,15 @@ class Compact(unittest.TestCase):
         one = {"author": {"id": "https://openalex.org/A1", "display_name": "X Y"}, "institutions": [{"id": "https://openalex.org/I1", "display_name": "U"}],
                "affiliations": [{"raw_affiliation_string": raw, "institution_ids": ["https://openalex.org/I1"]}]}
         return {"id": "https://openalex.org/W1", "authorships": [one] * n}
+
+    def test_institute_and_staff(self):
+        w = self.work("Niels Bohr Institute")
+        self.assertIsNone(compact(w, "I1", {}))
+        self.assertEqual(compact(w, ["I1", "I9"], {}, re.compile("niels bohr", re.I))[5][0][4], ["I1"])
+        w = self.work("Fen Fakültesi")
+        w["authorships"][0]["author"]["display_name"] = "Zafer Koylu"
+        self.assertIsNotNone(compact(w, "I1", {}, None, [tokens("M. Zafer Köylü"), tokens("Zafer Köylü")]))
+        self.assertIsNone(compact(w, "I1", {}, None, [tokens("Zeki Köylü")]))
 
     def test_department(self):
         self.assertIsNotNone(compact(self.work("Fizik Bölümü, İTÜ"), "I1", {}))

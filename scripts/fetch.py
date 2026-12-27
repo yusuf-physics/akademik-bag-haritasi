@@ -6,9 +6,11 @@ dolarsa betik durur ve sonraki çalışma kaldığı yerden sürer.
 import argparse
 import datetime as dt
 import gzip
+import hashlib
 import json
 import os
 import re
+import sys
 import threading
 import time
 import urllib.error
@@ -16,6 +18,9 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from names import tokens  # noqa: E402
 
 API = "https://api.openalex.org"
 WORKERS = 6
@@ -94,8 +99,26 @@ def resolve(client, uni):
     return {"id": short(best["id"]), "name": best["display_name"], "ror": best.get("ror"), "exact": bool(exact)}
 
 
-def compact(work, inst_id, inst_names):
-    """Makaleyi sadeleştirir; kurumun fizik bölümünden yazarı yoksa None döner."""
+def same_person(name, staff):
+    """Tam ad ve soyadı kadrodaki biriyle aynı mı? Baş harfle yazılanlar sayılmaz."""
+    t = tokens(name)
+    if len(t) < 2 or len(t[0]) < 2:
+        return False
+    return any(t[0] == s[0] and t[-1] == s[-1] and (set(t) <= set(s) or set(s) <= set(t)) for s in staff)
+
+
+def signature(uni):
+    """Üniversitenin seçim ölçütleri değişince birimleri yeniden toplamak için."""
+    crit = [uni.get("dept"), uni.get("also"), sorted(s["name"] for s in uni["staff"])]
+    return hashlib.sha1(json.dumps(crit, ensure_ascii=False).encode()).hexdigest()[:10] if any(crit) else ""
+
+
+def compact(work, inst_ids, inst_names, dept=None, staff=()):
+    """Makaleyi sadeleştirir; kurumun fizik bölümünden yazarı yoksa None döner.
+
+    Bölüm, adresteki "fizik" ifadesinden, üniversiteye özgü enstitü adından (dept) ya da
+    yazarın bölüm kadrosunda bulunmasından anlaşılır."""
+    inst_ids = {inst_ids} if isinstance(inst_ids, str) else set(inst_ids)
     auths = work.get("authorships") or []
     if not 1 <= len(auths) <= MAX_AUTHORS:
         return None
@@ -111,10 +134,15 @@ def compact(work, inst_id, inst_names):
         phys = []
         for aff in a.get("affiliations") or []:
             raw = aff.get("raw_affiliation_string") or ""
+            here = [short(x) for x in aff.get("institution_ids") or []]
             if DEPT.search(raw) and not NOT_DEPT.search(raw):
-                phys += [short(x) for x in aff.get("institution_ids") or []]
-        hit = hit or inst_id in phys
+                phys += here
+            elif dept and dept.search(raw):
+                phys += [x for x in here if x in inst_ids]
         name = au.get("display_name") or a.get("raw_author_name")
+        if name and staff and same_person(name, staff):
+            phys += [x for x in insts if x in inst_ids]
+        hit = hit or bool(inst_ids & set(phys))
         if name:
             out.append([short(au.get("id")), name, (au.get("orcid") or "").rsplit("/", 1)[-1], insts, sorted(set(phys) & set(insts))])
     if not hit:
@@ -122,20 +150,22 @@ def compact(work, inst_id, inst_names):
     return [short(work["id"]), (work.get("doi") or "").replace("https://doi.org/", ""), work.get("title") or "", work.get("publication_year"), work.get("cited_by_count") or 0, out]
 
 
-def fetch_unit(client, uni, inst_id, year):
+def fetch_unit(client, uni, inst_ids, year):
     """Anahtar varsa bütün sayfaları alır. Anahtarsız kullanımda OpenAlex yalnızca ilk sayfayı
     verir; o zaman her alanın ilk 100 makalesi alınır ve birim 'eksik' işaretlenir."""
     works, names, seen, complete = {}, {}, 0, True
+    dept = re.compile(uni["dept"], re.I) if uni.get("dept") else None
+    staff = [tokens(s["name"]) for s in uni["staff"]]
     fields = [FIELDS[uni["kind"]]] if client.key else FIELDS[uni["kind"]].split("|")
     for field in fields:
-        flt = f"authorships.institutions.id:{inst_id},primary_topic.field.id:{field},publication_year:{year},type:article|preprint|review"
+        flt = f"authorships.institutions.id:{'|'.join(inst_ids)},primary_topic.field.id:{field},publication_year:{year},type:article|preprint|review"
         extra = {"cursor": "*"} if client.key else {}
         while True:
             d = client.get("works", filter=flt, per_page=100, sort="publication_date:desc",
                            select="id,doi,title,publication_year,cited_by_count,authorships", **extra)
             seen += len(d["results"])
             for w in d["results"]:
-                c = compact(w, inst_id, names)
+                c = compact(w, inst_ids, names, dept, staff)
                 if c:
                     works[c[0]] = c
             if not client.key:
@@ -146,7 +176,7 @@ def fetch_unit(client, uni, inst_id, year):
                 break
     works = list(works.values())
     used = {i for w in works for a in w[5] for i in a[3]}
-    return {"inst": inst_id, "year": year, "seen": seen, "complete": complete, "works": works, "names": {k: v for k, v in names.items() if k in used}}
+    return {"inst": inst_ids[0], "sig": signature(uni), "year": year, "seen": seen, "complete": complete, "works": works, "names": {k: v for k, v in names.items() if k in used}}
 
 
 def plan(unis, this_year):
@@ -186,8 +216,17 @@ def main():
                     print("HATA", failed[-1], flush=True)
                     continue
                 print("kurum", u["id"], ids[u["id"]], flush=True)
-                ids_path.write_text(json.dumps(ids, ensure_ascii=False, indent=1), "utf-8")
-        # Sıra: hiç alınmamışlar, (anahtar varsa) eksik kalanlar, sonra bayatlayanlar.
+            if u.get("also") and "also" not in ids[u["id"]]:
+                try:
+                    found = [resolve(client, {**u, "query": q})["id"] for q in u["also"]]
+                except RuntimeError as e:
+                    failed.append(f"{u['id']}: {e}")
+                    print("HATA", failed[-1], flush=True)
+                    continue
+                ids[u["id"]]["also"] = [i for i in found if i != ids[u["id"]]["id"]]
+                print("ek kurum", u["id"], ids[u["id"]]["also"], flush=True)
+            ids_path.write_text(json.dumps(ids, ensure_ascii=False, indent=1), "utf-8")
+        # Sıra: hiç alınmamışlar, (anahtar varsa) eksik kalanlar, ölçütü değişenler, sonra bayatlayanlar.
         def state(u, y):
             p = data / "works" / f"{u['id']}-{y}.json.gz"
             if not p.exists():
@@ -196,13 +235,15 @@ def main():
                 d = json.load(f)
             if client.key and not d.get("complete"):
                 return 1
+            if d.get("sig", "") != signature(u):
+                return 2
             age = (now - dt.date.fromisoformat(d["fetched"])).days
-            return 2 if age >= (14 if y >= now.year - 1 else 180) else 3
+            return 3 if age >= (14 if y >= now.year - 1 else 180) else 4
         units = [x for x in units if x[0]["id"] in ids]
         states = [(state(u, y), n, (u, y)) for n, (u, y) in enumerate(units)]
-        queue = [x[2] for x in sorted(states, key=lambda x: x[:2]) if x[0] < 3]
+        queue = [x[2] for x in sorted(states, key=lambda x: x[:2]) if x[0] < 4]
         def run(u, y):
-            d = fetch_unit(client, u, ids[u["id"]]["id"], y)
+            d = fetch_unit(client, u, [ids[u["id"]]["id"], *ids[u["id"]].get("also", [])], y)
             d["fetched"] = now.isoformat()
             path = data / "works" / f"{u['id']}-{y}.json.gz"
             tmp = path.with_suffix(".tmp")

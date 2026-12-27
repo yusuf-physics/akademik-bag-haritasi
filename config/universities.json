@@ -2267,9 +2267,70 @@
    ],
    "head": null,
    "head_page": null,
-   "staff": [],
-   "staff_source": null,
-   "staff_note": null,
+   "staff": [
+    {
+     "name": "Ahmet Peksöz",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Muhitdin Ahmetoğlu",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Mürsel Alper",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Nil Küçük",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Nilgün Demir",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Orhan Gürler",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Sertan Kemal Akay",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Ayşegül Kahraman",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Cem Salih Ün",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Hüseyin Ovalıoğlu",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Mürşide Hacıismailoğlu",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Özkan Şahin",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Sezer Erdem",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Ürkiye Akar Tarım",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Adnan Kılıç",
+     "title": "Dr. Öğr. Üyesi"
+    }
+   ],
+   "staff_source": "https://uludag.edu.tr/dosyalar/anasayfa/haber_resimler/2023/TEMMUZ/fen-edebiyat-akademisyen-katalogu/fen_edebiyat_fakultesi_akademisyen_katalogu.pdf",
+   "staff_note": "Liste fakültenin Temmuz 2023 tarihli kataloğundan; eksik veya eski olabilir.",
    "id": "uludag",
    "name": "Bursa Uludağ Üniversitesi",
    "short": "BUÜ",
@@ -2791,9 +2852,21 @@
    ],
    "head": null,
    "head_page": null,
-   "staff": [],
-   "staff_source": null,
-   "staff_note": null,
+   "staff": [
+    {
+     "name": "İpek Karaaslan",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Necdet Aslan",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Vildan Üstoğlu Ünal"
+    }
+   ],
+   "staff_source": "https://yeditepe.edu.tr/tr/akademik-kadro/42",
+   "staff_note": "Bölümün toplu listesi bulunamadı; yalnızca profil sayfası olanlar.",
    "id": "yeditepe",
    "name": "Yeditepe Üniversitesi",
    "short": "Yeditepe",
@@ -2952,11 +3025,24 @@
    "aliases": [
     "Muğla Sıtkı Koçman University"
    ],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
-   "staff_note": null,
+   "head": {
+    "name": "Rüştü Eke",
+    "role": "Bölüm Başkanı",
+    "source": "https://fizik.mu.edu.tr/en/administration-1141"
+   },
+   "head_page": "https://fizik.mu.edu.tr/en/administration-1141",
+   "staff": [
+    {
+     "name": "Rüştü Eke",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Şadan Özden",
+     "title": "Doç. Dr."
+    }
+   ],
+   "staff_source": "https://fizik.mu.edu.tr/en/administration-1141",
+   "staff_note": "Kaynak sayfa yalnızca bölüm yönetimini veriyor; liste tam kadro değildir.",
    "id": "mku",
    "name": "Muğla Sıtkı Koçman Üniversitesi",
    "short": "MSKÜ",
@@ -2972,9 +3058,82 @@
    ],
    "head": null,
    "head_page": null,
-   "staff": [],
-   "staff_source": null,
-   "staff_note": null,
+   "staff": [
+    {
+     "name": "Asım Soylu",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Adil Canımoğlu",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Orhan Yalçın",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Ahmet Baykal",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Funda Aksoy Akgül",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Emin Çadırlı",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Zafer Nergiz",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Recep Zan",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Taner Tanrıverdi",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Mehmet Ali Olğar",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Ahmet Gümüş",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Selva Büyükakkaş",
+     "title": "Dr. Öğr. Üyesi"
+    },
+    {
+     "name": "Ömer Görgülüer",
+     "title": "Dr. Öğr. Üyesi"
+    },
+    {
+     "name": "Filiz Keleş",
+     "title": "Dr. Öğr. Üyesi"
+    },
+    {
+     "name": "Ayşe Seyhan",
+     "title": "Dr. Öğr. Üyesi"
+    },
+    {
+     "name": "Vakkas Bozkurt",
+     "title": "Dr. Öğr. Üyesi"
+    },
+    {
+     "name": "Aliye Kahyaoğlu",
+     "title": "Dr. Öğr. Üyesi"
+    },
+    {
+     "name": "Ahmet Can Babuçoğlu",
+     "title": "Arş. Gör."
+    }
+   ],
+   "staff_source": "https://static.ohu.edu.tr/uniweb/media/portallar/fizik/sayfalar/39947/i0k1gifp.pdf",
+   "staff_note": "Liste Şubat 2024 tarihli bölüm raporundan. O tarihte bölüm başkanı Asım Soylu’ydu; şu anki başkan doğrulanamadı.",
    "id": "ohu",
    "name": "Niğde Ömer Halisdemir Üniversitesi",
    "short": "NÖHÜ",
@@ -3252,10 +3411,43 @@
    "aliases": [
     "Çankırı Karatekin University"
    ],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
+   "head": {
+    "name": "Ali Yiğit",
+    "role": "Bölüm Başkanı",
+    "source": "https://fizik.karatekin.edu.tr/administration-18234-sayfasi.karatekin?lang=en"
+   },
+   "head_page": "https://fizik.karatekin.edu.tr/administration-18234-sayfasi.karatekin?lang=en",
+   "staff": [
+    {
+     "name": "Ali Yiğit",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Hamit Alyar",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Halit Altuntaş",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Çiğdem Yüksektepe Ataol",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Sebahaddin Alptekin",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "İlyas İnci",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "Enis Sert",
+     "title": "Arş. Gör."
+    }
+   ],
+   "staff_source": "https://fizik.karatekin.edu.tr/academic-staff-12336-sayfasi.karatekin?lang=en",
    "staff_note": null,
    "id": "karatekin",
    "name": "Çankırı Karatekin Üniversitesi",
@@ -3306,11 +3498,52 @@
    "aliases": [
     "Dicle University"
    ],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
-   "staff_note": null,
+   "head": {
+    "name": "Mehmet Zafer Köylü",
+    "role": "Bölüm Başkanı",
+    "source": "https://www.dicle.edu.tr/Contents/pages/Files/090fd222-215a-4138-8c53-4a76ef4e398e/0eda862e964a4f068da9abeb8ffb616f_Kurul,%20Komisyonlar%20ve%20Gorev%20Tanimlari%2019.08.2026.pdf"
+   },
+   "head_page": "https://www.dicle.edu.tr/Contents/pages/Files/090fd222-215a-4138-8c53-4a76ef4e398e/0eda862e964a4f068da9abeb8ffb616f_Kurul,%20Komisyonlar%20ve%20Gorev%20Tanimlari%2019.08.2026.pdf",
+   "staff": [
+    {
+     "name": "Mehmet Zafer Köylü",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Emine Meşe",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Nurettin Pirinççioğlu",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "M. Enver Aydın",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Gülten Kavak Balcı",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Şilan Baturay",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "F. Figen Binbay",
+     "title": "Doç. Dr."
+    },
+    {
+     "name": "İlhan Candan",
+     "title": "Dr. Öğr. Üyesi"
+    },
+    {
+     "name": "Canan Aytuğ Ava",
+     "title": "Dr. Öğr. Üyesi"
+    }
+   ],
+   "staff_source": "https://www.dicle.edu.tr/Contents/pages/Files/090fd222-215a-4138-8c53-4a76ef4e398e/0eda862e964a4f068da9abeb8ffb616f_Kurul,%20Komisyonlar%20ve%20Gorev%20Tanimlari%2019.08.2026.pdf",
+   "staff_note": "Liste, fakültenin Ağustos 2026 tarihli kurul ve komisyon belgesinden; tam kadro olmayabilir.",
    "id": "dicle",
    "name": "Dicle Üniversitesi",
    "short": "DÜ",
@@ -3415,11 +3648,20 @@
    "aliases": [
     "Kafkas University"
    ],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
-   "staff_note": null,
+   "head": {
+    "name": "Hüseyin Ertap",
+    "role": "Bölüm Başkanı",
+    "source": "https://unis.kafkas.edu.tr/akademisyen-detay/etki/huseyinertap"
+   },
+   "head_page": "https://unis.kafkas.edu.tr/akademisyen-detay/etki/huseyinertap",
+   "staff": [
+    {
+     "name": "Hüseyin Ertap",
+     "title": "Prof. Dr."
+    }
+   ],
+   "staff_source": "https://unis.kafkas.edu.tr/akademisyen-detay/etki/huseyinertap",
+   "staff_note": "Kaynak sayfa yalnızca bölüm yönetimini veriyor; liste tam kadro değildir.",
    "id": "kafkas",
    "name": "Kafkas Üniversitesi",
    "short": "KAÜ",
@@ -3469,10 +3711,47 @@
    "aliases": [
     "Osmaniye Korkut Ata University"
    ],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
+   "head": {
+    "name": "Eyyup Tel",
+    "role": "Bölüm Başkanı",
+    "source": "https://www.osmaniye.edu.tr/mdbf/fizik/personel"
+   },
+   "head_page": "https://www.osmaniye.edu.tr/mdbf/fizik/personel",
+   "staff": [
+    {
+     "name": "Eyyup Tel",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Hakan Öztürk",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Fatma Aysun Uğur",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Muhittin Şahan",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Halide Şahan",
+     "title": "Prof. Dr."
+    },
+    {
+     "name": "Nazmi Sedefoğlu",
+     "title": "Dr. Öğr. Üyesi"
+    },
+    {
+     "name": "Parya Aghamohammadi",
+     "title": "Dr. Öğr. Üyesi"
+    },
+    {
+     "name": "Mustafa Harbutoğlu",
+     "title": "Arş. Gör."
+    }
+   ],
+   "staff_source": "https://www.osmaniye.edu.tr/mdbf/fizik/personel",
    "staff_note": null,
    "id": "oku",
    "name": "Osmaniye Korkut Ata Üniversitesi",
@@ -5313,7 +5592,10 @@
    "staff": [],
    "staff_source": null,
    "staff_note": null,
-   "urap": null
+   "urap": null,
+   "also": [
+    "Institute of Science Tokyo"
+   ]
   },
   {
    "id": "saclay",
@@ -6005,10 +6287,300 @@
    "kind": "w",
    "rank": 25,
    "aliases": [],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
+   "head": {
+    "name": "David Waters",
+    "role": "Bölüm Başkanı",
+    "source": "https://www.ucl.ac.uk/governance-compliance/academic-structure/heads-academic-departments"
+   },
+   "head_page": "https://www.ucl.ac.uk/governance-compliance/academic-structure/heads-academic-departments",
+   "staff": [
+    {
+     "name": "David Waters"
+    },
+    {
+     "name": "Nick Achilleos"
+    },
+    {
+     "name": "Matteo Agostini"
+    },
+    {
+     "name": "Jaime Aguda-Canalejo"
+    },
+    {
+     "name": "Daven Armoogum"
+    },
+    {
+     "name": "Anasuya Aruliah"
+    },
+    {
+     "name": "Elinor Ashgrove"
+    },
+    {
+     "name": "Angus Bain"
+    },
+    {
+     "name": "Peter Barker"
+    },
+    {
+     "name": "Paul Bartlett"
+    },
+    {
+     "name": "Simeon Bash"
+    },
+    {
+     "name": "Nicholas Bell"
+    },
+    {
+     "name": "Jasvir Bhamrah"
+    },
+    {
+     "name": "Jochen Blumberger"
+    },
+    {
+     "name": "Sougato Bose"
+    },
+    {
+     "name": "David Bowler"
+    },
+    {
+     "name": "Steven Bramwell"
+    },
+    {
+     "name": "Jonathan Breeze"
+    },
+    {
+     "name": "Dan Browne"
+    },
+    {
+     "name": "Jonathan Butterworth"
+    },
+    {
+     "name": "Mark Buitelaar"
+    },
+    {
+     "name": "Luke Caldwell"
+    },
+    {
+     "name": "Mario Campanelli"
+    },
+    {
+     "name": "David Cassidy"
+    },
+    {
+     "name": "Rebecca Chislett"
+    },
+    {
+     "name": "Amy Cottle"
+    },
+    {
+     "name": "Louise Dash"
+    },
+    {
+     "name": "Frank Deppisch"
+    },
+    {
+     "name": "Francisco Diego Quintana"
+    },
+    {
+     "name": "Peter Doel"
+    },
+    {
+     "name": "Richard Ellis"
+    },
+    {
+     "name": "Agapi Emmanouilidou"
+    },
+    {
+     "name": "Gabriel Facini"
+    },
+    {
+     "name": "Jay Farihi"
+    },
+    {
+     "name": "Carla Figueira De Morisson Faria"
+    },
+    {
+     "name": "Andrew Fisher"
+    },
+    {
+     "name": "Stephen Fossey"
+    },
+    {
+     "name": "Joseph Frost-Schenk"
+    },
+    {
+     "name": "Chamkaur Ghag"
+    },
+    {
+     "name": "George Giannopoulos"
+    },
+    {
+     "name": "Andrew Green"
+    },
+    {
+     "name": "Keith Hamilton"
+    },
+    {
+     "name": "Gavin Hesketh"
+    },
+    {
+     "name": "Stephen Hogan"
+    },
+    {
+     "name": "Bart Hoogenboom"
+    },
+    {
+     "name": "Chris Howard"
+    },
+    {
+     "name": "Kabir Husain"
+    },
+    {
+     "name": "Benjamin Joachimi"
+    },
+    {
+     "name": "Simon Jolly"
+    },
+    {
+     "name": "Phil Jones"
+    },
+    {
+     "name": "Mikhel Kama"
+    },
+    {
+     "name": "Venkat Kapil"
+    },
+    {
+     "name": "Nikos Konstantinidis"
+    },
+    {
+     "name": "Andreas Korn"
+    },
+    {
+     "name": "Frank Kruger"
+    },
+    {
+     "name": "Ofer Lahav"
+    },
+    {
+     "name": "Maxim Molodtsov"
+    },
+    {
+     "name": "Tania Monteiro"
+    },
+    {
+     "name": "Thanh Nguyen"
+    },
+    {
+     "name": "Ryan Nichol"
+    },
+    {
+     "name": "Nick Nicolaou"
+    },
+    {
+     "name": "Nikos Nikolaou"
+    },
+    {
+     "name": "Johannes Noller"
+    },
+    {
+     "name": "Alexandra Olaya-Castro"
+    },
+    {
+     "name": "Jonathan Oppenheim"
+    },
+    {
+     "name": "Arijeet Pal"
+    },
+    {
+     "name": "Kate Pattle"
+    },
+    {
+     "name": "Victor Pedrosa Braga Cavalcanti"
+    },
+    {
+     "name": "Carla Perez Martinez"
+    },
+    {
+     "name": "Robin Perry"
+    },
+    {
+     "name": "Raman Prinja"
+    },
+    {
+     "name": "Jonathan Rawlings"
+    },
+    {
+     "name": "Ferruccio Renzoni"
+    },
+    {
+     "name": "Guido Roberts-Borsani"
+    },
+    {
+     "name": "Edina Rosta"
+    },
+    {
+     "name": "Ruben Saakyan"
+    },
+    {
+     "name": "Amelie Saintonge"
+    },
+    {
+     "name": "Jason Sanders"
+    },
+    {
+     "name": "Giorgio Savini"
+    },
+    {
+     "name": "Tim Scanlon"
+    },
+    {
+     "name": "Alessio Serafini"
+    },
+    {
+     "name": "Steven Schofield"
+    },
+    {
+     "name": "Alex Shluger"
+    },
+    {
+     "name": "Neal Skipper"
+    },
+    {
+     "name": "Marzena Szymanska"
+    },
+    {
+     "name": "Jonathan Tennyson"
+    },
+    {
+     "name": "Jennifer Thomas"
+    },
+    {
+     "name": "Robert Thorne"
+    },
+    {
+     "name": "Giovanna Tinetti"
+    },
+    {
+     "name": "David Wake"
+    },
+    {
+     "name": "Ingo Waldmann"
+    },
+    {
+     "name": "Matthew Wing"
+    },
+    {
+     "name": "Sergey Yurchenko"
+    },
+    {
+     "name": "Stan Zochowski"
+    },
+    {
+     "name": "Pablo Zubko"
+    }
+   ],
+   "staff_source": "https://www.ucl.ac.uk/mathematical-physical-sciences/physics-astronomy/people/academic-staff",
    "staff_note": null,
    "urap": null
   },
@@ -6312,11 +6884,19 @@
    "rank": 29,
    "urap": null,
    "aliases": [],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
-   "staff_note": null,
+   "head": {
+    "name": "Paul Kushner",
+    "role": "Bölüm Başkanı",
+    "source": "https://www.physics.utoronto.ca/newsletter/interactions-spring-2026/"
+   },
+   "head_page": "https://www.physics.utoronto.ca/newsletter/interactions-spring-2026/",
+   "staff": [
+    {
+     "name": "Paul Kushner"
+    }
+   ],
+   "staff_source": "https://www.physics.utoronto.ca/newsletter/interactions-spring-2026/",
+   "staff_note": "Kaynak sayfa yalnızca bölüm yönetimini veriyor; liste tam kadro değildir.",
    "id": "toronto",
    "name": "University of Toronto",
    "short": "University of Toronto",
@@ -6328,11 +6908,19 @@
    "rank": 31,
    "urap": null,
    "aliases": [],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
-   "staff_note": null,
+   "head": {
+    "name": "Pablo Laguna",
+    "role": "Bölüm Başkanı",
+    "source": "https://physics.utexas.edu/about-overview"
+   },
+   "head_page": "https://physics.utexas.edu/about-overview",
+   "staff": [
+    {
+     "name": "Pablo Laguna"
+    }
+   ],
+   "staff_source": "https://physics.utexas.edu/about-overview",
+   "staff_note": "Kaynak sayfa yalnızca bölüm yönetimini veriyor; liste tam kadro değildir.",
    "id": "utaustin",
    "name": "The University of Texas at Austin",
    "short": "UT Austin",
@@ -6376,10 +6964,381 @@
    "rank": 34,
    "urap": null,
    "aliases": [],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
+   "head": {
+    "name": "Christopher Parkes",
+    "role": "Bölüm Başkanı",
+    "source": "https://www.physics.manchester.ac.uk/about/people/academic-and-research-staff/"
+   },
+   "head_page": "https://www.physics.manchester.ac.uk/about/people/academic-and-research-staff/",
+   "staff": [
+    {
+     "name": "Christopher Parkes"
+    },
+    {
+     "name": "Danai Antonopoulou"
+    },
+    {
+     "name": "Robert Appleby"
+    },
+    {
+     "name": "Oznur Apsimon"
+    },
+    {
+     "name": "Mohmmad Saeed Bahramy"
+    },
+    {
+     "name": "Richard Battye"
+    },
+    {
+     "name": "Simone Benaglia"
+    },
+    {
+     "name": "George Bendo"
+    },
+    {
+     "name": "William Bertsche"
+    },
+    {
+     "name": "Robert Beswick"
+    },
+    {
+     "name": "David Binks"
+    },
+    {
+     "name": "Michael Birse"
+    },
+    {
+     "name": "Stewart Boogert"
+    },
+    {
+     "name": "Silvia Borghi"
+    },
+    {
+     "name": "Rebecca Bowler"
+    },
+    {
+     "name": "Finn Box"
+    },
+    {
+     "name": "Radha Boya"
+    },
+    {
+     "name": "Justin Bray"
+    },
+    {
+     "name": "Rene Breton"
+    },
+    {
+     "name": "Michael Brown"
+    },
+    {
+     "name": "Philip Bull"
+    },
+    {
+     "name": "Paul Campbell"
+    },
+    {
+     "name": "Jens Chluba"
+    },
+    {
+     "name": "Stuart Christie"
+    },
+    {
+     "name": "Chris Conselice"
+    },
+    {
+     "name": "Brian Cox"
+    },
+    {
+     "name": "David Cullen"
+    },
+    {
+     "name": "Cinzia Da Via"
+    },
+    {
+     "name": "Mrinal Dasgupta"
+    },
+    {
+     "name": "Thomas Day Goodacre"
+    },
+    {
+     "name": "Philip Diamond"
+    },
+    {
+     "name": "Clive Dickinson"
+    },
+    {
+     "name": "Mark Dickinson"
+    },
+    {
+     "name": "Robert Dickinson"
+    },
+    {
+     "name": "Ingo Dierking"
+    },
+    {
+     "name": "Caterina Doglioni"
+    },
+    {
+     "name": "Thomas Elliott"
+    },
+    {
+     "name": "Justin Evans"
+    },
+    {
+     "name": "Vladimir Falko"
+    },
+    {
+     "name": "Conor Fitzpatrick"
+    },
+    {
+     "name": "Kieran Flanagan"
+    },
+    {
+     "name": "Jeffrey Forshaw"
+    },
+    {
+     "name": "Alessandra Forti"
+    },
+    {
+     "name": "Sean Freeman"
+    },
+    {
+     "name": "Gary Fuller"
+    },
+    {
+     "name": "Laura Fumagalli"
+    },
+    {
+     "name": "Michael Garrett"
+    },
+    {
+     "name": "Jonathan Gaunt"
+    },
+    {
+     "name": "Andre Geim"
+    },
+    {
+     "name": "Evelina Gersabeck"
+    },
+    {
+     "name": "Amandine Gillet"
+    },
+    {
+     "name": "Michael Godfrey"
+    },
+    {
+     "name": "Andrei Golov"
+    },
+    {
+     "name": "Roman Gorbachev"
+    },
+    {
+     "name": "Darren Graham"
+    },
+    {
+     "name": "Keith Grainge"
+    },
+    {
+     "name": "Elena Gramellini"
+    },
+    {
+     "name": "Alexander Grigorenko"
+    },
+    {
+     "name": "Irina Grigorieva"
+    },
+    {
+     "name": "Roxanne Guenette"
+    },
+    {
+     "name": "Jack Holguin"
+    },
+    {
+     "name": "Mark Hughes"
+    },
+    {
+     "name": "Jake Iles-Smith"
+    },
+    {
+     "name": "Neal Jackson"
+    },
+    {
+     "name": "Roger Jones"
+    },
+    {
+     "name": "Anne Juel"
+    },
+    {
+     "name": "Charanjit Kaur"
+    },
+    {
+     "name": "Scott Kay"
+    },
+    {
+     "name": "Michael Keith"
+    },
+    {
+     "name": "Eamonn Kerins"
+    },
+    {
+     "name": "Alexander Keshavarzi"
+    },
+    {
+     "name": "Michael Kramer"
+    },
+    {
+     "name": "Vasyl Kravets"
+    },
+    {
+     "name": "Mark Lancaster"
+    },
+    {
+     "name": "Patrick Leahy"
+    },
+    {
+     "name": "Wenhai Lei"
+    },
+    {
+     "name": "Marcelo Lozada Hidalgo"
+    },
+    {
+     "name": "Jian Lu"
+    },
+    {
+     "name": "Andrew Markwick"
+    },
+    {
+     "name": "Iain McDonald"
+    },
+    {
+     "name": "Judith McGovern"
+    },
+    {
+     "name": "Pete Millington"
+    },
+    {
+     "name": "Francisca Munoz Sanchez"
+    },
+    {
+     "name": "Ahsan Nazir"
+    },
+    {
+     "name": "Konstantin Novoselov"
+    },
+    {
+     "name": "Tim O'Brien"
+    },
+    {
+     "name": "Alexander Oh"
+    },
+    {
+     "name": "Angiola Nadri"
+    },
+    {
+     "name": "Patrick Parkinson"
+    },
+    {
+     "name": "Ines Pastor-Marazuela"
+    },
+    {
+     "name": "Joleen Pater"
+    },
+    {
+     "name": "Yvonne Peters"
+    },
+    {
+     "name": "Linfeng Piao"
+    },
+    {
+     "name": "Lucio Piccirillo"
+    },
+    {
+     "name": "Draga Pihler-Puzovic"
+    },
+    {
+     "name": "Apostolos Pilaftsis"
+    },
+    {
+     "name": "Andrew Pilkington"
+    },
+    {
+     "name": "Darren Price"
+    },
+    {
+     "name": "Alessandro Principi"
+    },
+    {
+     "name": "Michaela Queitsch-Maitland"
+    },
+    {
+     "name": "Anna Scaife"
+    },
+    {
+     "name": "Jorge Sepulveda"
+    },
+    {
+     "name": "Michael Seymour"
+    },
+    {
+     "name": "David Sharp"
+    },
+    {
+     "name": "Gavin Smith"
+    },
+    {
+     "name": "Benjamin Stappers"
+    },
+    {
+     "name": "Daniel Thomas"
+    },
+    {
+     "name": "Yu-Dai Tsai"
+    },
+    {
+     "name": "Ivan Vera Marun"
+    },
+    {
+     "name": "Thomas Waigh"
+    },
+    {
+     "name": "Niels Walet"
+    },
+    {
+     "name": "Paul Walmsley"
+    },
+    {
+     "name": "Bob Watson"
+    },
+    {
+     "name": "Patrick Weltevrede"
+    },
+    {
+     "name": "Laura Wolz"
+    },
+    {
+     "name": "Matthew Wright"
+    },
+    {
+     "name": "Terry Wyatt"
+    },
+    {
+     "name": "Guoxing Xia"
+    },
+    {
+     "name": "Yang Xian"
+    },
+    {
+     "name": "Qian Yang"
+    },
+    {
+     "name": "Henggui Zhang"
+    },
+    {
+     "name": "Albert Zijlstra"
+    }
+   ],
+   "staff_source": "https://www.physics.manchester.ac.uk/about/people/academic-and-research-staff/",
    "staff_note": null,
    "id": "manchester",
    "name": "University of Manchester",
@@ -6392,11 +7351,19 @@
    "rank": 34,
    "urap": null,
    "aliases": [],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
-   "staff_note": null,
+   "head": {
+    "name": "Henriette Elvang",
+    "role": "Bölüm Başkanı",
+    "source": "https://prod.lsa.umich.edu/physics/people/departmental-administration.html"
+   },
+   "head_page": "https://prod.lsa.umich.edu/physics/people/departmental-administration.html",
+   "staff": [
+    {
+     "name": "Henriette Elvang"
+    }
+   ],
+   "staff_source": "https://prod.lsa.umich.edu/physics/people/departmental-administration.html",
+   "staff_note": "Kaynak sayfa yalnızca bölüm yönetimini veriyor; liste tam kadro değildir.",
    "id": "michigan",
    "name": "University of Michigan",
    "short": "University of Michigan",
@@ -6424,11 +7391,19 @@
    "rank": 37,
    "urap": null,
    "aliases": [],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
-   "staff_note": null,
+   "head": {
+    "name": "Oleg Shpyrko",
+    "role": "Bölüm Başkanı",
+    "source": "https://physics.ucsd.edu/welcome"
+   },
+   "head_page": "https://physics.ucsd.edu/welcome",
+   "staff": [
+    {
+     "name": "Oleg Shpyrko"
+    }
+   ],
+   "staff_source": "https://physics.ucsd.edu/welcome",
+   "staff_note": "Kaynak sayfa yalnızca bölüm yönetimini veriyor; liste tam kadro değildir.",
    "id": "ucsd",
    "name": "University of California San Diego",
    "short": "UCSD",
@@ -6466,7 +7441,8 @@
    "short": "TU Delft",
    "country": "NL",
    "query": "Delft University of Technology",
-   "kind": "w"
+   "kind": "w",
+   "dept": "kavli institute|quantum nanoscience|imaging physics|qutech|applied sciences|radiation science"
   },
   {
    "rank": 39,
@@ -6513,11 +7489,19 @@
    "rank": 42,
    "urap": null,
    "aliases": [],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
-   "staff_note": null,
+   "head": {
+    "name": "Philip Best",
+    "role": "Bölüm Başkanı",
+    "source": "https://www.ph.ed.ac.uk/about/school"
+   },
+   "head_page": "https://www.ph.ed.ac.uk/about/school",
+   "staff": [
+    {
+     "name": "Philip Best"
+    }
+   ],
+   "staff_source": "https://www.ph.ed.ac.uk/about/school",
+   "staff_note": "Kaynak sayfa yalnızca bölüm yönetimini veriyor; liste tam kadro değildir.",
    "id": "edinburgh",
    "name": "University of Edinburgh",
    "short": "University of Edinburgh",
@@ -6571,7 +7555,8 @@
    "short": "Institut Polytechnique de Paris",
    "country": "FR",
    "query": "Institut Polytechnique de Paris",
-   "kind": "w"
+   "kind": "w",
+   "dept": "leprince|\\bLLR\\b|\\bCPHT\\b|\\bLULI\\b|\\bLSI\\b|solides irradi|optique|\\bPICM\\b|utilisation des lasers"
   },
   {
    "rank": 46,
@@ -7028,8 +8013,147 @@
    "aliases": [],
    "head": null,
    "head_page": null,
-   "staff": [],
-   "staff_source": null,
+   "staff": [
+    {
+     "name": "David Ballantyne"
+    },
+    {
+     "name": "Shiladitya Banerjee"
+    },
+    {
+     "name": "Tamara Bogdanović"
+    },
+    {
+     "name": "Laura Cadonati"
+    },
+    {
+     "name": "Michael Chapman"
+    },
+    {
+     "name": "Jennifer Curtis"
+    },
+    {
+     "name": "Dragomir Davidovic"
+    },
+    {
+     "name": "Walter de Heer"
+    },
+    {
+     "name": "Chunhui Rita Du"
+    },
+    {
+     "name": "Flavio Fenton"
+    },
+    {
+     "name": "Phillip First"
+    },
+    {
+     "name": "Aishik Ghosh"
+    },
+    {
+     "name": "Daniel Goldman"
+    },
+    {
+     "name": "Roman Grigoriev"
+    },
+    {
+     "name": "JC Gumbart"
+    },
+    {
+     "name": "Zhigang Jiang"
+    },
+    {
+     "name": "Brian Kennedy"
+    },
+    {
+     "name": "Harold Kim"
+    },
+    {
+     "name": "Itamar Kimchi"
+    },
+    {
+     "name": "Itamar Kolvin"
+    },
+    {
+     "name": "Uzi Landman"
+    },
+    {
+     "name": "Gongjie Li"
+    },
+    {
+     "name": "Zhu-Xi Luo"
+    },
+    {
+     "name": "Elisabetta Matsumoto"
+    },
+    {
+     "name": "Martin Mourigal"
+    },
+    {
+     "name": "A. Nepomuk Otte"
+    },
+    {
+     "name": "Feryal Özel"
+    },
+    {
+     "name": "Afroditi Papadopoulou"
+    },
+    {
+     "name": "Colin V Parker"
+    },
+    {
+     "name": "Dimitrios Psaltis"
+    },
+    {
+     "name": "Michael Pustilnik"
+    },
+    {
+     "name": "Chandra Raman"
+    },
+    {
+     "name": "D. Zeb Rocklin"
+    },
+    {
+     "name": "Carlos Sa de Melo"
+    },
+    {
+     "name": "Surabhi Sachdev"
+    },
+    {
+     "name": "Michael Schatz"
+    },
+    {
+     "name": "Audrey Sederberg"
+    },
+    {
+     "name": "Sven Simon"
+    },
+    {
+     "name": "Simon Sponberg"
+    },
+    {
+     "name": "Ignacio Taboada"
+    },
+    {
+     "name": "Rick Trebino"
+    },
+    {
+     "name": "Hailong Wang"
+    },
+    {
+     "name": "Xueda Wen"
+    },
+    {
+     "name": "John Wise"
+    },
+    {
+     "name": "Peter Yunker"
+    },
+    {
+     "name": "Andrew Zangwill"
+    }
+   ],
+   "staff_source": "https://physics.gatech.edu/people/professors",
    "staff_note": null,
    "id": "gatech",
    "name": "Georgia Institute of Technology",
@@ -7116,7 +8240,8 @@
    "short": "UvA",
    "country": "NL",
    "query": "University of Amsterdam",
-   "kind": "w"
+   "kind": "w",
+   "dept": "van der waals|pannekoek|gravitation astroparticle|\\bGRAPPA\\b"
   },
   {
    "rank": 57,
@@ -7436,7 +8561,8 @@
    "short": "Leiden University",
    "country": "NL",
    "query": "Leiden University",
-   "kind": "w"
+   "kind": "w",
+   "dept": "lorentz|leiden observatory|sterrewacht|\\bLION\\b|kamerlingh"
   },
   {
    "rank": 78,
@@ -7644,7 +8770,8 @@
    "short": "University of Copenhagen",
    "country": "DK",
    "query": "University of Copenhagen",
-   "kind": "w"
+   "kind": "w",
+   "dept": "niels bohr|dark cosmology|cosmic dawn|\\bDAWN\\b|\\bDARK\\b"
   },
   {
    "rank": 92,
@@ -7820,6 +8947,1603 @@
    "short": "University of Wisconsin–Madison",
    "country": "US",
    "query": "University of Wisconsin–Madison",
+   "kind": "w"
+  },
+  {
+   "rank": 103,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "nthu",
+   "name": "National Tsing Hua University",
+   "short": "National Tsing Hua University",
+   "country": "TW",
+   "query": "National Tsing Hua University",
+   "kind": "w"
+  },
+  {
+   "rank": 103,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "nyu",
+   "name": "New York University",
+   "short": "New York University",
+   "country": "US",
+   "query": "New York University",
+   "kind": "w"
+  },
+  {
+   "rank": 105,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "tuberlin",
+   "name": "Technische Universität Berlin",
+   "short": "Technische Universität Berlin",
+   "country": "DE",
+   "query": "Technische Universität Berlin",
+   "kind": "w"
+  },
+  {
+   "rank": 106,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "sheffield",
+   "name": "University of Sheffield",
+   "short": "University of Sheffield",
+   "country": "GB",
+   "query": "University of Sheffield",
+   "kind": "w"
+  },
+  {
+   "rank": 107,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "koreauniv",
+   "name": "Korea University",
+   "short": "Korea University",
+   "country": "KR",
+   "query": "Korea University",
+   "kind": "w"
+  },
+  {
+   "rank": 107,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ub",
+   "name": "Universitat de Barcelona",
+   "short": "Universitat de Barcelona",
+   "country": "ES",
+   "query": "Universitat de Barcelona",
+   "kind": "w"
+  },
+  {
+   "rank": 109,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "mipt",
+   "name": "Moscow Institute of Physics and Technology",
+   "short": "Moscow Institute of Physics and Technology",
+   "country": "RU",
+   "query": "Moscow Institute of Physics and Technology",
+   "kind": "w"
+  },
+  {
+   "rank": 109,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "vienna",
+   "name": "University of Vienna",
+   "short": "University of Vienna",
+   "country": "AT",
+   "query": "University of Vienna",
+   "kind": "w"
+  },
+  {
+   "rank": 111,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "iitb",
+   "name": "Indian Institute of Technology Bombay",
+   "short": "Indian Institute of Technology Bombay",
+   "country": "IN",
+   "query": "Indian Institute of Technology Bombay",
+   "kind": "w"
+  },
+  {
+   "rank": 111,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "nottingham",
+   "name": "University of Nottingham",
+   "short": "University of Nottingham",
+   "country": "GB",
+   "query": "University of Nottingham",
+   "kind": "w"
+  },
+  {
+   "rank": 113,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "southampton",
+   "name": "University of Southampton",
+   "short": "University of Southampton",
+   "country": "GB",
+   "query": "University of Southampton",
+   "kind": "w"
+  },
+  {
+   "rank": 114,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "bristol",
+   "name": "University of Bristol",
+   "short": "University of Bristol",
+   "country": "GB",
+   "query": "University of Bristol",
+   "kind": "w"
+  },
+  {
+   "rank": 114,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "pisa",
+   "name": "University of Pisa",
+   "short": "University of Pisa",
+   "country": "IT",
+   "query": "University of Pisa",
+   "kind": "w"
+  },
+  {
+   "rank": 116,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "uzh",
+   "name": "University of Zurich",
+   "short": "University of Zurich",
+   "country": "CH",
+   "query": "University of Zurich",
+   "kind": "w"
+  },
+  {
+   "rank": 117,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "uq",
+   "name": "The University of Queensland",
+   "short": "The University of Queensland",
+   "country": "AU",
+   "query": "The University of Queensland",
+   "kind": "w"
+  },
+  {
+   "rank": 117,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "groningen",
+   "name": "University of Groningen",
+   "short": "University of Groningen",
+   "country": "NL",
+   "query": "University of Groningen",
+   "kind": "w",
+   "dept": "kapteyn|zernike|van swinderen"
+  },
+  {
+   "rank": 119,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "uab",
+   "name": "Universitat Autònoma de Barcelona",
+   "short": "Universitat Autònoma de Barcelona",
+   "country": "ES",
+   "query": "Universitat Autònoma de Barcelona",
+   "kind": "w"
+  },
+  {
+   "rank": 119,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "glasgow",
+   "name": "University of Glasgow",
+   "short": "University of Glasgow",
+   "country": "GB",
+   "query": "University of Glasgow",
+   "kind": "w"
+  },
+  {
+   "rank": 121,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "mainz",
+   "name": "Johannes Gutenberg University Mainz",
+   "short": "Johannes Gutenberg University Mainz",
+   "country": "DE",
+   "query": "Johannes Gutenberg University Mainz",
+   "kind": "w"
+  },
+  {
+   "rank": 121,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "mephi",
+   "name": "National Research Nuclear University MEPhI",
+   "short": "National Research Nuclear University MEPhI",
+   "country": "RU",
+   "query": "National Research Nuclear University MEPhI",
+   "kind": "w"
+  },
+  {
+   "rank": 121,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "grenoble",
+   "name": "Université Grenoble Alpes",
+   "short": "Université Grenoble Alpes",
+   "country": "FR",
+   "query": "Université Grenoble Alpes",
+   "kind": "w",
+   "dept": "\\bLPSC\\b|\\bIPAG\\b|n[ée]el|\\bLPMMC\\b"
+  },
+  {
+   "rank": 124,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "fuberlin",
+   "name": "Freie Universität Berlin",
+   "short": "Freie Universität Berlin",
+   "country": "DE",
+   "query": "Freie Universität Berlin",
+   "kind": "w"
+  },
+  {
+   "rank": 124,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "tamu",
+   "name": "Texas A&M University",
+   "short": "Texas A&M University",
+   "country": "US",
+   "query": "Texas A&M University",
+   "kind": "w"
+  },
+  {
+   "rank": 126,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ohiostate",
+   "name": "The Ohio State University",
+   "short": "The Ohio State University",
+   "country": "US",
+   "query": "The Ohio State University",
+   "kind": "w"
+  },
+  {
+   "rank": 126,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "unicamp",
+   "name": "Universidade Estadual de Campinas",
+   "short": "Universidade Estadual de Campinas",
+   "country": "BR",
+   "query": "Universidade Estadual de Campinas",
+   "kind": "w",
+   "dept": "gleb wataghin"
+  },
+  {
+   "rank": 128,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "duke",
+   "name": "Duke University",
+   "short": "Duke University",
+   "country": "US",
+   "query": "Duke University",
+   "kind": "w"
+  },
+  {
+   "rank": 128,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "iitm",
+   "name": "Indian Institute of Technology Madras",
+   "short": "Indian Institute of Technology Madras",
+   "country": "IN",
+   "query": "Indian Institute of Technology Madras",
+   "kind": "w"
+  },
+  {
+   "rank": 128,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "tcd",
+   "name": "Trinity College Dublin",
+   "short": "Trinity College Dublin",
+   "country": "IE",
+   "query": "Trinity College Dublin",
+   "kind": "w"
+  },
+  {
+   "rank": 131,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "tuwien",
+   "name": "TU Wien",
+   "short": "TU Wien",
+   "country": "AT",
+   "query": "TU Wien",
+   "kind": "w",
+   "dept": "atominstitut"
+  },
+  {
+   "rank": 131,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "cuhk",
+   "name": "Chinese University of Hong Kong",
+   "short": "Chinese University of Hong Kong",
+   "country": "HK",
+   "query": "Chinese University of Hong Kong",
+   "kind": "w"
+  },
+  {
+   "rank": 133,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ulb",
+   "name": "Université Libre de Bruxelles",
+   "short": "Université Libre de Bruxelles",
+   "country": "BE",
+   "query": "Université Libre de Bruxelles",
+   "kind": "w"
+  },
+  {
+   "rank": 134,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "rochester",
+   "name": "University of Rochester",
+   "short": "University of Rochester",
+   "country": "US",
+   "query": "University of Rochester",
+   "kind": "w",
+   "dept": "institute of optics|laser energetics"
+  },
+  {
+   "rank": 134,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "utrecht",
+   "name": "Utrecht University",
+   "short": "Utrecht University",
+   "country": "NL",
+   "query": "Utrecht University",
+   "kind": "w",
+   "dept": "debye institute"
+  },
+  {
+   "rank": 136,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "stockholm",
+   "name": "Stockholm University",
+   "short": "Stockholm University",
+   "country": "SE",
+   "query": "Stockholm University",
+   "kind": "w",
+   "dept": "oskar klein|nordita|fysikum"
+  },
+  {
+   "rank": 137,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "brown",
+   "name": "Brown University",
+   "short": "Brown University",
+   "country": "US",
+   "query": "Brown University",
+   "kind": "w"
+  },
+  {
+   "rank": 137,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "warwick",
+   "name": "University of Warwick",
+   "short": "University of Warwick",
+   "country": "GB",
+   "query": "University of Warwick",
+   "kind": "w"
+  },
+  {
+   "rank": 139,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "iitd",
+   "name": "Indian Institute of Technology Delhi",
+   "short": "Indian Institute of Technology Delhi",
+   "country": "IN",
+   "query": "Indian Institute of Technology Delhi",
+   "kind": "w"
+  },
+  {
+   "rank": 140,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "sysu",
+   "name": "Sun Yat-sen University",
+   "short": "Sun Yat-sen University",
+   "country": "CN",
+   "query": "Sun Yat-sen University",
+   "kind": "w"
+  },
+  {
+   "rank": 141,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "qmul",
+   "name": "Queen Mary University of London",
+   "short": "Queen Mary University of London",
+   "country": "GB",
+   "query": "Queen Mary University of London",
+   "kind": "w"
+  },
+  {
+   "rank": 141,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "uppsala",
+   "name": "Uppsala University",
+   "short": "Uppsala University",
+   "country": "SE",
+   "query": "Uppsala University",
+   "kind": "w",
+   "dept": "[åa]ngstr[öo]m"
+  },
+  {
+   "rank": 143,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "weizmann",
+   "name": "Weizmann Institute of Science",
+   "short": "Weizmann Institute of Science",
+   "country": "IL",
+   "query": "Weizmann Institute of Science",
+   "kind": "w"
+  },
+  {
+   "rank": 144,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "cityuhk",
+   "name": "City University of Hong Kong",
+   "short": "City University of Hong Kong",
+   "country": "HK",
+   "query": "City University of Hong Kong",
+   "kind": "w"
+  },
+  {
+   "rank": 145,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "malaya",
+   "name": "University of Malaya",
+   "short": "University of Malaya",
+   "country": "MY",
+   "query": "University of Malaya",
+   "kind": "w"
+  },
+  {
+   "rank": 146,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "dtu",
+   "name": "Technical University of Denmark",
+   "short": "Technical University of Denmark",
+   "country": "DK",
+   "query": "Technical University of Denmark",
+   "kind": "w"
+  },
+  {
+   "rank": 147,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "polito",
+   "name": "Politecnico di Torino",
+   "short": "Politecnico di Torino",
+   "country": "IT",
+   "query": "Politecnico di Torino",
+   "kind": "w",
+   "dept": "\\bDISAT\\b"
+  },
+  {
+   "rank": 147,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "sns",
+   "name": "Scuola Normale Superiore",
+   "short": "Scuola Normale Superiore",
+   "country": "IT",
+   "query": "Scuola Normale Superiore",
+   "kind": "w",
+   "dept": "scuola normale|\\bNEST\\b"
+  },
+  {
+   "rank": 147,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "liverpool",
+   "name": "University of Liverpool",
+   "short": "University of Liverpool",
+   "country": "GB",
+   "query": "University of Liverpool",
+   "kind": "w"
+  },
+  {
+   "rank": 150,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "kaust",
+   "name": "King Abdullah University of Science and Technology",
+   "short": "King Abdullah University of Science and Technology",
+   "country": "SA",
+   "query": "King Abdullah University of Science and Technology",
+   "kind": "w",
+   "dept": "physical sciences? and engineering"
+  },
+  {
+   "rank": 150,
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "uclouvain",
+   "name": "UCLouvain",
+   "short": "UCLouvain",
+   "country": "BE",
+   "query": "UCLouvain",
+   "kind": "w",
+   "dept": "\\bIRMP\\b|\\bCP3\\b|condensed matter and nanosciences"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "aalto",
+   "name": "Aalto University",
+   "short": "Aalto University",
+   "country": "FI",
+   "query": "Aalto University",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "adelaide",
+   "name": "University of Adelaide",
+   "short": "University of Adelaide",
+   "country": "AU",
+   "query": "University of Adelaide",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "amu",
+   "name": "Aix-Marseille Université",
+   "short": "Aix-Marseille Université",
+   "country": "FR",
+   "query": "Aix-Marseille Université",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "asu",
+   "name": "Arizona State University",
+   "short": "Arizona State University",
+   "country": "US",
+   "query": "Arizona State University",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "beihang",
+   "name": "Beihang University",
+   "short": "Beihang University",
+   "country": "CN",
+   "query": "Beihang University",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "bit",
+   "name": "Beijing Institute of Technology",
+   "short": "Beijing Institute of Technology",
+   "country": "CN",
+   "query": "Beijing Institute of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "chalmers",
+   "name": "Chalmers University of Technology",
+   "short": "Chalmers University of Technology",
+   "country": "SE",
+   "query": "Chalmers University of Technology",
+   "kind": "w",
+   "dept": "microtechnology and nanoscience"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ucm",
+   "name": "Universidad Complutense de Madrid",
+   "short": "Universidad Complutense de Madrid",
+   "country": "ES",
+   "query": "Universidad Complutense de Madrid",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "tue",
+   "name": "Eindhoven University of Technology",
+   "short": "Eindhoven University of Technology",
+   "country": "NL",
+   "query": "Eindhoven University of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "fau",
+   "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+   "short": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+   "country": "DE",
+   "query": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "frankfurt",
+   "name": "Goethe University Frankfurt",
+   "short": "Goethe University Frankfurt",
+   "country": "DE",
+   "query": "Goethe University Frankfurt",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "hanyang",
+   "name": "Hanyang University",
+   "short": "Hanyang University",
+   "country": "KR",
+   "query": "Hanyang University",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "hit",
+   "name": "Harbin Institute of Technology",
+   "short": "Harbin Institute of Technology",
+   "country": "CN",
+   "query": "Harbin Institute of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "hust",
+   "name": "Huazhong University of Science and Technology",
+   "short": "Huazhong University of Science and Technology",
+   "country": "CN",
+   "query": "Huazhong University of Science and Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "iitk",
+   "name": "Indian Institute of Technology Kanpur",
+   "short": "Indian Institute of Technology Kanpur",
+   "country": "IN",
+   "query": "Indian Institute of Technology Kanpur",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "kyushu",
+   "name": "Kyushu University",
+   "short": "Kyushu University",
+   "country": "JP",
+   "query": "Kyushu University",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "lund",
+   "name": "Lund University",
+   "short": "Lund University",
+   "country": "SE",
+   "query": "Lund University",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "puc",
+   "name": "Pontificia Universidad Católica de Chile",
+   "short": "Pontificia Universidad Católica de Chile",
+   "country": "CL",
+   "query": "Pontificia Universidad Católica de Chile",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "bonn",
+   "name": "University of Bonn",
+   "short": "University of Bonn",
+   "country": "DE",
+   "query": "University of Bonn",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "rutgers",
+   "name": "Rutgers, The State University of New Jersey",
+   "short": "Rutgers, The State University of New Jersey",
+   "country": "US",
+   "query": "Rutgers, The State University of New Jersey",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "sustech",
+   "name": "Southern University of Science and Technology",
+   "short": "Southern University of Science and Technology",
+   "country": "CN",
+   "query": "Southern University of Science and Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "skku",
+   "name": "Sungkyunkwan University",
+   "short": "Sungkyunkwan University",
+   "country": "KR",
+   "query": "Sungkyunkwan University",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "tudarmstadt",
+   "name": "Technische Universität Darmstadt",
+   "short": "Technische Universität Darmstadt",
+   "country": "DE",
+   "query": "Technische Universität Darmstadt",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "technion",
+   "name": "Technion – Israel Institute of Technology",
+   "short": "Technion – Israel Institute of Technology",
+   "country": "IL",
+   "query": "Technion – Israel Institute of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "polyu",
+   "name": "Hong Kong Polytechnic University",
+   "short": "Hong Kong Polytechnic University",
+   "country": "HK",
+   "query": "Hong Kong Polytechnic University",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "uba",
+   "name": "Universidad de Buenos Aires",
+   "short": "Universidad de Buenos Aires",
+   "country": "AR",
+   "query": "Universidad de Buenos Aires",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ucdavis",
+   "name": "University of California, Davis",
+   "short": "University of California, Davis",
+   "country": "US",
+   "query": "University of California, Davis",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "uci",
+   "name": "University of California, Irvine",
+   "short": "University of California, Irvine",
+   "country": "US",
+   "query": "University of California, Irvine",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ucsc",
+   "name": "University of California, Santa Cruz",
+   "short": "University of California, Santa Cruz",
+   "country": "US",
+   "query": "University of California, Santa Cruz",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "florida",
+   "name": "University of Florida",
+   "short": "University of Florida",
+   "country": "US",
+   "query": "University of Florida",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "gottingen",
+   "name": "University of Göttingen",
+   "short": "University of Göttingen",
+   "country": "DE",
+   "query": "University of Göttingen",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "helsinki",
+   "name": "University of Helsinki",
+   "short": "University of Helsinki",
+   "country": "FI",
+   "query": "University of Helsinki",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "leeds",
+   "name": "University of Leeds",
+   "short": "University of Leeds",
+   "country": "GB",
+   "query": "University of Leeds",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "lisbon",
+   "name": "University of Lisbon",
+   "short": "University of Lisbon",
+   "country": "PT",
+   "query": "University of Lisbon",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "umass",
+   "name": "University of Massachusetts Amherst",
+   "short": "University of Massachusetts Amherst",
+   "country": "US",
+   "query": "University of Massachusetts Amherst",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "unimi",
+   "name": "University of Milan",
+   "short": "University of Milan",
+   "country": "IT",
+   "query": "University of Milan",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "unimib",
+   "name": "University of Milano-Bicocca",
+   "short": "University of Milano-Bicocca",
+   "country": "IT",
+   "query": "University of Milano-Bicocca",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "minnesota",
+   "name": "University of Minnesota",
+   "short": "University of Minnesota",
+   "country": "US",
+   "query": "University of Minnesota",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "naples",
+   "name": "University of Naples Federico II",
+   "short": "University of Naples Federico II",
+   "country": "IT",
+   "query": "University of Naples Federico II",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "standrews",
+   "name": "University of St Andrews",
+   "short": "University of St Andrews",
+   "country": "GB",
+   "query": "University of St Andrews",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "tsukuba",
+   "name": "University of Tsukuba",
+   "short": "University of Tsukuba",
+   "country": "JP",
+   "query": "University of Tsukuba",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "warsaw",
+   "name": "University of Warsaw",
+   "short": "University of Warsaw",
+   "country": "PL",
+   "query": "University of Warsaw",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "york",
+   "name": "University of York",
+   "short": "University of York",
+   "country": "GB",
+   "query": "University of York",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "innsbruck",
+   "name": "Universität Innsbruck",
+   "short": "Universität Innsbruck",
+   "country": "AT",
+   "query": "Universität Innsbruck",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "stuttgart",
+   "name": "University of Stuttgart",
+   "short": "University of Stuttgart",
+   "country": "DE",
+   "query": "University of Stuttgart",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "pariscite",
+   "name": "Université Paris Cité",
+   "short": "Université Paris Cité",
+   "country": "FR",
+   "query": "Université Paris Cité",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "montreal",
+   "name": "Université de Montréal",
+   "short": "Université de Montréal",
+   "country": "CA",
+   "query": "Université de Montréal",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "whu",
+   "name": "Wuhan University",
+   "short": "Wuhan University",
+   "country": "CN",
+   "query": "Wuhan University",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "xjtu",
+   "name": "Xi'an Jiaotong University",
+   "short": "Xi'an Jiaotong University",
+   "country": "CN",
+   "query": "Xi'an Jiaotong University",
+   "kind": "w"
+  },
+  {
+   "rank": "151–200",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ensl",
+   "name": "École Normale Supérieure de Lyon",
+   "short": "École Normale Supérieure de Lyon",
+   "country": "FR",
+   "query": "École Normale Supérieure de Lyon",
    "kind": "w"
   }
  ],
