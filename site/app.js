@@ -16,7 +16,7 @@ async function boot() {
     people: idx.people.map(([id, name, i, n, staff]) => ({ id, name, insts: i.map(x => I[x]), n, staff })) };
   DB.ids = new Set(DB.people.map(p => p.id));
   const pr = meta.progress || {};
-  const part = pr.total && pr.done < pr.total ? ` Veri toplama sürüyor: %${Math.floor(100 * pr.done / pr.total)} tamamlandı.` : '';
+  const part = pr.total && pr.complete < pr.total ? ` Veri henüz eksik: üniversite ve yıl dilimlerinin %${Math.floor(100 * pr.complete / pr.total)} kadarı tam tarandı, bağ sayıları gerçekte daha yüksek olabilir.` : '';
   $('#foot').innerHTML = `${nf.format(meta.works)} makale, ${nf.format(meta.people)} kişi.${part} Son güncelleme: ${esc(meta.built)}. Kaynak: <a href="https://openalex.org">OpenAlex</a> ve bölüm web sayfaları.`;
 }
 const resolve = id => DB.alias[id] || id;
@@ -30,14 +30,9 @@ async function oa(path) {
 }
 async function livePerson(id) {
   const a = await oa(`authors/${encodeURIComponent(id)}`);
-  const works = [];
-  let cursor = '*';
-  for (let i = 0; i < 4 && cursor; i++) {
-    const d = await oa(`works?filter=author.id:${encodeURIComponent(id)}&sort=publication_date:desc&per_page=100&cursor=${encodeURIComponent(cursor)}&select=id,doi,title,publication_year,cited_by_count,authorships`);
-    works.push(...d.results);
-    cursor = d.results.length ? d.meta.next_cursor : null;
-  }
-  return fromWorks(a, works, resolve);
+  // Anahtarsız kullanımda yalnızca ilk sayfa açık: en yeni 100 yayın.
+  const d = await oa(`works?filter=author.id:${encodeURIComponent(id)}&sort=publication_date:desc&per_page=100&select=id,doi,title,publication_year,cited_by_count,authorships`);
+  return fromWorks(a, d.results, resolve);
 }
 
 /* ---- Ortak parçalar ---- */
@@ -156,7 +151,7 @@ async function person(id, my) {
   app.innerHTML = `<div class="head"><h1>${esc(p.name)}</h1><p>${role ? esc(role) + ' · ' : ''}${instLinks(p.insts)}</p>
     <p class="muted small">${nf.format(p.n)} makale${p.years ? `, ${p.years[0]}–${p.years[1]}` : ''}; ${nf.format(p.contacts.length)} ortak yazar${p.variants?.length ? `. Makalelerde şu yazımlarla da geçiyor: ${esc(p.variants.join('; '))}` : ''}</p>
     <ul class="links">${cv.map(([u, t]) => `<li><a href="${safe(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>
-    ${p.live ? '<p class="note">Bu kişi izlenen bölümlerin dışında. Sayfa son 400 yayınından anlık hazırlandı; aynı kurumdaki makalesiz bağlar gösterilmez.</p>' : ''}</div>
+    ${p.live ? '<p class="note">Bu kişi izlenen bölümlerin dışında. Sayfa en yeni 100 yayınından anlık hazırlandı; aynı kurumdaki makalesiz bağlar gösterilmez.</p>' : ''}</div>
     <h2>Tanıdığı kişiler</h2><div class="two"><div><div class="filters">${Object.entries(TYPES).filter(([t]) => count(t)).map(([t, x]) => `<button class="t-${t}" data-t="${t}" aria-pressed="false"><span class="dot"></span>${x.label} (${nf.format(count(t))})</button>`).join('')}</div>
     ${all.length > 15 ? '<input class="f" type="search" placeholder="Bu listede isim veya kurum süz" aria-label="Bu listede isim veya kurum süz">' : ''}<ul class="list" id="cl"></ul><p class="more" id="cm"></p></div>${graph(p)}</div>
     <h2>Bağlı olduğu kurumlar</h2><ul class="list plain" id="il"></ul><p class="more" id="im"></p>

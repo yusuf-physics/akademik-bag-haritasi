@@ -106,19 +106,30 @@ def compact(work, inst_id, inst_names):
 
 
 def fetch_unit(client, uni, inst_id, year):
-    cursor, works, names, seen = "*", [], {}, 0
-    flt = f"authorships.institutions.id:{inst_id},primary_topic.field.id:{FIELDS[uni['kind']]},publication_year:{year},type:article|preprint|review"
-    while cursor:
-        d = client.get("works", filter=flt, per_page=100, cursor=cursor,
-                       select="id,doi,title,publication_year,cited_by_count,authorships")
-        seen += len(d["results"])
-        for w in d["results"]:
-            c = compact(w, inst_id, names)
-            if c:
-                works.append(c)
-        cursor = d["meta"].get("next_cursor") if d["results"] else None
+    """Anahtar varsa bütün sayfaları alır. Anahtarsız kullanımda OpenAlex yalnızca ilk sayfayı
+    verir; o zaman her alanın ilk 100 makalesi alınır ve birim 'eksik' işaretlenir."""
+    works, names, seen, complete = {}, {}, 0, True
+    fields = [FIELDS[uni["kind"]]] if client.key else FIELDS[uni["kind"]].split("|")
+    for field in fields:
+        flt = f"authorships.institutions.id:{inst_id},primary_topic.field.id:{field},publication_year:{year},type:article|preprint|review"
+        extra = {"cursor": "*"} if client.key else {}
+        while True:
+            d = client.get("works", filter=flt, per_page=100, sort="publication_date:desc",
+                           select="id,doi,title,publication_year,cited_by_count,authorships", **extra)
+            seen += len(d["results"])
+            for w in d["results"]:
+                c = compact(w, inst_id, names)
+                if c:
+                    works[c[0]] = c
+            if not client.key:
+                complete = complete and d["meta"]["count"] <= len(d["results"])
+                break
+            extra["cursor"] = d["meta"].get("next_cursor")
+            if not d["results"] or not extra["cursor"]:
+                break
+    works = list(works.values())
     used = {i for w in works for a in w[5] for i in a[3]}
-    return {"inst": inst_id, "year": year, "seen": seen, "works": works, "names": {k: v for k, v in names.items() if k in used}}
+    return {"inst": inst_id, "year": year, "seen": seen, "complete": complete, "works": works, "names": {k: v for k, v in names.items() if k in used}}
 
 
 def plan(unis, this_year):
@@ -154,16 +165,19 @@ def main():
                 ids[u["id"]] = resolve(client, u)
                 print("kurum", u["id"], ids[u["id"]], flush=True)
                 ids_path.write_text(json.dumps(ids, ensure_ascii=False, indent=1), "utf-8")
-        # Eksik birimler önce, sonra bu ve geçen yılın bayatlamış dosyaları.
-        def age(u, y):
+        # Sıra: hiç alınmamışlar, (anahtar varsa) eksik kalanlar, sonra bayatlayanlar.
+        def state(u, y):
             p = data / "works" / f"{u['id']}-{y}.json.gz"
             if not p.exists():
-                return None
+                return 0
             with gzip.open(p, "rt", encoding="utf-8") as f:
-                return (now - dt.date.fromisoformat(json.load(f)["fetched"])).days
-        ages = {(u["id"], y): age(u, y) for u, y in units}
-        queue = [x for x in units if ages[(x[0]["id"], x[1])] is None]
-        queue += [x for x in units if (ages[(x[0]["id"], x[1])] or 0) >= (14 if x[1] >= now.year - 1 else 180)]
+                d = json.load(f)
+            if client.key and not d.get("complete"):
+                return 1
+            age = (now - dt.date.fromisoformat(d["fetched"])).days
+            return 2 if age >= (14 if y >= now.year - 1 else 180) else 3
+        states = [(state(u, y), n, (u, y)) for n, (u, y) in enumerate(units)]
+        queue = [x[2] for x in sorted(states, key=lambda x: x[:2]) if x[0] < 3]
         for u, y in queue:
             try:
                 d = fetch_unit(client, u, ids[u["id"]]["id"], y)
@@ -178,11 +192,17 @@ def main():
             with gzip.open(tmp, "wt", encoding="utf-8") as f:
                 json.dump(d, f, ensure_ascii=False, separators=(",", ":"))
             tmp.replace(data / "works" / f"{u['id']}-{y}.json.gz")
-            print(f"{u['id']} {y}: {d['seen']} makale tarandı, {len(d['works'])} fizik bölümü makalesi", flush=True)
+            print(f"{u['id']} {y}: {d['seen']} makale tarandı{'' if d['complete'] else ' (ilk sayfa)'}, {len(d['works'])} fizik bölümü makalesi", flush=True)
     except Quota as e:
         status = f"kota doldu, sonraki çalışmada sürecek ({e})"
-    done = sum((data / "works" / f"{u['id']}-{y}.json.gz").exists() for u, y in units)
-    prog = {"updated": now.isoformat(), "done": done, "total": len(units), "status": status, "calls": client.calls, "failed": failed}
+    done = complete = 0
+    for u, y in units:
+        p = data / "works" / f"{u['id']}-{y}.json.gz"
+        if p.exists():
+            done += 1
+            with gzip.open(p, "rt", encoding="utf-8") as f:
+                complete += bool(json.load(f).get("complete"))
+    prog = {"updated": now.isoformat(), "done": done, "complete": complete, "total": len(units), "status": status, "calls": client.calls, "failed": failed}
     (data / "progress.json").write_text(json.dumps(prog, ensure_ascii=False, indent=1), "utf-8")
     print(prog)
 

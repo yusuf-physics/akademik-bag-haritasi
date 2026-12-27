@@ -21,7 +21,7 @@ Kapsam dışındaki kişi ve kurumlar tarayıcıdan OpenAlex'e sorularak anlık 
 ## Ayarlar
 
 - **Üniversite eklemek:** `config/universities.json` dosyasına yeni kayıt ekleyin. Yönetici ve kadro bilgisi de buradadır, kaynak bağlantısıyla yazılır.
-- **Daha hızlı veri toplamak:** ücretsiz OpenAlex anahtarını Settings → Secrets and variables → Actions altında `OPENALEX_API_KEY` adıyla ekleyin.
+- **Tam veri toplamak:** anahtarsız kullanımda OpenAlex her sorgunun yalnızca ilk 100 makalesini verir. Ücretsiz OpenAlex anahtarını Settings → Secrets and variables → Actions altında `OPENALEX_API_KEY` adıyla ekleyin.
 - **Yıllar, alanlar, yazar sınırı:** `scripts/fetch.py` başındaki sabitler. Türkiye 2015'ten, dünya 2020'den başlar; 30'dan çok yazarlı makaleler tanışıklık sayılmaz.
 
 ## Yerelde denemek
