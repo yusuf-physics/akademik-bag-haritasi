@@ -1,6 +1,6 @@
 {
  "ranking_source": "QS Physics & Astronomy 2026",
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "universities": [
   {
    "id": "koc",
@@ -8375,11 +8375,19 @@
    "rank": 67,
    "urap": null,
    "aliases": [],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
-   "staff_note": null,
+   "head": {
+    "name": "Del Atkinson",
+    "role": "Bölüm Başkanı",
+    "source": "https://dur.ac.uk/departments/academic/physics/about-us/key-contacts/"
+   },
+   "head_page": "https://dur.ac.uk/departments/academic/physics/about-us/key-contacts/",
+   "staff": [
+    {
+     "name": "Del Atkinson"
+    }
+   ],
+   "staff_source": "https://dur.ac.uk/departments/academic/physics/about-us/key-contacts/",
+   "staff_note": "Kaynak sayfa yalnızca bölüm yönetimini veriyor; liste tam kadro değildir.",
    "id": "durham",
    "name": "Durham University",
    "short": "Durham University",
@@ -9234,11 +9242,283 @@
    "rank": 119,
    "urap": null,
    "aliases": [],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
-   "staff_note": null,
+   "head": {
+    "name": "David Ireland",
+    "role": "Bölüm Başkanı",
+    "source": "https://www.gla.ac.uk/stafflist/search/org-list/30601000/"
+   },
+   "head_page": "https://www.gla.ac.uk/stafflist/search/org-list/30601000/",
+   "staff": [
+    {
+     "name": "David Ireland"
+    },
+    {
+     "name": "Trevor Almeida"
+    },
+    {
+     "name": "Stephen Barnett"
+    },
+    {
+     "name": "Mark Barton"
+    },
+    {
+     "name": "Richard Bates"
+    },
+    {
+     "name": "Robert Bennett"
+    },
+    {
+     "name": "Christopher Berry"
+    },
+    {
+     "name": "Andrew Blue"
+    },
+    {
+     "name": "David Boldrin"
+    },
+    {
+     "name": "Chris Bouchard"
+    },
+    {
+     "name": "Richard Bowman"
+    },
+    {
+     "name": "Maria Chiara Braidotti"
+    },
+    {
+     "name": "David Britton"
+    },
+    {
+     "name": "Andy Buckley"
+    },
+    {
+     "name": "Peter Bussey"
+    },
+    {
+     "name": "Craig Buttar"
+    },
+    {
+     "name": "Giuseppe Callea"
+    },
+    {
+     "name": "Morag Casey"
+    },
+    {
+     "name": "Johannes Courtial"
+    },
+    {
+     "name": "Sarah Croke"
+    },
+    {
+     "name": "Alan Cumming"
+    },
+    {
+     "name": "Liam Cunningham"
+    },
+    {
+     "name": "Adetunmise Dada"
+    },
+    {
+     "name": "Declan Diver"
+    },
+    {
+     "name": "Anthony Doyle"
+    },
+    {
+     "name": "Daniele Faccio"
+    },
+    {
+     "name": "Lyndsay Fletcher"
+    },
+    {
+     "name": "Sonja Franke-Arnold"
+    },
+    {
+     "name": "Simon Gardner"
+    },
+    {
+     "name": "Graham Gibson"
+    },
+    {
+     "name": "Derek Glazier"
+    },
+    {
+     "name": "Joerg Goette"
+    },
+    {
+     "name": "Norman Gray"
+    },
+    {
+     "name": "Rachel Gray"
+    },
+    {
+     "name": "Lucia Grillo"
+    },
+    {
+     "name": "David Hamilton"
+    },
+    {
+     "name": "Giles Hammond"
+    },
+    {
+     "name": "Iain Hannah"
+    },
+    {
+     "name": "Paul Harrison"
+    },
+    {
+     "name": "Andy Harvey"
+    },
+    {
+     "name": "Karen Haughian"
+    },
+    {
+     "name": "Ik Siong Heng"
+    },
+    {
+     "name": "James Howarth"
+    },
+    {
+     "name": "Russell Jones"
+    },
+    {
+     "name": "Graham Kerr"
+    },
+    {
+     "name": "Eduard Kontar"
+    },
+    {
+     "name": "Nicolas Labrosse"
+    },
+    {
+     "name": "Phillip Litchfield"
+    },
+    {
+     "name": "Kenneth Livingston"
+    },
+    {
+     "name": "Ashley Lyons"
+    },
+    {
+     "name": "Donald MacLaren"
+    },
+    {
+     "name": "Ian MacLaren"
+    },
+    {
+     "name": "David Mahon"
+    },
+    {
+     "name": "Dima Maneuski"
+    },
+    {
+     "name": "Iain Martin"
+    },
+    {
+     "name": "Mariela Masso Reid"
+    },
+    {
+     "name": "Bryan McKinnon"
+    },
+    {
+     "name": "Stephen McVitie"
+    },
+    {
+     "name": "Christopher Messenger"
+    },
+    {
+     "name": "David Miller"
+    },
+    {
+     "name": "Rachel Montgomery"
+    },
+    {
+     "name": "Caroline Muellenbroich"
+    },
+    {
+     "name": "Sargam Mulay"
+    },
+    {
+     "name": "Peter Murray"
+    },
+    {
+     "name": "Mark Owen"
+    },
+    {
+     "name": "Miles Padgett"
+    },
+    {
+     "name": "Michael Perreur-Lloyd"
+    },
+    {
+     "name": "Dan Protopopescu"
+    },
+    {
+     "name": "Sophie Renner"
+    },
+    {
+     "name": "David Robertson"
+    },
+    {
+     "name": "Aidan Robson"
+    },
+    {
+     "name": "Sheila Rowan"
+    },
+    {
+     "name": "Bjoern Seitz"
+    },
+    {
+     "name": "Samuel Skipsey"
+    },
+    {
+     "name": "Peter Sneddon"
+    },
+    {
+     "name": "Daria Sokhan"
+    },
+    {
+     "name": "Paul Soler"
+    },
+    {
+     "name": "Fiona Speirits"
+    },
+    {
+     "name": "Andrew Spencer"
+    },
+    {
+     "name": "Craig Stark"
+    },
+    {
+     "name": "David Sutherland"
+    },
+    {
+     "name": "Jonathan Taylor"
+    },
+    {
+     "name": "John Veitch"
+    },
+    {
+     "name": "Henry Ward"
+    },
+    {
+     "name": "Mark Whitehead"
+    },
+    {
+     "name": "Daniel Williams"
+    },
+    {
+     "name": "Graham Woan"
+    },
+    {
+     "name": "Kenneth Wraight"
+    },
+    {
+     "name": "Eric Yao"
+    }
+   ],
+   "staff_source": "https://www.gla.ac.uk/stafflist/search/org-list/30601000/",
+   "staff_note": "Kaynak listedeki araştırma ve öğretim çalışanlarının bir bölümü.",
    "id": "glasgow",
    "name": "University of Glasgow",
    "short": "University of Glasgow",
@@ -11332,10 +11612,117 @@
    "rank": "201–250",
    "urap": null,
    "aliases": [],
-   "head": null,
-   "head_page": null,
-   "staff": [],
-   "staff_source": null,
+   "head": {
+    "name": "Robert Klie",
+    "role": "Bölüm Başkanı",
+    "source": "https://phys.uic.edu/people/facultydirectory/"
+   },
+   "head_page": "https://phys.uic.edu/people/facultydirectory/",
+   "staff": [
+    {
+     "name": "Robert Klie"
+    },
+    {
+     "name": "Adrian Barkan"
+    },
+    {
+     "name": "Austin Baty"
+    },
+    {
+     "name": "Kevin Boergens"
+    },
+    {
+     "name": "Maxwell Buss"
+    },
+    {
+     "name": "Richard Cavanaugh"
+    },
+    {
+     "name": "Richard DeJonghe"
+    },
+    {
+     "name": "Randall Espinoza"
+    },
+    {
+     "name": "Olga Evdokimov"
+    },
+    {
+     "name": "Cecilia Gerber"
+    },
+    {
+     "name": "Christoph Grein"
+    },
+    {
+     "name": "Ian Hayes"
+    },
+    {
+     "name": "Ryan Hazelton"
+    },
+    {
+     "name": "Russell Hemley"
+    },
+    {
+     "name": "David Hofman"
+    },
+    {
+     "name": "Tom Imbo"
+    },
+    {
+     "name": "Aneta Iordanova"
+    },
+    {
+     "name": "Nan Jiang"
+    },
+    {
+     "name": "Wai-Yee Keung"
+    },
+    {
+     "name": "Fatemeh Khalili-Araghi"
+    },
+    {
+     "name": "Timothy L. Killeen"
+    },
+    {
+     "name": "Serguei Lefevre"
+    },
+    {
+     "name": "Adina Luican-Mayer"
+    },
+    {
+     "name": "Corrinne Mills"
+    },
+    {
+     "name": "Dirk Morr"
+    },
+    {
+     "name": "Hyowon Park"
+    },
+    {
+     "name": "Mark Schlossman"
+    },
+    {
+     "name": "Jan Hendrik Spille"
+    },
+    {
+     "name": "Mikhail Stephanov"
+    },
+    {
+     "name": "Claudio Ugalde"
+    },
+    {
+     "name": "James Unwin"
+    },
+    {
+     "name": "Nikos Varelas"
+    },
+    {
+     "name": "Ho-Ung Yee"
+    },
+    {
+     "name": "Huan-Xiang Zhou"
+    }
+   ],
+   "staff_source": "https://phys.uic.edu/people/facultydirectory/",
    "staff_note": null,
    "id": "uic",
    "name": "University of Illinois Chicago",
@@ -12896,7 +13283,8 @@
    "short": "Tecnológico de Monterrey",
    "country": "MX",
    "query": "Tecnológico de Monterrey",
-   "kind": "w"
+   "kind": "w",
+   "dept": "engineering and sciences?|ingenier[íi]a y ciencias"
   },
   {
    "rank": "301–350",
@@ -13620,7 +14008,8 @@
    "short": "National Taiwan University of Science and Technology",
    "country": "TW",
    "query": "National Taiwan University of Science and Technology",
-   "kind": "w"
+   "kind": "w",
+   "dept": "applied science and technology|electro-?optic"
   },
   {
    "rank": "351–400",
@@ -13748,7 +14137,8 @@
    "short": "National University of Science and Technology",
    "country": "RU",
    "query": "National University of Science and Technology",
-   "kind": "w"
+   "kind": "w",
+   "dept": "metamaterials|materials science"
   },
   {
    "rank": "351–400",
@@ -13877,7 +14267,8 @@
    "short": "Universitat Politècnica de València",
    "country": "ES",
    "query": "Universitat Politècnica de València",
-   "kind": "w"
+   "kind": "w",
+   "dept": "nanophotonic|nanofot[óo]nica|instrumentation for molecular imaging|\\bI3M\\b|matem[áa]tica pura y aplicada"
   },
   {
    "rank": "351–400",
@@ -13893,7 +14284,8 @@
    "short": "Universiti Teknologi Petronas",
    "country": "MY",
    "query": "Universiti Teknologi Petronas",
-   "kind": "w"
+   "kind": "w",
+   "dept": "applied sciences?"
   },
   {
    "rank": "351–400",
@@ -14139,6 +14531,2335 @@
    "country": "CA",
    "query": "Western University",
    "kind": "w"
+  },
+  {
+   "rank": "351–400",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "wroclaw-university-of-science-and-techno",
+   "name": "Wrocław University of Science and Technology",
+   "short": "Wrocław University of Science and Technology",
+   "country": "PL",
+   "query": "Wrocław University of Science and Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "agh-university-of-krakow",
+   "name": "AGH University of Krakow",
+   "short": "AGH University of Krakow",
+   "country": "PL",
+   "query": "AGH University of Krakow",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "academia-sinica",
+   "name": "Academia Sinica",
+   "short": "Academia Sinica",
+   "country": "TW",
+   "query": "Academia Sinica",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "adam-mickiewicz-university-in-poznan",
+   "name": "Adam Mickiewicz University in Poznań",
+   "short": "Adam Mickiewicz University in Poznań",
+   "country": "PL",
+   "query": "Adam Mickiewicz University in Poznań",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "ain-shams-university",
+   "name": "Ain Shams University",
+   "short": "Ain Shams University",
+   "country": "EG",
+   "query": "Ain Shams University",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "al-azhar-university",
+   "name": "Al-Azhar University",
+   "short": "Al-Azhar University",
+   "country": "EG",
+   "query": "Al-Azhar University",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "baku-state-university",
+   "name": "Baku State University",
+   "short": "Baku State University",
+   "country": "AZ",
+   "query": "Baku State University",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-catania",
+   "name": "University of Catania",
+   "short": "University of Catania",
+   "country": "IT",
+   "query": "University of Catania",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "christian-albrechts-universitat-zu-kiel",
+   "name": "Christian-Albrechts-Universität zu Kiel",
+   "short": "Christian-Albrechts-Universität zu Kiel",
+   "country": "DE",
+   "query": "Christian-Albrechts-Universität zu Kiel",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "daegu-gyeongbuk-institute-of-science-and",
+   "name": "Daegu Gyeongbuk Institute of Science and Technology",
+   "short": "Daegu Gyeongbuk Institute of Science and Technology",
+   "country": "KR",
+   "query": "Daegu Gyeongbuk Institute of Science and Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "dartmouth-college",
+   "name": "Dartmouth College",
+   "short": "Dartmouth College",
+   "country": "US",
+   "query": "Dartmouth College",
+   "kind": "w",
+   "dept": "physics"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universidade-federal-de-minas-gerais",
+   "name": "Universidade Federal de Minas Gerais",
+   "short": "Universidade Federal de Minas Gerais",
+   "country": "BR",
+   "query": "Universidade Federal de Minas Gerais",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "inha-university",
+   "name": "Inha University",
+   "short": "Inha University",
+   "country": "KR",
+   "query": "Inha University",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "bandung-institute-of-technology",
+   "name": "Bandung Institute of Technology",
+   "short": "Bandung Institute of Technology",
+   "country": "ID",
+   "query": "Bandung Institute of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "jeonbuk-national-university",
+   "name": "Jeonbuk National University",
+   "short": "Jeonbuk National University",
+   "country": "KR",
+   "query": "Jeonbuk National University",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "kyungpook-national-university",
+   "name": "Kyungpook National University",
+   "short": "Kyungpook National University",
+   "country": "KR",
+   "query": "Kyungpook National University",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "l-n-gumilyov-eurasian-national-universit",
+   "name": "L. N. Gumilyov Eurasian National University",
+   "short": "L. N. Gumilyov Eurasian National University",
+   "country": "KZ",
+   "query": "L. N. Gumilyov Eurasian National University",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "lanzhou-university",
+   "name": "Lanzhou University",
+   "short": "Lanzhou University",
+   "country": "CN",
+   "query": "Lanzhou University",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "national-university-of-uzbekistan",
+   "name": "National University of Uzbekistan",
+   "short": "National University of Uzbekistan",
+   "country": "UZ",
+   "query": "National University of Uzbekistan",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "national-and-kapodistrian-university-of-",
+   "name": "National and Kapodistrian University of Athens",
+   "short": "National and Kapodistrian University of Athens",
+   "country": "GR",
+   "query": "National and Kapodistrian University of Athens",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "osaka-metropolitan-university",
+   "name": "Osaka Metropolitan University",
+   "short": "Osaka Metropolitan University",
+   "country": "JP",
+   "query": "Osaka Metropolitan University",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "qatar-university",
+   "name": "Qatar University",
+   "short": "Qatar University",
+   "country": "QA",
+   "query": "Qatar University",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "peoples-friendship-university-of-russia",
+   "name": "Peoples' Friendship University of Russia",
+   "short": "Peoples' Friendship University of Russia",
+   "country": "RU",
+   "query": "Peoples' Friendship University of Russia",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "rensselaer-polytechnic-institute",
+   "name": "Rensselaer Polytechnic Institute",
+   "short": "Rensselaer Polytechnic Institute",
+   "country": "US",
+   "query": "Rensselaer Polytechnic Institute",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "rochester-institute-of-technology",
+   "name": "Rochester Institute of Technology",
+   "short": "Rochester Institute of Technology",
+   "country": "US",
+   "query": "Rochester Institute of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "sharif-university-of-technology",
+   "name": "Sharif University of Technology",
+   "short": "Sharif University of Technology",
+   "country": "IR",
+   "query": "Sharif University of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "simon-fraser-university",
+   "name": "Simon Fraser University",
+   "short": "Simon Fraser University",
+   "country": "CA",
+   "query": "Simon Fraser University",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "soochow-university",
+   "name": "Soochow University",
+   "short": "Soochow University",
+   "country": "CN",
+   "query": "Soochow University",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "syracuse-university",
+   "name": "Syracuse University",
+   "short": "Syracuse University",
+   "country": "US",
+   "query": "Syracuse University",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "taras-shevchenko-national-university-of-",
+   "name": "Taras Shevchenko National University of Kyiv",
+   "short": "Taras Shevchenko National University of Kyiv",
+   "country": "UA",
+   "query": "Taras Shevchenko National University of Kyiv",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universidad-de-santiago-de-chile",
+   "name": "Universidad de Santiago de Chile",
+   "short": "Universidad de Santiago de Chile",
+   "country": "CL",
+   "query": "Universidad de Santiago de Chile",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universidad-de-zaragoza",
+   "name": "Universidad de Zaragoza",
+   "short": "Universidad de Zaragoza",
+   "country": "ES",
+   "query": "Universidad de Zaragoza",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universidad-de-los-andes",
+   "name": "Universidad de Los Andes",
+   "short": "Universidad de Los Andes",
+   "country": "CO",
+   "query": "Universidad de Los Andes",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universidade-federal-do-rio-grande-do-su",
+   "name": "Universidade Federal do Rio Grande do Sul",
+   "short": "Universidade Federal do Rio Grande do Sul",
+   "country": "BR",
+   "query": "Universidade Federal do Rio Grande do Sul",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-indonesia",
+   "name": "University of Indonesia",
+   "short": "University of Indonesia",
+   "country": "ID",
+   "query": "University of Indonesia",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-at-buffalo-state-university-o",
+   "name": "University at Buffalo, State University of New York",
+   "short": "University at Buffalo, State University of New York",
+   "country": "US",
+   "query": "University at Buffalo, State University of New York",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-canterbury",
+   "name": "University of Canterbury",
+   "short": "University of Canterbury",
+   "country": "NZ",
+   "query": "University of Canterbury",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-hawai-i-at-manoa",
+   "name": "University of Hawaiʻi at Mānoa",
+   "short": "University of Hawaiʻi at Mānoa",
+   "country": "US",
+   "query": "University of Hawaiʻi at Mānoa",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-houston",
+   "name": "University of Houston",
+   "short": "University of Houston",
+   "country": "US",
+   "query": "University of Houston",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-new-mexico",
+   "name": "University of New Mexico",
+   "short": "University of New Mexico",
+   "country": "US",
+   "query": "University of New Mexico",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-otago",
+   "name": "University of Otago",
+   "short": "University of Otago",
+   "country": "NZ",
+   "query": "University of Otago",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-seoul",
+   "name": "University of Seoul",
+   "short": "University of Seoul",
+   "country": "KR",
+   "query": "University of Seoul",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-tartu",
+   "name": "University of Tartu",
+   "short": "University of Tartu",
+   "country": "EE",
+   "query": "University of Tartu",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "the-university-of-texas-at-dallas",
+   "name": "The University of Texas at Dallas",
+   "short": "The University of Texas at Dallas",
+   "country": "US",
+   "query": "The University of Texas at Dallas",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-turku",
+   "name": "University of Turku",
+   "short": "University of Turku",
+   "country": "FI",
+   "query": "University of Turku",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-duisburg-essen",
+   "name": "University of Duisburg-Essen",
+   "short": "University of Duisburg-Essen",
+   "country": "DE",
+   "query": "University of Duisburg-Essen",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-potsdam",
+   "name": "University of Potsdam",
+   "short": "University of Potsdam",
+   "country": "DE",
+   "query": "University of Potsdam",
+   "kind": "w"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universite-de-lorraine",
+   "name": "Université de Lorraine",
+   "short": "Université de Lorraine",
+   "country": "FR",
+   "query": "Université de Lorraine",
+   "kind": "w",
+   "dept": "jean lamour|\\bIJL\\b|\\bLPCT\\b"
+  },
+  {
+   "rank": "401–450",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "victoria-university-of-wellington",
+   "name": "Victoria University of Wellington",
+   "short": "Victoria University of Wellington",
+   "country": "NZ",
+   "query": "Victoria University of Wellington",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "benemerita-universidad-autonoma-de-puebl",
+   "name": "Benemérita Universidad Autónoma de Puebla",
+   "short": "Benemérita Universidad Autónoma de Puebla",
+   "country": "MX",
+   "query": "Benemérita Universidad Autónoma de Puebla",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "carleton-university",
+   "name": "Carleton University",
+   "short": "Carleton University",
+   "country": "CA",
+   "query": "Carleton University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "chiba-university",
+   "name": "Chiba University",
+   "short": "Chiba University",
+   "country": "JP",
+   "query": "Chiba University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "chung-ang-university",
+   "name": "Chung-Ang University",
+   "short": "Chung-Ang University",
+   "country": "KR",
+   "query": "Chung-Ang University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "colorado-school-of-mines",
+   "name": "Colorado School of Mines",
+   "short": "Colorado School of Mines",
+   "country": "US",
+   "query": "Colorado School of Mines",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "dalhousie-university",
+   "name": "Dalhousie University",
+   "short": "Dalhousie University",
+   "country": "CA",
+   "query": "Dalhousie University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "gdansk-university-of-technology",
+   "name": "Gdańsk University of Technology",
+   "short": "Gdańsk University of Technology",
+   "country": "PL",
+   "query": "Gdańsk University of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "george-washington-university",
+   "name": "George Washington University",
+   "short": "George Washington University",
+   "country": "US",
+   "query": "George Washington University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "graz-university-of-technology",
+   "name": "Graz University of Technology",
+   "short": "Graz University of Technology",
+   "country": "AT",
+   "query": "Graz University of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "national-research-university-higher-scho",
+   "name": "National Research University Higher School of Economics",
+   "short": "National Research University Higher School of Economics",
+   "country": "RU",
+   "query": "National Research University Higher School of Economics",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "imt-atlantique",
+   "name": "IMT Atlantique",
+   "short": "IMT Atlantique",
+   "country": "FR",
+   "query": "IMT Atlantique",
+   "kind": "w",
+   "dept": "subatech"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "jilin-university",
+   "name": "Jilin University",
+   "short": "Jilin University",
+   "country": "CN",
+   "query": "Jilin University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "nanjing-university-of-aeronautics-and-as",
+   "name": "Nanjing University of Aeronautics and Astronautics",
+   "short": "Nanjing University of Aeronautics and Astronautics",
+   "country": "CN",
+   "query": "Nanjing University of Aeronautics and Astronautics",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "nanjing-university-of-science-and-techno",
+   "name": "Nanjing University of Science and Technology",
+   "short": "Nanjing University of Science and Technology",
+   "country": "CN",
+   "query": "Nanjing University of Science and Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "national-sun-yat-sen-university",
+   "name": "National Sun Yat-sen University",
+   "short": "National Sun Yat-sen University",
+   "country": "TW",
+   "query": "National Sun Yat-sen University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "national-taiwan-normal-university",
+   "name": "National Taiwan Normal University",
+   "short": "National Taiwan Normal University",
+   "country": "TW",
+   "query": "National Taiwan Normal University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "northumbria-university",
+   "name": "Northumbria University",
+   "short": "Northumbria University",
+   "country": "GB",
+   "query": "Northumbria University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "northwestern-polytechnical-university",
+   "name": "Northwestern Polytechnical University",
+   "short": "Northwestern Polytechnical University",
+   "country": "CN",
+   "query": "Northwestern Polytechnical University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "panjab-university",
+   "name": "Panjab University",
+   "short": "Panjab University",
+   "country": "IN",
+   "query": "Panjab University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "pontificia-universidad-catolica-de-valpa",
+   "name": "Pontificia Universidad Católica de Valparaíso",
+   "short": "Pontificia Universidad Católica de Valparaíso",
+   "country": "CL",
+   "query": "Pontificia Universidad Católica de Valparaíso",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "royal-holloway-university-of-london",
+   "name": "Royal Holloway University of London",
+   "short": "Royal Holloway University of London",
+   "country": "GB",
+   "query": "Royal Holloway University of London",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "srm-institute-of-science-and-technology",
+   "name": "SRM Institute of Science and Technology",
+   "short": "SRM Institute of Science and Technology",
+   "country": "IN",
+   "query": "SRM Institute of Science and Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "savitribai-phule-pune-university",
+   "name": "Savitribai Phule Pune University",
+   "short": "Savitribai Phule Pune University",
+   "country": "IN",
+   "query": "Savitribai Phule Pune University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "tampere-university",
+   "name": "Tampere University",
+   "short": "Tampere University",
+   "country": "FI",
+   "query": "Tampere University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-lahore",
+   "name": "University of Lahore",
+   "short": "University of Lahore",
+   "country": "PK",
+   "query": "University of Lahore",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universidad-nacional-de-cordoba",
+   "name": "Universidad Nacional de Córdoba",
+   "short": "Universidad Nacional de Córdoba",
+   "country": "AR",
+   "query": "Universidad Nacional de Córdoba",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "federico-santa-maria-technical-universit",
+   "name": "Federico Santa María Technical University",
+   "short": "Federico Santa María Technical University",
+   "country": "CL",
+   "query": "Federico Santa María Technical University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universidad-de-antioquia",
+   "name": "Universidad de Antioquia",
+   "short": "Universidad de Antioquia",
+   "country": "CO",
+   "query": "Universidad de Antioquia",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universidad-de-sevilla",
+   "name": "Universidad de Sevilla",
+   "short": "Universidad de Sevilla",
+   "country": "ES",
+   "query": "Universidad de Sevilla",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universidade-federal-de-sao-carlos",
+   "name": "Universidade Federal de São Carlos",
+   "short": "Universidade Federal de São Carlos",
+   "country": "BR",
+   "query": "Universidade Federal de São Carlos",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-belgrade",
+   "name": "University of Belgrade",
+   "short": "University of Belgrade",
+   "country": "RS",
+   "query": "University of Belgrade",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-calcutta",
+   "name": "University of Calcutta",
+   "short": "University of Calcutta",
+   "country": "IN",
+   "query": "University of Calcutta",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-cincinnati",
+   "name": "University of Cincinnati",
+   "short": "University of Cincinnati",
+   "country": "US",
+   "query": "University of Cincinnati",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-coimbra",
+   "name": "University of Coimbra",
+   "short": "University of Coimbra",
+   "country": "PT",
+   "query": "University of Coimbra",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-delaware",
+   "name": "University of Delaware",
+   "short": "University of Delaware",
+   "country": "US",
+   "query": "University of Delaware",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-jordan",
+   "name": "University of Jordan",
+   "short": "University of Jordan",
+   "country": "JO",
+   "query": "University of Jordan",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-maryland-baltimore-county",
+   "name": "University of Maryland, Baltimore County",
+   "short": "University of Maryland, Baltimore County",
+   "country": "US",
+   "query": "University of Maryland, Baltimore County",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universidad-de-salamanca",
+   "name": "Universidad de Salamanca",
+   "short": "Universidad de Salamanca",
+   "country": "ES",
+   "query": "Universidad de Salamanca",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-sharjah",
+   "name": "University of Sharjah",
+   "short": "University of Sharjah",
+   "country": "AE",
+   "query": "University of Sharjah",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-tehran",
+   "name": "University of Tehran",
+   "short": "University of Tehran",
+   "country": "IR",
+   "query": "University of Tehran",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-the-witwatersrand",
+   "name": "University of the Witwatersrand",
+   "short": "University of the Witwatersrand",
+   "country": "ZA",
+   "query": "University of the Witwatersrand",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "roma-tre-university",
+   "name": "Roma Tre University",
+   "short": "Roma Tre University",
+   "country": "IT",
+   "query": "Roma Tre University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "leipzig-university",
+   "name": "Leipzig University",
+   "short": "Leipzig University",
+   "country": "DE",
+   "query": "Leipzig University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-konstanz",
+   "name": "University of Konstanz",
+   "short": "University of Konstanz",
+   "country": "DE",
+   "query": "University of Konstanz",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universite-laval",
+   "name": "Université Laval",
+   "short": "Université Laval",
+   "country": "CA",
+   "query": "Université Laval",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "vilnius-university",
+   "name": "Vilnius University",
+   "short": "Vilnius University",
+   "country": "LT",
+   "query": "Vilnius University",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "wuhan-university-of-technology",
+   "name": "Wuhan University of Technology",
+   "short": "Wuhan University of Technology",
+   "country": "CN",
+   "query": "Wuhan University of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "451–500",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "york-university",
+   "name": "York University",
+   "short": "York University",
+   "country": "CA",
+   "query": "York University",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "aston-university",
+   "name": "Aston University",
+   "short": "Aston University",
+   "country": "GB",
+   "query": "Aston University",
+   "kind": "w",
+   "dept": "photonic"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "babes-bolyai-university",
+   "name": "Babeș-Bolyai University",
+   "short": "Babeș-Bolyai University",
+   "country": "RO",
+   "query": "Babeș-Bolyai University",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "banaras-hindu-university",
+   "name": "Banaras Hindu University",
+   "short": "Banaras Hindu University",
+   "country": "IN",
+   "query": "Banaras Hindu University",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "boston-college",
+   "name": "Boston College",
+   "short": "Boston College",
+   "country": "US",
+   "query": "Boston College",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "carl-von-ossietzky-universitat-oldenburg",
+   "name": "Carl von Ossietzky Universität Oldenburg",
+   "short": "Carl von Ossietzky Universität Oldenburg",
+   "country": "DE",
+   "query": "Carl von Ossietzky Universität Oldenburg",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "chiang-mai-university",
+   "name": "Chiang Mai University",
+   "short": "Chiang Mai University",
+   "country": "TH",
+   "query": "Chiang Mai University",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "colorado-state-university",
+   "name": "Colorado State University",
+   "short": "Colorado State University",
+   "country": "US",
+   "query": "Colorado State University",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "dalian-university-of-technology",
+   "name": "Dalian University of Technology",
+   "short": "Dalian University of Technology",
+   "country": "CN",
+   "query": "Dalian University of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "griffith-university",
+   "name": "Griffith University",
+   "short": "Griffith University",
+   "country": "AU",
+   "query": "Griffith University",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "harbin-engineering-university",
+   "name": "Harbin Engineering University",
+   "short": "Harbin Engineering University",
+   "country": "CN",
+   "query": "Harbin Engineering University",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "hefei-university-of-technology",
+   "name": "Hefei University of Technology",
+   "short": "Hefei University of Technology",
+   "country": "CN",
+   "query": "Hefei University of Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "indian-institute-of-technology-indore",
+   "name": "Indian Institute of Technology Indore",
+   "short": "Indian Institute of Technology Indore",
+   "country": "IN",
+   "query": "Indian Institute of Technology Indore",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "jamia-millia-islamia",
+   "name": "Jamia Millia Islamia",
+   "short": "Jamia Millia Islamia",
+   "country": "IN",
+   "query": "Jamia Millia Islamia",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "jawaharlal-nehru-university",
+   "name": "Jawaharlal Nehru University",
+   "short": "Jawaharlal Nehru University",
+   "country": "IN",
+   "query": "Jawaharlal Nehru University",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "johannes-kepler-university-of-linz",
+   "name": "Johannes Kepler University of Linz",
+   "short": "Johannes Kepler University of Linz",
+   "country": "AT",
+   "query": "Johannes Kepler University of Linz",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "jordan-university-of-science-and-technol",
+   "name": "Jordan University of Science and Technology",
+   "short": "Jordan University of Science and Technology",
+   "country": "JO",
+   "query": "Jordan University of Science and Technology",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "liverpool-john-moores-university",
+   "name": "Liverpool John Moores University",
+   "short": "Liverpool John Moores University",
+   "country": "GB",
+   "query": "Liverpool John Moores University",
+   "kind": "w",
+   "dept": "astrophysics"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "louisiana-state-university",
+   "name": "Louisiana State University",
+   "short": "Louisiana State University",
+   "country": "US",
+   "query": "Louisiana State University",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "martin-luther-university-halle-wittenber",
+   "name": "Martin Luther University Halle-Wittenberg",
+   "short": "Martin Luther University Halle-Wittenberg",
+   "country": "DE",
+   "query": "Martin Luther University Halle-Wittenberg",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "nanjing-normal-university",
+   "name": "Nanjing Normal University",
+   "short": "Nanjing Normal University",
+   "country": "CN",
+   "query": "Nanjing Normal University",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "nantes-universite",
+   "name": "Nantes Université",
+   "short": "Nantes Université",
+   "country": "FR",
+   "query": "Nantes Université",
+   "kind": "w",
+   "dept": "subatech|jean rouxel|\\bIMN\\b"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "nicolaus-copernicus-university",
+   "name": "Nicolaus Copernicus University",
+   "short": "Nicolaus Copernicus University",
+   "country": "PL",
+   "query": "Nicolaus Copernicus University",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "philipps-university-of-marburg",
+   "name": "Philipps University of Marburg",
+   "short": "Philipps University of Marburg",
+   "country": "DE",
+   "query": "Philipps University of Marburg",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "pontificia-universidade-catolica-do-rio-",
+   "name": "Pontifícia Universidade Católica do Rio de Janeiro",
+   "short": "Pontifícia Universidade Católica do Rio de Janeiro",
+   "country": "BR",
+   "query": "Pontifícia Universidade Católica do Rio de Janeiro",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "shanghaitech-university",
+   "name": "ShanghaiTech University",
+   "short": "ShanghaiTech University",
+   "country": "CN",
+   "query": "ShanghaiTech University",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "shanxi-university",
+   "name": "Shanxi University",
+   "short": "Shanxi University",
+   "country": "CN",
+   "query": "Shanxi University",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "technische-universitat-braunschweig",
+   "name": "Technische Universität Braunschweig",
+   "short": "Technische Universität Braunschweig",
+   "country": "DE",
+   "query": "Technische Universität Braunschweig",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universidad-autonoma-metropolitana",
+   "name": "Universidad Autónoma Metropolitana",
+   "short": "Universidad Autónoma Metropolitana",
+   "country": "MX",
+   "query": "Universidad Autónoma Metropolitana",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universidad-de-la-laguna",
+   "name": "Universidad de La Laguna",
+   "short": "Universidad de La Laguna",
+   "country": "ES",
+   "query": "Universidad de La Laguna",
+   "kind": "w",
+   "dept": "astrof[ií]sica|\\bIAC\\b"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universidade-federal-de-pernambuco",
+   "name": "Universidade Federal de Pernambuco",
+   "short": "Universidade Federal de Pernambuco",
+   "country": "BR",
+   "query": "Universidade Federal de Pernambuco",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "heinrich-heine-university-dusseldorf",
+   "name": "Heinrich Heine University Düsseldorf",
+   "short": "Heinrich Heine University Düsseldorf",
+   "country": "DE",
+   "query": "Heinrich Heine University Düsseldorf",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-bari-aldo-moro",
+   "name": "University of Bari Aldo Moro",
+   "short": "University of Bari Aldo Moro",
+   "country": "IT",
+   "query": "University of Bari Aldo Moro",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-crete",
+   "name": "University of Crete",
+   "short": "University of Crete",
+   "country": "GR",
+   "query": "University of Crete",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-dhaka",
+   "name": "University of Dhaka",
+   "short": "University of Dhaka",
+   "country": "BD",
+   "query": "University of Dhaka",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-jyvaskyla",
+   "name": "University of Jyväskylä",
+   "short": "University of Jyväskylä",
+   "country": "FI",
+   "query": "University of Jyväskylä",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "rheinland-pfalzische-technische-universi",
+   "name": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+   "short": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+   "country": "DE",
+   "query": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-kansas",
+   "name": "University of Kansas",
+   "short": "University of Kansas",
+   "country": "US",
+   "query": "University of Kansas",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-kwazulu-natal",
+   "name": "University of KwaZulu-Natal",
+   "short": "University of KwaZulu-Natal",
+   "country": "ZA",
+   "query": "University of KwaZulu-Natal",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-manitoba",
+   "name": "University of Manitoba",
+   "short": "University of Manitoba",
+   "country": "CA",
+   "query": "University of Manitoba",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-new-hampshire",
+   "name": "University of New Hampshire",
+   "short": "University of New Hampshire",
+   "country": "US",
+   "query": "University of New Hampshire",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-oregon",
+   "name": "University of Oregon",
+   "short": "University of Oregon",
+   "country": "US",
+   "query": "University of Oregon",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-oulu",
+   "name": "University of Oulu",
+   "short": "University of Oulu",
+   "country": "FI",
+   "query": "University of Oulu",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-palermo",
+   "name": "University of Palermo",
+   "short": "University of Palermo",
+   "country": "IT",
+   "query": "University of Palermo",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-salerno",
+   "name": "University of Salerno",
+   "short": "University of Salerno",
+   "country": "IT",
+   "query": "University of Salerno",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-saskatchewan",
+   "name": "University of Saskatchewan",
+   "short": "University of Saskatchewan",
+   "country": "CA",
+   "query": "University of Saskatchewan",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "university-of-wroclaw",
+   "name": "University of Wrocław",
+   "short": "University of Wrocław",
+   "country": "PL",
+   "query": "University of Wrocław",
+   "kind": "w"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universite-de-caen-normandie",
+   "name": "Université de Caen Normandie",
+   "short": "Université de Caen Normandie",
+   "country": "FR",
+   "query": "Université de Caen Normandie",
+   "kind": "w",
+   "dept": "\\bGANIL\\b|\\bLPC\\b|\\bCIMAP\\b|\\bCRISMAT\\b"
+  },
+  {
+   "rank": "501–550",
+   "urap": null,
+   "aliases": [],
+   "head": null,
+   "head_page": null,
+   "staff": [],
+   "staff_source": null,
+   "staff_note": null,
+   "id": "universite-de-rennes",
+   "name": "Université de Rennes",
+   "short": "Université de Rennes",
+   "country": "FR",
+   "query": "Université de Rennes",
+   "kind": "w",
+   "dept": "\\bIPR\\b|foton"
   }
  ],
  "turkey_source": "URAP Türkiye 2025–2026"
